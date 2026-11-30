@@ -1,0 +1,2 @@
+# Preserve the exact bytes covered by the bundled reference checksums.
+inst/extdata/*.json -text

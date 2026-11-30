@@ -1,0 +1,2601 @@
+{
+  "Homeostatic Alveolar Macrophage (AM)": {
+    "id": "MLB-01",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "稳态肺泡巨噬细胞 (AM)",
+    "cell_ontology_id": "CL_0000583",
+    "lung_expected": "高",
+    "balf_expected": "极高（正常BALF>85%）",
+    "positive_markers": [
+      "Siglecf",
+      "Itgax",
+      "Marco",
+      "Chil3",
+      "Ear1",
+      "Ear2",
+      "Pparg",
+      "Fabp1"
+    ],
+    "auxiliary_markers": [
+      "Lpl",
+      "Ca4",
+      "Plet1",
+      "Klf2",
+      "Adgre1",
+      "Cd68",
+      "Ltc4s",
+      "Atp6v0d2",
+      "Il18",
+      "Clec4n",
+      "Plin2",
+      "Abcg1",
+      "Cd9",
+      "Sirpa"
+    ],
+    "negative_markers": [
+      "Itgam",
+      "Ccr2",
+      "Ccr3",
+      "Epx",
+      "Prg2"
+    ],
+    "annotation_notes": "【小鼠核心陷阱】与嗜酸共享Siglecf/Ear1/Ear2！AM必为Itgax(CD11c)+Marco+Pparg+Lpl+且Ccr3/Epx/Prg2阴性。 补充依据：PNAS 2021 BALB/c哮喘模型(PMID:33397719 sd02 Cl7 & sd03 CD11b- macrophage module)验证Ear2/Ear1/Mrc1/Chil3/Lpl/Fabp1/Plin2/Abcg1/Il18；Borrelli/Gurtner(PMID:38504138 Nat Protoc p7)再次警示肺AM高表达Siglec-F，MACS分选嗜酸须防AM污染。 Moon等(PMID:36790376 Fig.4B)在C57BL/6J BAL单细胞(GSE166200)中证实经典静息AM(Cluster 3/4)高表达Marco/Sirpa/Chil3且Cx3cr1低表达，可与Cx3cr1+ C1q+消退期巨噬(MLB-05)明确区分。 【基因符号说明】MGI 现行标准为 Ca4（旧版参考 GTF 常见 Car4），导入下机矩阵时请按目标 GTF 稳定基因 ID 映射。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:33397719 (PNAS 2021, sd02 Cl7 & sd03 CD11b- Mac module); PMID:38504138 (Nat Protoc 2024, p7 Siglec-F陷阱); PMID:36790376 (AJRCCM 2023, Fig.4A–B Cl3/4 经典AM); PMID:30814501(PMC6393476); PMID:31481690(PMC6722135); PMID:41445736(PMC12723145)",
+    "cm3_evidence": "CM3清洗归并最高PMID=36 | MGI Top: Adgre1(36), Cd68(14), Mrc1(9), Csf1r(9), Lyz2(8), Cd74(8)"
+  },
+  "Proliferating Alveolar Macrophage": {
+    "id": "MLB-02",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "增殖型肺泡巨噬细胞",
+    "cell_ontology_id": "CL_0000583",
+    "lung_expected": "低",
+    "balf_expected": "低–中（自我更新/炎症恢复期升高）",
+    "positive_markers": [
+      "Siglecf",
+      "Itgax",
+      "Marco",
+      "Mki67",
+      "Top2a",
+      "Stmn1",
+      "Birc5",
+      "Ube2c"
+    ],
+    "auxiliary_markers": [
+      "Chil3",
+      "Pparg",
+      "Cd68",
+      "Ear2"
+    ],
+    "negative_markers": [
+      "Ccr3",
+      "Epx",
+      "Cd3e",
+      "Epcam"
+    ],
+    "annotation_notes": "原位自我增殖的AM，须确认Siglecf/Marco/Itgax(+)区分于增殖T或增殖AT2。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:30814501(PMC6393476); PMID:41445736(PMC12723145)",
+    "cm3_evidence": "CM3清洗归并最高PMID=8 | MGI Top: Siglecf(8), Ear2(5), Marco(4), Itgax(4), Adgre1(4), Chil3(3)"
+  },
+  "Alternatively Activated / M2-like AM": {
+    "id": "MLB-03",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "替代活化 M2 型肺泡巨噬细胞",
+    "cell_ontology_id": "CL_0000890",
+    "lung_expected": "中–高（OVA/HDM激发显著扩张）",
+    "balf_expected": "高（模型组BALF显著上升）",
+    "positive_markers": [
+      "Siglecf",
+      "Itgax",
+      "Arg1",
+      "Retnla",
+      "Chil3",
+      "Mrc1",
+      "Ccl24",
+      "Ccl17"
+    ],
+    "auxiliary_markers": [
+      "Pparg",
+      "Marco",
+      "Ear2",
+      "Il4ra",
+      "Socs1"
+    ],
+    "negative_markers": [
+      "Ly6g",
+      "Ccr3",
+      "Epx",
+      "Cd3e"
+    ],
+    "annotation_notes": "IL-4/IL-13驱动的M2极化AM；注意Retnla(Fizz1)与Chil3(Ym1)为小鼠特有基因，人无直接同源！",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:38317239(PMC10845530); PMID:41445736(PMC12723145)",
+    "cm3_evidence": "CM3清洗归并最高PMID=12 | MGI Top: Arg1(12), Siglecf(8), Mrc1(8), Ear2(5), Marco(4)"
+  },
+  "Perivascular Interstitial Macrophage (Lyve1+)": {
+    "id": "MLB-04",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "血管周间质巨噬细胞 (Lyve1+Mrc1+ IM)",
+    "cell_ontology_id": "CL_4033043",
+    "lung_expected": "中",
+    "balf_expected": "极低/无",
+    "positive_markers": [
+      "C1qa",
+      "C1qb",
+      "C1qc",
+      "Mrc1",
+      "Lyve1",
+      "Folr2",
+      "Pf4",
+      "Cd163"
+    ],
+    "auxiliary_markers": [
+      "Maf",
+      "Fcgr1",
+      "Adgre1",
+      "Csf1r",
+      "Gas6",
+      "Il10",
+      "F13a1",
+      "Cd14",
+      "Cxcl16",
+      "Cd81",
+      "Lgmn"
+    ],
+    "negative_markers": [
+      "Siglecf",
+      "Itgax",
+      "Marco",
+      "Ly6c2"
+    ],
+    "annotation_notes": "Schyns 2019 (PMC6722135)界定的两大稳态IM之一，定位于支气管血管周，高表达C1q/Mrc1/Lyve1/Il10。 补充依据：PNAS 2021 BALB/c肺免疫图谱(PMID:33397719 sd02 Cl9)验证C1qa/C1qb/C1qc/Cxcl16/Cd81/Lgmn/Csf1r/Cd14间质巨噬群；2026指南(PMID:42033750 Sec 2.6.2)列C1qc/F13a1/Lyve1为小鼠巨噬核心组。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:33397719 (PNAS 2021, sd02 Cl9 C1q+ IM); PMID:42033750 (JLB 2026, Sec 2.6.2); PMID:31481690(PMC6722135); PMID:41445736(PMC12723145)",
+    "cm3_evidence": "CM3清洗归并最高PMID=36 | MGI Top: Adgre1(36), Cd68(14), Mrc1(9), Csf1r(9), Lyz2(8), Cd74(8)"
+  },
+  "Bronchovascular MHC-IIhi / CX3CR1+ C1q+ Resolving Macrophage (IM/BAL-Mac)": {
+    "id": "MLB-05",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "支气管周 MHC-IIhi 间质巨噬与 CX3CR1+ C1q+ 消退期巨噬细胞",
+    "cell_ontology_id": "CL_4033043",
+    "lung_expected": "中",
+    "balf_expected": "极低/无",
+    "positive_markers": [
+      "C1qa",
+      "C1qb",
+      "Cx3cr1",
+      "H2-Aa",
+      "H2-Ab1",
+      "Cd74",
+      "Fcgr1",
+      "Csf1r"
+    ],
+    "auxiliary_markers": [
+      "Apoe",
+      "Il1b",
+      "Ccr2",
+      "Cd83",
+      "Mertk",
+      "Adgre1",
+      "Itgam",
+      "Itgax"
+    ],
+    "negative_markers": [
+      "Siglecf",
+      "Lyve1",
+      "Cd209a",
+      "Flt3"
+    ],
+    "annotation_notes": "与cDC2均高表达MHC-II，以C1qa/b/Fcgr1(CD64)/Mertk/Csf1r(+)且Flt3/Cd209a(-)严格界定；CX3CR1+巨噬参与炎症消退。 补充依据：Moon等(PMID:36790376 AJRCCM 2023, Fig.4–5, GSE166200)在BAL单细胞中证实Cluster 5特异共表达Cx3cr1与C1qa/C1qb/C1qc（同时表达Adgre1/Fcgr1/Itgam），在气道上皮来源Ccl26刺激下分泌C1q以吞噬清除肺内嗜酸细胞，提示C1q在哮喘消退期具细胞来源与炎症阶段依赖性促消退功能；严禁混入该文报告鼠GFP/tdTomato基因。 注：支气管周间质巨噬呈Siglecf阴性/低表达，BAL消退期亚群可呈低至中等异质表达，但与经典肺泡巨噬(Marco+ Sirpa+ Chil3+)可明确区分。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:36790376 (AJRCCM 2023, Fig.4–5 Cl5 CX3CR1+ C1q+ 消退期巨噬 & Fig.6–7 CCL26–C1q轴); PMID:33397719 (PNAS 2021, sd02 Cl9/Cl11); PMID:31481690(PMC6722135); PMID:41445736(PMC12723145)",
+    "cm3_evidence": "CM3清洗归并最高PMID=36 | MGI Top: Adgre1(36), Cd68(14), Mrc1(9), Csf1r(9), Lyz2(8), Cd74(8)"
+  },
+  "Monocyte-derived Recruited / Profibrotic Mac": {
+    "id": "MLB-06",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "单核来源募集/促纤维化巨噬 (Spp1+Fn1+)",
+    "cell_ontology_id": "CL_0000890",
+    "lung_expected": "高（OVA/HDM及迁延期模型扩张）",
+    "balf_expected": "中–高",
+    "positive_markers": [
+      "Ccr2",
+      "Arg1",
+      "Retnla",
+      "Fn1",
+      "Spp1",
+      "Ccl8",
+      "Ccl24",
+      "Apoe"
+    ],
+    "auxiliary_markers": [
+      "Mrc1",
+      "Tgfb1",
+      "Ccl17",
+      "Lyz2",
+      "Csf1r",
+      "Trem2"
+    ],
+    "negative_markers": [
+      "Siglecf",
+      "Marco",
+      "Ly6g",
+      "Epx"
+    ],
+    "annotation_notes": "由外周Ly6Chi单核募集分化而来，驱动嗜酸/Th2趋化(Ccl24/Ccl17)与气道胶原重塑(Spp1/Fn1/Tgfb1)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:38317239(PMC10845530); PMID:41445736(PMC12723145)",
+    "cm3_evidence": "CM3清洗归并最高PMID=36 | MGI Top: Adgre1(36), Cd68(14), Arg1(12), Mrc1(9), Csf1r(9), Lyz2(8)"
+  },
+  "Classical Monocyte (Ly6Chi)": {
+    "id": "MLB-07",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "经典单核细胞 (Ly6Chi)",
+    "cell_ontology_id": "CL_0000860",
+    "lung_expected": "中",
+    "balf_expected": "低–中",
+    "positive_markers": [
+      "Ly6c2",
+      "Ccr2",
+      "Fn1",
+      "Plac8",
+      "Ms4a6c",
+      "Chil3",
+      "Csf1r",
+      "S100a4"
+    ],
+    "auxiliary_markers": [
+      "Itgam",
+      "Lyz2",
+      "Il1b",
+      "Ccl2",
+      "F13a1",
+      "Ifitm3",
+      "Ccl9",
+      "Wfdc17",
+      "Ms4a4c",
+      "Alox5ap"
+    ],
+    "negative_markers": [
+      "Ly6g",
+      "Siglecf",
+      "C1qa",
+      "Treml4"
+    ],
+    "annotation_notes": "小鼠经典单核必用Ly6c2/Ccr2/Plac8（小鼠Cd14转录特异性弱，不可照搬人CD14）。 补充依据：PNAS 2021 BALB/c模型(PMID:33397719 sd02 Cl5 & sd03 Monocyte module)验证Lyz2/Ms4a6c/Ifitm3/Ccl9/Plac8/Wfdc17/Ccr2/Alox5ap。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:33397719 (PNAS 2021, sd02 Cl5 & sd03 Monocyte module); PMID:31481690(PMC6722135); PMID:41445736(PMC12723145)",
+    "cm3_evidence": "CM3清洗归并最高PMID=13 | MGI Top: Ly6c2(13), Csf1r(7), Itgam(7), Adgre1(6), Cx3cr1(6), Adgre4(5)"
+  },
+  "Non-classical Patrolling Monocyte (Ly6Clo)": {
+    "id": "MLB-08",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "非经典巡逻单核细胞 (Ly6Clo)",
+    "cell_ontology_id": "CL_0000875",
+    "lung_expected": "低–中",
+    "balf_expected": "极低",
+    "positive_markers": [
+      "Fcgr4",
+      "Treml4",
+      "Ear2",
+      "Ace",
+      "Adgre4",
+      "Cx3cr1",
+      "Nr4a1",
+      "Spn"
+    ],
+    "auxiliary_markers": [
+      "Csf1r",
+      "Itgal",
+      "Cd300e",
+      "Pou2f2",
+      "Gngt2",
+      "Sat1",
+      "Gpx1",
+      "Lst1"
+    ],
+    "negative_markers": [
+      "Ly6c2",
+      "Ccr2",
+      "Siglecf",
+      "C1qa"
+    ],
+    "annotation_notes": "对应人FCGR3A非经典单核；小鼠用Fcgr4(CD16.2)/Treml4/Ace/Adgre4/Nr4a1。 补充依据：PNAS 2021 BALB/c模型(PMID:33397719 sd02 Cl8 & Cl10)验证Gngt2/Ace/Adgre4/Sat1/Csf1r/Lst1巡逻非经典单核特征。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:33397719 (PNAS 2021, sd02 Cl8 & Cl10); PMID:31481690(PMC6722135); PMID:41445736(PMC12723145)",
+    "cm3_evidence": "CM3清洗归并最高PMID=13 | MGI Top: Ly6c2(13), Csf1r(7), Itgam(7), Adgre1(6), Cx3cr1(6), Adgre4(5)"
+  },
+  "Resident Eosinophil (rEos)": {
+    "id": "MLB-09",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "肺稳态嗜酸性粒细胞 (rEos)",
+    "cell_ontology_id": "CL_0000771",
+    "lung_expected": "低–中（正常肺稳态存在）",
+    "balf_expected": "低",
+    "positive_markers": [
+      "Siglecf",
+      "Ccr3",
+      "Epx",
+      "Prg2",
+      "Il5ra",
+      "Alox15",
+      "Ear1",
+      "Ear2",
+      "F5",
+      "Syne1",
+      "Sell"
+    ],
+    "auxiliary_markers": [
+      "Runx3",
+      "Srgn"
+    ],
+    "negative_markers": [
+      "Cd101",
+      "Itgax",
+      "Marco",
+      "Pparg",
+      "Ly6g"
+    ],
+    "annotation_notes": "【小鼠关键陷阱】小鼠基因组无Clc！与AM共享Siglecf，须以Ccr3/Epx/Prg2/Il5ra(+)且Itgax/Marco/Pparg(-)区分；rEos特征为Cd101阴性/Siglecf中表达。 补充依据：2026嗜酸指南(PMID:42033750 Sec 2.6.2)给出鼠嗜酸核心五联Siglecf/Alox15/F5/Syne1/Ccr3；Gurtner综述(PMID:37326974 JEM 2023)与Nat Protoc(PMID:38504138)确立稳态肺实质rEos(Siglec-Fint Sell/CD62L+ Cd101lo)及B-Eos特征，强调禁用FACS高速分选(70 psi致RIN<3.5)，改用Siglec-F MACS+微孔捕获(RIN>7)，并警惕Il5-tg鼠成熟度偏低偏差。 补充依据：Moon等(PMID:36790376 Fig.E5A)提示肺组织嗜酸Ccr3表达低于外周血嗜酸，且过敏原激发后BAL中可检出巨噬吞噬嗜酸形成的双阳性复合物，注释时须与游离嗜酸及双细胞严格鉴别。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:38504138 (Nat Protoc 2024, Fig. 1 & Fig. 6); PMID:37326974 (JEM 2023, rEos vs B-Eos); PMID:42033750 (JLB 2026, Sec 2.6.2 & 3.7); PMID:36790376 (AJRCCM 2023, Fig.1 & Fig.E5A 肺嗜酸Ccr3与吞噬双阳性鉴别); PMID:40524528(PMC13139791); PMID:41445736(PMC12723145)",
+    "cm3_evidence": "CM3清洗归并最高PMID=4 | MGI Top: Siglecf(4), Ccr3(2), Il5ra(2), Epx(2), Alox15(2), Adgre1(2)"
+  },
+  "Inflammatory Eosinophil (iEos)": {
+    "id": "MLB-10",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "炎症募集型肺嗜酸性粒细胞 (iEos)",
+    "cell_ontology_id": "CL_0000771",
+    "lung_expected": "高（OVA/HDM模型剧烈浸润）",
+    "balf_expected": "极高（OVA/HDM BALF主群）",
+    "positive_markers": [
+      "Siglecf",
+      "Ccr3",
+      "Epx",
+      "Prg2",
+      "Cd101",
+      "Il4",
+      "Il13",
+      "Ptgs2",
+      "Cd80",
+      "Cd274",
+      "Il1rn"
+    ],
+    "auxiliary_markers": [
+      "Ccl3",
+      "Ccl4",
+      "Il1rl1",
+      "Il5ra",
+      "Alox15",
+      "Retnlg",
+      "Il1b",
+      "Il16",
+      "Vegfa",
+      "Tnf",
+      "Cxcl2",
+      "F5",
+      "Syne1"
+    ],
+    "negative_markers": [
+      "Itgax",
+      "Marco",
+      "Ly6g",
+      "Mcpt8"
+    ],
+    "annotation_notes": "OVA/HDM气道炎症核心效应群（直接对应动物BALF EOS%终点），特征为Siglecf(hi)Cd101+Ptgs2+Il4/Il13+；解离须防RNase并开intron比对。 补充依据：整合Gurtner等(PMID:38504138 Nat Protoc Fig. 6 & Fig. 7; PMID:37326974 JEM 2023)两大炎症激活态：①支气管周变应性iEos(Siglec-Fhi Sell- Cd101hi)；②IL-33/NF-κB/MAPK驱动的A-Eos(Cd80+ Cd274/PD-L1+ Ptgs2+ Il1rn+ Il1b+ Il16+ Vegfa+ Tnf+ Ccl3+ Cxcl2+)。10x 3′/5′ 全转录组保持 Cell Ranger ≥7.0 默认内含子计数（BD Rhapsody 保持 Exclude Intronic Reads = FALSE），并基于原始未过滤矩阵评估低 UMI 细胞判定与过滤前后留存（PMID:42033750）。 补充依据：Moon等(PMID:36790376 Fig.E5A)提示肺组织嗜酸Ccr3表达低于外周血嗜酸，且过敏原激发后BAL中可检出巨噬吞噬嗜酸形成的双阳性复合物，注释时须与游离嗜酸及双细胞严格鉴别。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:38504138 (Nat Protoc 2024, Fig. 6–7 A-Eos); PMID:37326974 (JEM 2023, iEos & A-Eos); PMID:42033750 (JLB 2026, Sec 2.6.2 & 3.1–3.6); PMID:36790376 (AJRCCM 2023, Fig.1 & Fig.E5A 肺嗜酸Ccr3与吞噬双阳性鉴别); PMID:40524528(PMC13139791); PMID:41445736(PMC12723145)",
+    "cm3_evidence": "CM3清洗归并最高PMID=4 | MGI Top: Siglecf(4), Ccr3(2), Il5ra(2), Epx(2), Alox15(2), Adgre1(2)"
+  },
+  "Mature Neutrophil": {
+    "id": "MLB-11",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "成熟肺中性粒细胞",
+    "cell_ontology_id": "CL_0000775",
+    "lung_expected": "中（重症/混合粒细胞型升高）",
+    "balf_expected": "低–中",
+    "positive_markers": [
+      "Ly6g",
+      "S100a8",
+      "S100a9",
+      "Retnlg",
+      "Csf3r",
+      "Cxcr2",
+      "Mmp9",
+      "Clec4d",
+      "Ccl6",
+      "C5ar1",
+      "Ccr1",
+      "Ccrl2"
+    ],
+    "auxiliary_markers": [
+      "Gsr",
+      "Cxcr1",
+      "Sell",
+      "Stfa2l1",
+      "Dusp1",
+      "Fos",
+      "Fxyd5",
+      "Btg1",
+      "Grina",
+      "Il1r2",
+      "Mmp8",
+      "G0s2",
+      "Cxcl2"
+    ],
+    "negative_markers": [
+      "Siglecf",
+      "Ccr3",
+      "Csf1r",
+      "Cd3e"
+    ],
+    "annotation_notes": "Ly6g偶有dropout，须联用S100a8/S100a9/Retnlg/Csf3r/Cxcr2；过滤阈值须放宽以免误删。 补充依据：精准对接Xie等(PMID:32719519 Nat Immunol MOESM3 Table 3 & Table 4)G4(Retnlg/Mmp8/S100a8/S100a9/Ly6g)与外周成熟G5a(Ccl6/Clec4d/Dusp1/Fos/Il1b/Csf3r)；同时对接PNAS 2021 BALB/c激素抵抗肺中性粒(PMID:33397719 sd02 Cl3 & sd03 Neutrophil module: S100a8/9/Il1b/Csf3r/C5ar1/Ccr1/Ccrl2/Cxcl2/G0s2/Il1r2/Mmp9)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:32719519 (Nat Immunol 2020, MOESM3 Table 3 G4–G5a & Table 4 Maturation); PMID:33397719 (PNAS 2021, sd02 Cl3 & sd03 Neutrophil module); PMID:34001893(PMC8129206); PMID:38317239(PMC10845530)",
+    "cm3_evidence": "CM3清洗归并最高PMID=19 | MGI Top: S100a9(19), S100a8(19), Ly6g(19), Itgam(9), Retnlg(8)"
+  },
+  "Immature / Bone Marrow-Mobilized Neutrophil": {
+    "id": "MLB-12",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "未成熟/骨髓动员型中性粒细胞",
+    "cell_ontology_id": "CL_0000775",
+    "lung_expected": "极低–低（急性重度激发升高）",
+    "balf_expected": "极低",
+    "positive_markers": [
+      "Ngp",
+      "Camp",
+      "Ltf",
+      "Mmp8",
+      "Cebpe",
+      "Chil3",
+      "Ly6g",
+      "S100a8",
+      "Lcn2",
+      "Ifitm6",
+      "Cd177"
+    ],
+    "auxiliary_markers": [
+      "Elane",
+      "Mpo",
+      "Prtn3",
+      "Retnlg",
+      "Ms4a3",
+      "Cybb",
+      "Wfdc21",
+      "Stmn1"
+    ],
+    "negative_markers": [
+      "Cxcr2",
+      "Csf1r",
+      "Siglecf"
+    ],
+    "annotation_notes": "高表达初级/次级颗粒基因Ngp/Camp/Ltf/Mmp8/Cebpe。 补充依据：完整映射Xie等(PMID:32719519 MOESM3 Table 3)骨髓动员序列：G1早幼粒(Elane/Prtn3/Mpo/Ms4a3)→G2增殖中幼粒(Chil3/Camp/Stmn1/Ngp)→G3未成熟杆状核(Ltf/Ngp/Camp/Ifitm6/Lcn2/Ly6g/Cybb/Cd177)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:32719519 (Nat Immunol 2020, MOESM3 Table 3 G0–G3 & Table 4 Azurophil/Specific granules); PMID:34001893(PMC8129206)",
+    "cm3_evidence": "CM3清洗归并最高PMID=19 | MGI Top: S100a9(19), S100a8(19), Ly6g(19), Itgam(9), Retnlg(8)"
+  },
+  "Inflammatory / ISG+ Neutrophil": {
+    "id": "MLB-13",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "炎症/干扰素激活型肺中性粒细胞",
+    "cell_ontology_id": "CL_0000775",
+    "lung_expected": "低–中（LPS/激素抵抗/重度模型升高）",
+    "balf_expected": "低–中",
+    "positive_markers": [
+      "Ly6g",
+      "Il1b",
+      "Cxcl2",
+      "Ccl3",
+      "Ccl4",
+      "Isg15",
+      "Ifit1",
+      "Cxcr4",
+      "Rtp4",
+      "Rsad2",
+      "Ifitm3",
+      "Oasl2",
+      "Ifit3",
+      "Irf7"
+    ],
+    "auxiliary_markers": [
+      "Icam1",
+      "Nfkbia",
+      "Ptgs2",
+      "Ly6e",
+      "Ifi27l2a",
+      "Cebpb",
+      "Msrb1"
+    ],
+    "negative_markers": [
+      "Siglecf",
+      "Csf1r",
+      "Cd3e"
+    ],
+    "annotation_notes": "对应激素抵抗型/中性粒细胞性哮喘炎症放大亚群（可对照地塞米松DEX阳性药组响应）。 补充依据：精准对应Xie等(PMID:32719519 MOESM3 Table 3)G5b干扰素应答中性粒(Isg15/Rtp4/Rsad2/Ifitm3/Oasl2/Ly6e/Ifit3/Ifit1/Irf7)，并与PNAS 2021(PMID:33397719)HDM+LPS激素抵抗急性加重中性粒活化谱对照。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:32719519 (Nat Immunol 2020, MOESM3 Table 3 G5b); PMID:33397719 (PNAS 2021, sd02 Cl3); PMID:34001893(PMC8129206); PMID:38317239(PMC10845530)",
+    "cm3_evidence": "CM3清洗归并最高PMID=19 | MGI Top: S100a9(19), S100a8(19), Ly6g(19), Itgam(9), Retnlg(8)"
+  },
+  "Aged / Senescent Neutrophil (G5c, Cxcr4hi)": {
+    "id": "MLB-14",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "衰老/终末活化中性粒细胞 (G5c)",
+    "cell_ontology_id": "CL_0000775",
+    "lung_expected": "中（炎症迁延/激素抵抗加重升高）",
+    "balf_expected": "中–高（气道滞留终末中性粒）",
+    "positive_markers": [
+      "Cxcr4",
+      "Il1b",
+      "Lst1",
+      "Ifitm2",
+      "Csf3r",
+      "Tsc22d3",
+      "Btg1",
+      "Dusp1",
+      "Fgl2"
+    ],
+    "auxiliary_markers": [
+      "S100a8",
+      "S100a9",
+      "Ly6g",
+      "Cst3",
+      "Pla2g7",
+      "Icam1",
+      "Cd47"
+    ],
+    "negative_markers": [
+      "Sell",
+      "Cxcr2",
+      "Ltf",
+      "Ngp",
+      "Siglecf",
+      "Ccr3"
+    ],
+    "annotation_notes": "亚群来源：精准对应PMID:32719519(MOESM3 Table 3 G5c & Table 4 Neutrophil Aging)：Cxcr4上调而Sell(CD62L)与Cxcr2下调，高表达Tsc22d3/Il1b/Fgl2/Lst1，直接桥接人全血hG5c(CXCR4/TSC22D3/CXCL8)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:32719519 (Nat Immunol 2020, MOESM3 Table 3 G5c & Table 4 Aging); PMID:32810438(PMC7405822, 跨物种衰老中性粒对照)",
+    "cm3_evidence": "CM3鼠肺Neutrophil支持: S100a8/S100a9/Ly6g/Il1b/Csf3r"
+  },
+  "Basophil": {
+    "id": "MLB-15",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "肺嗜碱性粒细胞",
+    "cell_ontology_id": "CL_0000767",
+    "lung_expected": "低",
+    "balf_expected": "极低–低",
+    "positive_markers": [
+      "Mcpt8",
+      "Cd200r3",
+      "Prss34",
+      "Fcer1a",
+      "Ms4a2",
+      "Gata2",
+      "Hdc",
+      "Cpa3",
+      "Clec12a",
+      "Alox15",
+      "Il6",
+      "Cyp11a1",
+      "Ccl3",
+      "Ccl4"
+    ],
+    "auxiliary_markers": [
+      "Il4",
+      "Cd63",
+      "Alox5",
+      "Csf1",
+      "Ier3",
+      "Il13"
+    ],
+    "negative_markers": [
+      "Tpsb2",
+      "Mcpt4",
+      "Cma1",
+      "Kit",
+      "Epx"
+    ],
+    "annotation_notes": "Mcpt8与Prss34为小鼠嗜碱高度特异基因，可与肥大细胞(Kit+Tpsb2+Mcpt4+)完美分离。 激素抵抗模型依据：PNAS 2021 BALB/c哮喘加重模型(PMID:33397719 sd02 Cl19 & sd08A/B & 正文)证实肺嗜碱粒细胞(Ms4a2/Fcer1a/Cd200r3/Gata2/Alox15/Il6/Cyp11a1/Ccl3/Ccl4)是地塞米松(DEX)抵抗型IL-4/IL-13三大主要来源之一！2026指南(PMID:42033750 Sec 2.6.2)确认Mcpt8/Cd200r3/Clec12a为小鼠嗜碱标准三联。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:33397719 (PNAS 2021, sd02 Cl19 & sd08A/B DEX-resistant Basophil); PMID:42033750 (JLB 2026, Sec 2.6.2); PMID:41445736(PMC12723145); PMID:30814501(PMC6393476)",
+    "cm3_evidence": "CM3清洗归并最高PMID=3 | MGI Top: Cd200r3(3), Mcpt8(3), Fcer1a(2), Ptprc(1), Hdc(1), Csf1(1)"
+  },
+  "Mucosal Mast cell (MMC)": {
+    "id": "MLB-16",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "黏膜型肥大细胞 (MMC)",
+    "cell_ontology_id": "CL_0000097",
+    "lung_expected": "极低–低（过敏激发后气道上皮内增生）",
+    "balf_expected": "极低",
+    "positive_markers": [
+      "Cpa3",
+      "Kit",
+      "Mcpt1",
+      "Mcpt2",
+      "Fcer1a",
+      "Ms4a2",
+      "Gata2",
+      "Itgae"
+    ],
+    "auxiliary_markers": [
+      "Il13",
+      "Areg",
+      "Alox5",
+      "Hdc"
+    ],
+    "negative_markers": [
+      "Mcpt8",
+      "Prss34",
+      "Cma1",
+      "Mcpt4"
+    ],
+    "annotation_notes": "OVA/HDM激发后特异性扩增于气道黏膜层，高表达Mcpt1/Mcpt2与上皮归巢整合素Itgae(CD103)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:41445736(PMC12723145); PMID:40399607(PMC12133579)",
+    "cm3_evidence": "CM3清洗归并最高PMID=2 | MGI Top: Cpa3(2), Ccl4(1), Ccl3(1), Mcpt8(1), Cd200r3(1), Cyp11a1(1)"
+  },
+  "Connective Tissue Mast cell (CTMC)": {
+    "id": "MLB-17",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "结缔组织型肥大细胞 (CTMC)",
+    "cell_ontology_id": "CL_0000097",
+    "lung_expected": "极低–低（大气道壁与血管周）",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Cpa3",
+      "Kit",
+      "Tpsb2",
+      "Tpsab1",
+      "Mcpt4",
+      "Cma1",
+      "Hdc",
+      "Gata2"
+    ],
+    "auxiliary_markers": [
+      "Mrgprb2",
+      "Fcer1a",
+      "Ms4a2",
+      "Areg"
+    ],
+    "negative_markers": [
+      "Mcpt8",
+      "Mcpt1",
+      "Mcpt2",
+      "Epx"
+    ],
+    "annotation_notes": "高表达类胰蛋白酶(Tpsb2)与糜酶(Cma1/Mcpt4)及Mrgprb2，直接介导气道平滑肌速发痉挛。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:41445736(PMC12723145); PMID:40399607(PMC12133579)",
+    "cm3_evidence": "CM3清洗归并最高PMID=2 | MGI Top: Cpa3(2), Ccl4(1), Ccl3(1), Mcpt8(1), Cd200r3(1), Cyp11a1(1)"
+  },
+  "cDC1 (Xcr1+ Clec9a+ CD103+)": {
+    "id": "MLB-18",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "肺经典树突状细胞1型 (cDC1)",
+    "cell_ontology_id": "CL_0000990",
+    "lung_expected": "低",
+    "balf_expected": "极低",
+    "positive_markers": [
+      "Clec9a",
+      "Xcr1",
+      "Irf8",
+      "Batf3",
+      "Itgae",
+      "Naaa",
+      "Cd24a",
+      "Flt3"
+    ],
+    "auxiliary_markers": [
+      "H2-Aa",
+      "H2-Ab1",
+      "Cd74",
+      "Itgax",
+      "Wdfy4",
+      "Cst3",
+      "H2-DMb1",
+      "Rtl8a"
+    ],
+    "negative_markers": [
+      "Cd209a",
+      "Mgl2",
+      "Sirpa",
+      "Siglech",
+      "Ccr7"
+    ],
+    "annotation_notes": "高表达CD103(Itgae)/Clec9a/Xcr1/Irf8，与cDC2及mregDC边界清晰。 补充依据：PNAS 2021 BALB/c肺图谱(PMID:33397719 sd02 Cl15)验证Naaa/Cst3/H2-DMb1/H2-Ab1/H2-Eb1。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:33397719 (PNAS 2021, sd02 Cl15 cDC1); PMID:39843887(PMC11754877); PMID:30814501(PMC6393476)",
+    "cm3_evidence": "CM3清洗归并最高PMID=10 | MGI Top: Itgax(10), Ccr7(7), Cd74(7), Fscn1(5), H2-Aa(5)"
+  },
+  "cDC2 (Mgl2+ Cd209a+ / CD11b+ DC)": {
+    "id": "MLB-19",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "肺经典树突状细胞2型 (cDC2)",
+    "cell_ontology_id": "CL_0000990",
+    "lung_expected": "低–中（过敏致敏/激发核心扩张）",
+    "balf_expected": "低",
+    "positive_markers": [
+      "Cd209a",
+      "Mgl2",
+      "Clec10a",
+      "Sirpa",
+      "Itgam",
+      "H2-Ab1",
+      "Irf4",
+      "Flt3"
+    ],
+    "auxiliary_markers": [
+      "Cd74",
+      "Itgax",
+      "Klf4",
+      "Ccl17",
+      "Il1rl1",
+      "Cd86",
+      "H2-DMb1",
+      "Crip1",
+      "Ifi30",
+      "S100a4",
+      "Gm2a"
+    ],
+    "negative_markers": [
+      "Clec9a",
+      "Xcr1",
+      "Siglech",
+      "C1qa",
+      "Fcgr1"
+    ],
+    "annotation_notes": "2025 Nat Commun (PMC11754877)证实Mgl2+ cDC2特异性协调过敏气道T2而非Th17炎症；须排除Fcgr1+C1qa+巨噬。 补充依据：PNAS 2021 BALB/c肺图谱(PMID:33397719 sd02 Cl11)高显著验证Cd209a(logFC 2.54)/H2-DMb1/Cst3/H2-Aa/H2-Ab1。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:33397719 (PNAS 2021, sd02 Cl11 cDC2/moDC); PMID:39843887(PMC11754877)",
+    "cm3_evidence": "CM3清洗归并最高PMID=10 | MGI Top: Itgax(10), Ccr7(7), Cd74(7), Fscn1(5), H2-Aa(5)"
+  },
+  "Monocyte-derived Inflammatory DC (moDC)": {
+    "id": "MLB-20",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "单核来源炎症型 DC (Inf-cDC2/moDC)",
+    "cell_ontology_id": "CL_0000451",
+    "lung_expected": "低–中（过敏激发期募集）",
+    "balf_expected": "低",
+    "positive_markers": [
+      "Ccr2",
+      "Cd209a",
+      "Fcgr1",
+      "H2-Ab1",
+      "Cd74",
+      "Itgam",
+      "Ccl17",
+      "Il1b"
+    ],
+    "auxiliary_markers": [
+      "Ly6c2",
+      "Fcer1a",
+      "Itgax",
+      "Sirpa",
+      "Ccl22"
+    ],
+    "negative_markers": [
+      "Clec9a",
+      "Siglech",
+      "Siglecf",
+      "Lyve1"
+    ],
+    "annotation_notes": "位于经典单核与cDC2过渡态，共表达Ccr2/Fcgr1与Cd209a/H2-Ab1/Ccl17，在过敏炎症期大量扩增。 蛋白分选文献中又称MAR-1+(对应FcεRIα/Fcer1a与FcγRI/Fcgr1交叉识别)炎症cDC2。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:39843887(PMC11754877); PMID:31481690(PMC6722135)",
+    "cm3_evidence": "CM3清洗归并最高PMID=10 | MGI Top: Itgax(10), Ccr7(7), Cd74(7), Fscn1(5), H2-Aa(5)"
+  },
+  "Migratory / mregDC (Ccr7+ Fscn1+)": {
+    "id": "MLB-21",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "迁移/成熟调节型 DC (mregDC)",
+    "cell_ontology_id": "CL_0000451",
+    "lung_expected": "极低–低（抗原摄取后活化升高）",
+    "balf_expected": "极低",
+    "positive_markers": [
+      "Ccr7",
+      "Fscn1",
+      "Ccl17",
+      "Ccl22",
+      "Cd200",
+      "Cd40",
+      "Cd83",
+      "Marcksl1"
+    ],
+    "auxiliary_markers": [
+      "Il4i1",
+      "Cd274",
+      "Pdcd1lg2",
+      "Socs2",
+      "Relb",
+      "H2-Ab1"
+    ],
+    "negative_markers": [
+      "C1qa",
+      "Siglecf",
+      "Ly6g",
+      "Cd3e"
+    ],
+    "annotation_notes": "携带过敏原迁移至纵隔淋巴结启动Th2并分泌Ccl17/Ccl22趋化Th2回巢。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:39843887(PMC11754877); PMID:37291214(PMC10287567)",
+    "cm3_evidence": "CM3清洗归并最高PMID=10 | MGI Top: Itgax(10), Ccr7(7), Cd74(7), Fscn1(5), H2-Aa(5)"
+  },
+  "pDC (Siglech+ Bst2+)": {
+    "id": "MLB-22",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "肺浆细胞样树突状细胞 (pDC)",
+    "cell_ontology_id": "CL_0000784",
+    "lung_expected": "极低–低",
+    "balf_expected": "极低",
+    "positive_markers": [
+      "Siglech",
+      "Bst2",
+      "Ccr9",
+      "Tcf4",
+      "Irf8",
+      "Pacsin1",
+      "Ly6d",
+      "Cox6a2"
+    ],
+    "auxiliary_markers": [
+      "Cd74",
+      "Irf7",
+      "Klra17",
+      "Runx2",
+      "Ctsl",
+      "Klk1b27",
+      "Rnase6",
+      "Lair1"
+    ],
+    "negative_markers": [
+      "Cd19",
+      "Ms4a1",
+      "Cd209a",
+      "Clec9a"
+    ],
+    "annotation_notes": "小鼠pDC用Siglech/Bst2/Ccr9/Pacsin1（人用LILRA4/CLEC4C，跨物种无直系同源）。 补充依据：PNAS 2021 BALB/c肺图谱(PMID:33397719 sd02 Cl13)验证Siglech(2.87)/Bst2(3.02)/Ctsl/Ccr9/Tcf4/Rnase6。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:33397719 (PNAS 2021, sd02 Cl13 pDC); PMID:30814501(PMC6393476); PMID:41445736(PMC12723145)",
+    "cm3_evidence": "CM3清洗归并最高PMID=8 | MGI Top: Siglech(8), Bst2(2), Ccr9(2), Ptprc(2), Ly6c2(1), Cox6a2(1)"
+  },
+  "Naive CD4+ T cell": {
+    "id": "MLB-23",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "初始 CD4+ T 细胞",
+    "cell_ontology_id": "CL_0000895",
+    "lung_expected": "中–高",
+    "balf_expected": "低–中",
+    "positive_markers": [
+      "Cd3e",
+      "Cd3d",
+      "Cd4",
+      "Ccr7",
+      "Sell",
+      "Lef1",
+      "Tcf7",
+      "Il7r"
+    ],
+    "auxiliary_markers": [
+      "Igfbp4",
+      "Satb1",
+      "Lat",
+      "Cd5",
+      "Actn1",
+      "Ms4a4b",
+      "Klf2",
+      "S1pr1"
+    ],
+    "negative_markers": [
+      "Cd44",
+      "Cd8a",
+      "Foxp3",
+      "Gata3",
+      "Rorc"
+    ],
+    "annotation_notes": "Ccr7+Sell+Lef1+Tcf7+代表未活化初始池。 补充依据：Tibbitt等(PMID:31231035 Immunity mmc4 Cl8 & mmc5 cl8 naive)验证HDM肺/淋巴结初始CD4+ T标志：Ccr7/Sell/Satb1/Lef1/Igfbp4/Tcf7/S1pr1/Klf2。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:31231035 (Immunity 2019, mmc2 Cl2, mmc4 Cl8 & mmc5 cl8 naive); PMID:41445736(PMC12723145); PMID:38317239(PMC10845530)",
+    "cm3_evidence": "CM3清洗归并最高PMID=31 | MGI Top: Cd3e(31), Cd3d(16), Cd3g(14), Cd4(12), Lef1(6), Thy1(5)"
+  },
+  "Tissue-Resident Memory CD4+ T (TRM)": {
+    "id": "MLB-24",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "肺组织驻留记忆 CD4+ T (TRM)",
+    "cell_ontology_id": "CL_4033038",
+    "lung_expected": "中（慢性/迁延期哮喘长期滞留肺壁）",
+    "balf_expected": "中",
+    "positive_markers": [
+      "Cd3e",
+      "Cd4",
+      "Cd44",
+      "Cd69",
+      "Itga1",
+      "Cxcr6",
+      "Il7r",
+      "Cd40lg",
+      "Rbpj",
+      "Id2",
+      "Maf",
+      "Ccr2"
+    ],
+    "auxiliary_markers": [
+      "Rora",
+      "S100a4",
+      "Vps37b",
+      "Bhlhe40",
+      "Tmem176a",
+      "Tmem176b",
+      "Btg1",
+      "S100a11",
+      "Ahnak",
+      "Anxa2"
+    ],
+    "negative_markers": [
+      "Ccr7",
+      "Sell",
+      "S1pr1",
+      "Klf2",
+      "Cd8a"
+    ],
+    "annotation_notes": "特征为Cd69/Itga1(CD49a)/Cxcr6高而淋巴结迁出受体S1pr1/Klf2/Sell缺失，是哮喘反复复发的局部记忆源。 补充依据：Tibbitt等(PMID:31231035 Immunity mmc4 Cl0 & mmc2 Cl3)鉴定气道组织定居记忆CD4+ T(Cxcr6/Rbpj/Maf/Id2/S100a11)及激活记忆群(Tmem176a/Tmem176b/Tcf7/Il18r1)。 【本体核对】对应 CL:4033038 (lung resident memory CD4-positive, alpha-beta T cell)，区别于中央记忆 CL:0000904；复验时须核对肺局部定居标志与组织来源证据。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:31231035 (Immunity 2019, mmc2 Cl2–3 & mmc4 Cl0/Cl5); PMID:41445736(PMC12723145); PMID:38317239(PMC10845530)",
+    "cm3_evidence": "CM3清洗归并最高PMID=12 | MGI Top: Cd4(12), Lag3(3), Mki67(2), Tnfrsf4(2), Ctla4(2)"
+  },
+  "Pathogenic Lung Th2 (ST2+ Th2)": {
+    "id": "MLB-25",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "致病性肺 Th2 细胞 (ST2+ Th2)",
+    "cell_ontology_id": "CL_0000546",
+    "lung_expected": "低–中（OVA/HDM模型核心扩张）",
+    "balf_expected": "中–高",
+    "positive_markers": [
+      "Cd3e",
+      "Cd4",
+      "Gata3",
+      "Il1rl1",
+      "Il4",
+      "Il5",
+      "Il13",
+      "Areg",
+      "Igfbp7",
+      "Plac8",
+      "Bhlhe40",
+      "Pparg",
+      "Fgl2",
+      "Ltb4r1",
+      "Il17rb",
+      "Ccr8"
+    ],
+    "auxiliary_markers": [
+      "Batf",
+      "Ccr4",
+      "Cd44",
+      "Cd200",
+      "Tnfrsf4",
+      "Epas1",
+      "Rbpj",
+      "Cxcr6",
+      "Hlf",
+      "Rgs1",
+      "Gclc"
+    ],
+    "negative_markers": [
+      "Foxp3",
+      "Rorc",
+      "Cd8a",
+      "Ccr7",
+      "Tbx21"
+    ],
+    "annotation_notes": "【必避陷阱】与ILC2共享Gata3/Il1rl1/Il5/Il13/Areg！必须以Cd3e/Cd3d/Cd4/Trac(+)锁定Th2、阴性定为ILC2。 核心依据：精准融合PMID:31231035(mmc2 Cl4, mmc4 Cl3, mmc5 cl3 d15 Th2 & mmc7)逾百个HDM气道致病性Th2特异基因：除经典Il1rl1(ST2)/Gata3/Il13/Il5外，高度富集Igfbp7/Plac8/Bhlhe40/Pparg(脂质代谢核心)/Fgl2/Ltb4r1/Il17rb/Ccr8/Epas1/Cxcr6/Rbpj，且d10早期Th2高表达Cd200/Il4/Tox2(mmc5 cl6)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:31231035 (Immunity 2019, mmc2 Cl4, mmc4 Cl3/Cl6, mmc5 cl3 d15 Th2 & mmc7 GO脂质代谢); PMID:41445736(PMC12723145); PMID:38317239(PMC10845530)",
+    "cm3_evidence": "CM3清洗归并最高PMID=31 | MGI Top: Cd3e(31), Cd3d(16), Cd3g(14), Cd4(12), Lef1(6), Thy1(5)"
+  },
+  "Th1 CD4+ T cell": {
+    "id": "MLB-26",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "肺 Th1 细胞",
+    "cell_ontology_id": "CL_0000545",
+    "lung_expected": "低–中",
+    "balf_expected": "低",
+    "positive_markers": [
+      "Cd3e",
+      "Cd4",
+      "Tbx21",
+      "Cxcr3",
+      "Ifng",
+      "Ccl5",
+      "Nkg7",
+      "Il12rb2"
+    ],
+    "auxiliary_markers": [
+      "Stat1",
+      "Gzmk",
+      "Cd44",
+      "Ly6c2",
+      "Ms4a4b",
+      "Ctsw",
+      "Dusp2"
+    ],
+    "negative_markers": [
+      "Gata3",
+      "Il1rl1",
+      "Rorc",
+      "Foxp3",
+      "Cd8a"
+    ],
+    "annotation_notes": "Th1/Th2平衡对照亚群。 补充依据：Tibbitt等(PMID:31231035 Immunity mmc2 Cl5 & 正文Fig. 1G)验证HDM小鼠肺Th1群高表达Ccl5/Gzmk/Ms4a4b/Cxcr3/Tbx21/Nkg7/Ctsw(注：未体外刺激时Ifng mRNA表达较低)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:31231035 (Immunity 2019, mmc2 Cl5 & Fig. 1G); PMID:41445736(PMC12723145)",
+    "cm3_evidence": "CM3清洗归并最高PMID=12 | MGI Top: Cd4(12), Lag3(3), Mki67(2), Tnfrsf4(2), Ctla4(2)"
+  },
+  "Th17 CD4+ T cell": {
+    "id": "MLB-27",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "肺 Th17 细胞",
+    "cell_ontology_id": "CL_0000899",
+    "lung_expected": "低–中（混合/重症哮喘升高）",
+    "balf_expected": "低",
+    "positive_markers": [
+      "Cd3e",
+      "Cd4",
+      "Rorc",
+      "Il17a",
+      "Il17f",
+      "Il23r",
+      "Ccr6",
+      "Il1r1"
+    ],
+    "auxiliary_markers": [
+      "Tmem176a",
+      "Tmem176b",
+      "Stat3",
+      "Cd44"
+    ],
+    "negative_markers": [
+      "Trdc",
+      "Sox13",
+      "Blk",
+      "Foxp3",
+      "Gata3"
+    ],
+    "annotation_notes": "与γδT17共享Rorc/Il17a/Tmem176a/b，须以Cd4(+)且Trdc/Sox13/Blk(-)区分αβ Th17与γδT17。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:38317239(PMC10845530); PMID:41445736(PMC12723145)",
+    "cm3_evidence": "CM3清洗归并最高PMID=31 | MGI Top: Cd3e(31), Cd3d(16), Cd3g(14), Lef1(6), Thy1(5), Nkg7(5)"
+  },
+  "ISG+ Type-I IFN-Responsive CD4+ T cell": {
+    "id": "MLB-28",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "I型干扰素应答 CD4+ T细胞 (ISG+ Th)",
+    "cell_ontology_id": "CL_0000624",
+    "lung_expected": "低–中（HDM/LPS或病毒诱发加重升高）",
+    "balf_expected": "低–中",
+    "positive_markers": [
+      "Cd3e",
+      "Cd4",
+      "Isg15",
+      "Ifit3",
+      "Ifit1",
+      "Mx1",
+      "Mx2",
+      "Oasl2",
+      "Rsad2",
+      "Stat1"
+    ],
+    "auxiliary_markers": [
+      "Cmpk2",
+      "Isg20",
+      "Usp18",
+      "Ifi204",
+      "Stat2",
+      "Trim30d"
+    ],
+    "negative_markers": [
+      "Cd8a",
+      "Cd8b1",
+      "Cd79a",
+      "Ly6g",
+      "Siglecf"
+    ],
+    "annotation_notes": "亚群来源：PMID:31231035(mmc2 Cl6 & mmc4 Cl7 & Fig. 2)证实HDM暴露后肺内可独立聚出强烈ISG应答的CD4+ T群(含Foxp3+与Foxp3-细胞，不依赖Ifnar1/2高表达)，直接对应人哮喘气道CD4 ThIFNR(ISG15)(PMID:37146132)及人全血ISG+ T(HWB-41)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:31231035 (Immunity 2019, mmc2 Cl6 & mmc4 Cl7 & Fig. 2); PMID:37146132 (Sci Immunol 2023, Data S4 CD4 ThIFNR); PMID:34062119(PMC8238499, Azimuth外周免疫参考); PMID:42025535(PMC13105851, 儿童免疫图谱)",
+    "cm3_evidence": "CM3鼠肺CD4+ T支持: Cd3e/Cd4/Stat1"
+  },
+  "Regulatory T cell (Treg, incl. ST2+ Treg)": {
+    "id": "MLB-29",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "调节性 T 细胞 (含 ST2+ 修复型 Treg)",
+    "cell_ontology_id": "CL_0000815",
+    "lung_expected": "低–中",
+    "balf_expected": "低–中",
+    "positive_markers": [
+      "Cd3e",
+      "Cd4",
+      "Foxp3",
+      "Il2ra",
+      "Ctla4",
+      "Ikzf2",
+      "Tnfrsf18",
+      "Tnfrsf4",
+      "Neb",
+      "Tigit",
+      "Itgae",
+      "Klrg1",
+      "Lrrc32"
+    ],
+    "auxiliary_markers": [
+      "Il1rl1",
+      "Gata3",
+      "Ccr8",
+      "Il10",
+      "Izumo1r",
+      "Areg",
+      "Glrx",
+      "Arl5a",
+      "Icos",
+      "Socs2",
+      "Ccr2"
+    ],
+    "negative_markers": [
+      "Cd8a",
+      "Il17a",
+      "Il5",
+      "Ncr1"
+    ],
+    "annotation_notes": "肺组织修复型Treg可共表达Il1rl1(ST2)与Gata3，务必先凭Foxp3/Il2ra/Ctla4(+)锁定Treg，勿误划为Th2！ 补充依据：Tibbitt等(PMID:31231035 Immunity mmc2 Cl1 & mmc4 Cl1/Cl2)细化气道效应Treg(Foxp3/Neb/Ctla4/Itgae/Tigit/Klrg1/Il10/Glrx)与静息/胸腺源Treg(Ikzf2/Lrrc32/Sell/Izumo1r(旧名Folr4))。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:31231035 (Immunity 2019, mmc2 Cl1 & mmc4 Cl1–2); PMID:41445736(PMC12723145)",
+    "cm3_evidence": "CM3清洗归并最高PMID=17 | MGI Top: Foxp3(17), Cd4(7), Il2ra(6), Cd3e(4), Ctla4(3)"
+  },
+  "Naive CD8+ T cell": {
+    "id": "MLB-30",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "初始 CD8+ T 细胞",
+    "cell_ontology_id": "CL_0000900",
+    "lung_expected": "中",
+    "balf_expected": "低",
+    "positive_markers": [
+      "Cd3e",
+      "Cd8a",
+      "Cd8b1",
+      "Ccr7",
+      "Sell",
+      "Lef1",
+      "Tcf7",
+      "Dapl1"
+    ],
+    "auxiliary_markers": [
+      "Il7r",
+      "Satb1",
+      "Cd3d"
+    ],
+    "negative_markers": [
+      "Cd4",
+      "Gzmb",
+      "Nkg7",
+      "Ccl5",
+      "Ncr1"
+    ],
+    "annotation_notes": "Cd8a+Cd8b1+Ccr7+Sell+初始态。",
+    "evidence_level": "A级（全文文献 + CM3交叉）",
+    "literature_evidence": "PMID:41445736(PMC12723145)",
+    "cm3_evidence": "CM3清洗归并最高PMID=14 | MGI Top: Cd8a(14), Cd3e(5), Gzmb(4), Klrc1(3), Lag3(3)"
+  },
+  "Effector / Memory CD8+ T cell": {
+    "id": "MLB-31",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "效应/记忆 CD8+ T 细胞",
+    "cell_ontology_id": "CL_0000625",
+    "lung_expected": "中",
+    "balf_expected": "低–中",
+    "positive_markers": [
+      "Cd3e",
+      "Cd8a",
+      "Cd8b1",
+      "Ccl5",
+      "Nkg7",
+      "Gzmk",
+      "Gzmb",
+      "Cxcr3"
+    ],
+    "auxiliary_markers": [
+      "Prf1",
+      "Klrc1",
+      "Cd44",
+      "Cd69",
+      "Itgae",
+      "Eomes",
+      "Ms4a4b",
+      "Thy1",
+      "Il13"
+    ],
+    "negative_markers": [
+      "Cd4",
+      "Ncr1",
+      "Foxp3",
+      "Ccr7"
+    ],
+    "annotation_notes": "高表达Ccl5/Nkg7/Gzmk/Gzmb，肺驻留记忆CD8+ TRM另高表达Cd69/Itgae(CD103)；以Cd3e/Cd8b1(+)区分NK。 激素抵抗模型依据：PNAS 2021 BALB/c哮喘加重模型(PMID:33397719 sd02 Cl12 & sd08E/F & 正文)证实肺记忆CD8+ T细胞(Ccl5/Nkg7/Trbc2/Cd3g/Cd8b1)是地塞米松(DEX)抵抗型IL-13三大主要细胞来源之一！",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:33397719 (PNAS 2021, sd02 Cl12 & sd08E/F DEX-resistant CD8+ memory T); PMID:41445736(PMC12723145); PMID:30814501(PMC6393476)",
+    "cm3_evidence": "CM3清洗归并最高PMID=14 | MGI Top: Cd8a(14), Cd3e(5), Gzmb(4), Klrc1(3), Lag3(3)"
+  },
+  "Gamma-Delta T & γδT17 cell": {
+    "id": "MLB-32",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "γδ T 与 γδT17 细胞",
+    "cell_ontology_id": "CL_0000798",
+    "lung_expected": "低–中（哮喘肺IL-17A主要来源）",
+    "balf_expected": "低",
+    "positive_markers": [
+      "Cd3e",
+      "Trdc",
+      "Trgv4",
+      "Trgv6",
+      "Sox13",
+      "Blk",
+      "Rorc",
+      "Il17a"
+    ],
+    "auxiliary_markers": [
+      "Tmem176a",
+      "Tmem176b",
+      "Il1r1",
+      "Il23r",
+      "Ccr6"
+    ],
+    "negative_markers": [
+      "Cd4",
+      "Cd8a",
+      "Cd8b1",
+      "Foxp3"
+    ],
+    "annotation_notes": "2024 Resp Res (PMC10845530)发现小鼠哮喘肺中γδT17是IL-17A主来源；以Trdc/Sox13/Blk(+)且Cd4(-)清晰独立于Th17。 γδT17表面标志Scart2对应MGI基因5830411N06Rik。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:38317239(PMC10845530); PMID:41445736(PMC12723145)",
+    "cm3_evidence": "CM3清洗归并最高PMID=31 | MGI Top: Cd3e(31), Cd3d(16), Cd3g(14), Lef1(6), Thy1(5), Nkg7(5)"
+  },
+  "NK cell (BALB/c & C57BL/6 Pan-Strain)": {
+    "id": "MLB-33",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "肺 NK 细胞 (跨品系通用)",
+    "cell_ontology_id": "CL_0000623",
+    "lung_expected": "中",
+    "balf_expected": "低",
+    "positive_markers": [
+      "Ncr1",
+      "Nkg7",
+      "Gzma",
+      "Gzmb",
+      "Prf1",
+      "Klrd1",
+      "Eomes",
+      "Klra7"
+    ],
+    "auxiliary_markers": [
+      "Klra4",
+      "Klra8",
+      "Klrk1",
+      "Ccl5",
+      "Tyrobp",
+      "AW112010",
+      "Sytl3",
+      "Klrc1",
+      "Klra3",
+      "Fasl",
+      "Ccl4"
+    ],
+    "negative_markers": [
+      "Cd3e",
+      "Cd3d",
+      "Cd8b1",
+      "Cd4"
+    ],
+    "annotation_notes": "【BALB/c品系必看·区分抗体表位与转录本】Carlyle 等证实 BALB/c 经典「NK1.1 阴性」源于抗 NK1.1 单抗 PK136 识别的胞外区等位表位差异（抗体不反应），并非转录组完全不表达 Klrb1c；Wang 等 BALB/c 肺 scRNA-seq（PMID:33397719, sd03!B15 NK 模块及 sd02 去行名后缀记录）中既检出 Ncr1/Nkg7/Gzma/Gzmb/Prf1/Klrd1/Eomes，也记录了 Klrb1c 转录本（原表组间比较百分比与模块成员不可直接推定每只动物或每亚群的检出表现）。为避免品系多态性与流式 NK1.1 口径错位，BALB/c 注释避免以 NK1.1 或 Klrb1c 单标定群，统一联合 Ncr1(NKp46)/Nkg7/Gzma/Gzmb/Prf1/Klrd1/Eomes 跨品系判定（本字典不纳入 Klrb1c）。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:33397719 (PNAS 2021 BALB/c, sd03!B15/B23–B25 NK module & sd02 Cl4/Cl17 去行名后缀记录); PMID:41445736(PMC12723145); PMID:30814501(PMC6393476)",
+    "cm3_evidence": "CM3清洗归并最高PMID=14 | MGI Top: Ncr1(13), Nkg7(10), Gzma(6), Prf1(4), Gzmb(3) [原库另录Klrb1c(14)，为避免BALB/c品系表位与转录本口径混淆未纳入跨品系字典]"
+  },
+  "ILC2 (Homeostatic & Trained/Proliferating)": {
+    "id": "MLB-34",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "2型固有淋巴细胞 (ILC2，含训练型)",
+    "cell_ontology_id": "CL_0001069",
+    "lung_expected": "低（OVA/HDM/IL-33激发剧烈扩张）",
+    "balf_expected": "低–中",
+    "positive_markers": [
+      "Il1rl1",
+      "Gata3",
+      "Rora",
+      "Id2",
+      "Il7r",
+      "Arg1",
+      "Il5",
+      "Il13",
+      "Ramp1",
+      "Rnf128",
+      "Slc7a8",
+      "Ctla2a"
+    ],
+    "auxiliary_markers": [
+      "Areg",
+      "Klrg1",
+      "Thy1",
+      "Ccr8",
+      "Tlr4",
+      "Mki67",
+      "Calca",
+      "Il9r",
+      "Stab2",
+      "Tespa1",
+      "Itm2b",
+      "S100a4"
+    ],
+    "negative_markers": [
+      "Cd3e",
+      "Cd3d",
+      "Cd4",
+      "Cd8a",
+      "Ncr1",
+      "Cd79a"
+    ],
+    "annotation_notes": "严格Cd3e/Cd4阴性！2025 Nat Commun (PMC12318100)揭示持久T2哮喘中存在Tlr4+Ccr8+训练型ILC2与Mki67+增殖型ILC2。 激素抵抗模型依据：PNAS 2021 BALB/c模型(PMID:33397719 sd02 Cl16 & sd08C/D & 正文)验证肺ILC2(Arg1/Id2/Ramp1/Rnf128/Slc7a8/Ctla2a/Stab2/Il1rl1/Gata3/Il13)是地塞米松(DEX)抵抗型IL-13核心来源，且受EIF2/RICTOR等上游通路调控(sd08/sd09)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:33397719 (PNAS 2021 BALB/c, sd02 Cl16 & sd08C/D DEX-resistant ILC2); PMID:40753172(PMC12318100); PMID:41445736(PMC12723145)",
+    "cm3_evidence": "CellMarker 3.0 该精细状态无独立高置信条目（参见上级大类支持）"
+  },
+  "ILC3": {
+    "id": "MLB-35",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "3型固有淋巴细胞 (ILC3)",
+    "cell_ontology_id": "CL_0001071",
+    "lung_expected": "极低（<0.2%）",
+    "balf_expected": "极低",
+    "positive_markers": [
+      "Rorc",
+      "Il22",
+      "Il17a",
+      "Il7r",
+      "Id2",
+      "Kit",
+      "Ahr",
+      "Il23r"
+    ],
+    "auxiliary_markers": [
+      "Ccr6",
+      "Tmem176a",
+      "Ltb",
+      "Ncr1"
+    ],
+    "negative_markers": [
+      "Cd3e",
+      "Cd3d",
+      "Gata3",
+      "Il1rl1",
+      "Trdc"
+    ],
+    "annotation_notes": "与Th17/γδT17以Cd3e/Trdc(-)区分，与ILC2以Rorc+Ahr+Il22+且Gata3/Il1rl1(-)区分。 注：部分NCR+ ILC3亚群可表达Ncr1，仍以Rorc+Il22+且Gata3/Eomes阴性与NK鉴别。",
+    "evidence_level": "A级（全文文献 + CM3交叉）",
+    "literature_evidence": "PMID:41445736(PMC12723145)",
+    "cm3_evidence": "CellMarker 3.0 该精细状态无独立高置信条目（参见上级大类支持）"
+  },
+  "B cell & Plasma cell": {
+    "id": "MLB-36",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "肺 B 细胞与浆细胞",
+    "cell_ontology_id": "CL_0000236",
+    "lung_expected": "中–高",
+    "balf_expected": "低",
+    "positive_markers": [
+      "Cd79a",
+      "Cd79b",
+      "Ms4a1",
+      "Cd19",
+      "Ebf1",
+      "Bank1",
+      "Mzb1",
+      "Jchain"
+    ],
+    "auxiliary_markers": [
+      "Ighd",
+      "Ighm",
+      "Fcer2a",
+      "Sdc1",
+      "Xbp1",
+      "Prdm1",
+      "Igha",
+      "Ighe",
+      "Fcmr",
+      "Tnfrsf17",
+      "Derl3",
+      "Txndc5",
+      "Ccr10",
+      "Fkbp11"
+    ],
+    "negative_markers": [
+      "Cd3e",
+      "Siglech",
+      "Adgre1",
+      "Epcam"
+    ],
+    "annotation_notes": "实操拆分为B细胞(Cd79a+Ms4a1+Cd19+Fcer2a+)与浆细胞(Mzb1+Jchain+Sdc1+Prdm1+，Ms4a1阴性)；关注过敏模型局部IgE/IgA浆细胞。 补充依据：PNAS 2021 BALB/c肺图谱(PMID:33397719 sd02 Cl1/Cl14 B细胞: Cd79a/Ebf1/Bank1/Fcer2a/Fcmr/Ighd；Cl18浆细胞: Jchain/Tnfrsf17/Derl3/Txndc5/Ccr10)提供完整鼠肺B/浆分化标志。 【本体编码边界】合并行，主编码 CL:0000236 (B cell)，浆细胞对应 CL:0000786 (plasma cell)；自动注释或比例导出时建议按 Cd79a/Ms4a1 与 Mzb1/Sdc1 拆分。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:33397719 (PNAS 2021, sd02 Cl1, Cl14, Cl18 & sd03 B module); PMID:38317239(PMC10845530); PMID:41445736(PMC12723145)",
+    "cm3_evidence": "CM3清洗归并最高PMID=21 | MGI Top: Cd19(21), Cd79a(20), Ms4a1(14), Igkc(7), Cd74(7)"
+  },
+  "Proliferating Lymphoid / Immune cell": {
+    "id": "MLB-37",
+    "compartment": "1. 肺免疫腔室 (Immune)",
+    "name_cn": "增殖期淋巴/免疫细胞",
+    "cell_ontology_id": "CL_0000738",
+    "lung_expected": "低（OVA/HDM激发期升高）",
+    "balf_expected": "低",
+    "positive_markers": [
+      "Ptprc",
+      "Mki67",
+      "Top2a",
+      "Stmn1",
+      "Tyms",
+      "Ube2c",
+      "Pcna",
+      "Birc5"
+    ],
+    "auxiliary_markers": [
+      "Cd3e",
+      "Cd4",
+      "Cd8a",
+      "Cd79a",
+      "Ncr1",
+      "Gata3",
+      "Ccnb2",
+      "Hmmr",
+      "Cdca8",
+      "Tpx2",
+      "Kif4",
+      "Cdkn3"
+    ],
+    "negative_markers": [
+      "Epcam",
+      "Pecam1",
+      "Col1a1"
+    ],
+    "annotation_notes": "细胞周期驱动共聚群；若需精细定量增殖Th2/ILC2/B，可按Cd3e/Gata3/Cd79a二次拆分。 补充依据：Tibbitt等(PMID:31231035 Immunity mmc4 Cl10)验证HDM肺增殖T细胞核心标志(Birc5/Ccnb2/Hmmr/Cdca8/Tpx2/Mki67)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:31231035 (Immunity 2019, mmc4 Cl10 & mmc3 Cl7 proliferating T); PMID:41445736(PMC12723145); PMID:40753172(PMC12318100)",
+    "cm3_evidence": "CM3清洗归并最高PMID=31 | MGI Top: Cd3e(31), Cd3d(16), Cd3g(14), Ptprc(8), Lef1(6), Thy1(5)"
+  },
+  "Alveolar Type 1 cell (AT1)": {
+    "id": "MLB-38",
+    "compartment": "2. 气道与肺泡上皮 (Epithelium)",
+    "name_cn": "I 型肺泡上皮细胞 (AT1)",
+    "cell_ontology_id": "CL_0002062",
+    "lung_expected": "中（酶解易破碎，实际占比高于捕获率）",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Ager",
+      "Hopx",
+      "Pdpn",
+      "Aqp5",
+      "Cav1",
+      "Clic5",
+      "Rtkn2",
+      "Igfbp2"
+    ],
+    "auxiliary_markers": [
+      "Epcam",
+      "Cldn18",
+      "Vegfa",
+      "Gprc5a"
+    ],
+    "negative_markers": [
+      "Sftpc",
+      "Ptprc",
+      "Pecam1",
+      "Prox1"
+    ],
+    "annotation_notes": "注意：1）Pdpn与淋巴管内皮共享，须确认Epcam(+)且Pecam1/Prox1(-)；2）小鼠Rtkn2是AT1标志而非人Treg标志！",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:30814501(PMC6393476); PMID:38317239(PMC10845530)",
+    "cm3_evidence": "CM3清洗归并最高PMID=9 | MGI Top: Pdpn(9), Hopx(9), Ager(9), Aqp5(5), Igfbp2(3)"
+  },
+  "Alveolar Type 2 cell (AT2)": {
+    "id": "MLB-39",
+    "compartment": "2. 气道与肺泡上皮 (Epithelium)",
+    "name_cn": "II 型肺泡上皮细胞 (AT2)",
+    "cell_ontology_id": "CL_0002063",
+    "lung_expected": "高（全肺上皮最大群）",
+    "balf_expected": "极低",
+    "positive_markers": [
+      "Sftpc",
+      "Sftpb",
+      "Sftpa1",
+      "Sftpd",
+      "Lamp3",
+      "Abca3",
+      "Etv5",
+      "Slc34a2"
+    ],
+    "auxiliary_markers": [
+      "Epcam",
+      "Lyz2",
+      "Napsa",
+      "Il33",
+      "Cxcl15"
+    ],
+    "negative_markers": [
+      "Ager",
+      "Foxj1",
+      "Scgb1a1",
+      "Ptprc"
+    ],
+    "annotation_notes": "【高发环境RNA源】Sftpc/Sftpb易渗入所有簇，必须SoupX去污且联合Epcam+Lamp3+Abca3确认；AT2是小鼠肺泡重要Il33来源。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:30814501(PMC6393476); PMID:38317239(PMC10845530)",
+    "cm3_evidence": "CM3清洗归并最高PMID=11 | MGI Top: Sftpc(11), Etv5(5), Lamp3(3), Sftpd(3), Abca3(2), Sftpb(2)"
+  },
+  "AT2–AT1 Transitional State (Krt8+ ADI/DATP)": {
+    "id": "MLB-40",
+    "compartment": "2. 气道与肺泡上皮 (Epithelium)",
+    "name_cn": "AT2向AT1损伤修复过渡上皮 (Krt8+)",
+    "cell_ontology_id": "CL_0002063",
+    "lung_expected": "极低–低（气道/肺泡炎症损伤期出现）",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Krt8",
+      "Cldn4",
+      "Sfn",
+      "Cdkn1a",
+      "Lgals3",
+      "Epcam"
+    ],
+    "auxiliary_markers": [
+      "Krt19",
+      "Itgb6",
+      "Tgfb1",
+      "Mdm2"
+    ],
+    "negative_markers": [
+      "Foxj1",
+      "Muc5ac",
+      "Ptprc",
+      "Pecam1"
+    ],
+    "annotation_notes": "炎症损伤后AT2向AT1分化停滞的过渡态(Krt8hi Cldn4+ Sfn+ Cdkn1a+)，反映肺泡上皮修复负荷。 过渡态中AT2标志Sftpc与AT1标志Ager呈低表达过渡，不作强阳性定群依据。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:30814501(PMC6393476); PMID:37291214(PMC10287567)",
+    "cm3_evidence": "CM3清洗归并最高PMID=22 | MGI Top: Epcam(22), Sftpc(10), Krt8(8), Nkx2-1(8), Krt18(7), EpCAM(7)"
+  },
+  "Proliferating Epithelial cell": {
+    "id": "MLB-41",
+    "compartment": "2. 气道与肺泡上皮 (Epithelium)",
+    "name_cn": "增殖型肺/气道上皮细胞",
+    "cell_ontology_id": "CL_0000066",
+    "lung_expected": "极低–低（修复期升高）",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Epcam",
+      "Mki67",
+      "Top2a",
+      "Stmn1",
+      "Ube2c",
+      "Sftpc",
+      "Scgb1a1"
+    ],
+    "auxiliary_markers": [
+      "Krt8",
+      "Krt5",
+      "Cdk1"
+    ],
+    "negative_markers": [
+      "Ptprc",
+      "Pecam1",
+      "Col1a1"
+    ],
+    "annotation_notes": "Epcam+Mki67+Top2a+，按Sftpc vs Scgb1a1/Krt5区分肺泡或气道再生来源。",
+    "evidence_level": "A级（全文文献 + CM3交叉）",
+    "literature_evidence": "PMID:30814501(PMC6393476)",
+    "cm3_evidence": "CM3清洗归并最高PMID=22 | MGI Top: Epcam(22), Sftpc(10), Krt8(8), Nkx2-1(8), Krt18(7), EpCAM(7)"
+  },
+  "Club (Clara) / Secretory cell": {
+    "id": "MLB-42",
+    "compartment": "2. 气道与肺泡上皮 (Epithelium)",
+    "name_cn": "棒状/分泌型气道上皮细胞 (Club)",
+    "cell_ontology_id": "CL_0000158",
+    "lung_expected": "中–高（小鼠细支气管主群）",
+    "balf_expected": "极低（少量脱落）",
+    "positive_markers": [
+      "Scgb1a1",
+      "Scgb3a2",
+      "Cyp2f2",
+      "Bpifa1",
+      "Cldn10",
+      "Reg3g",
+      "Lypd2",
+      "Scgb3a1"
+    ],
+    "auxiliary_markers": [
+      "Epcam",
+      "Krt8",
+      "Muc5b",
+      "Agr2",
+      "Tslp",
+      "Sftpb",
+      "Foxa2",
+      "Nkx2-1"
+    ],
+    "negative_markers": [
+      "Foxj1",
+      "Sftpc",
+      "Krt5",
+      "Ptprc"
+    ],
+    "annotation_notes": "小鼠细支气管Club细胞在IL-13刺激下直接化生为Muc5ac+杯状细胞；Scgb1a1易环境污染须联合Cyp2f2核查。 跨物种参考：Schworer等(PMID:40986379 AJRCCM 2026, Table S5)证实人远端气道分泌细胞(DASC: SCGB3A2/SFTPB/FOXA2/NKX2-1)在哮喘黏液栓微环境中显著丢失，小鼠慢性重塑模型可同步监测Scgb3a2/Sftpb/Foxa2下调。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:40986379 (AJRCCM 2026, Fig.3 & Table S5 DASC跨物种参考); PMID:30814501(PMC6393476); PMID:38317239(PMC10845530)",
+    "cm3_evidence": "CM3清洗归并最高PMID=8 | MGI Top: Scgb3a2(8), Scgb1a1(7), Cyp2f2(4), Chad(3), Cldn10(2)"
+  },
+  "Goblet / Mucous Metaplastic cell": {
+    "id": "MLB-43",
+    "compartment": "2. 气道与肺泡上皮 (Epithelium)",
+    "name_cn": "杯状/黏液化生上皮细胞 (Goblet)",
+    "cell_ontology_id": "CL_0000160",
+    "lung_expected": "正常极低；OVA/HDM模型爆发扩张！",
+    "balf_expected": "极低",
+    "positive_markers": [
+      "Muc5ac",
+      "Spdef",
+      "Clca1",
+      "Agr2",
+      "Tff2",
+      "Foxa3",
+      "Bpifb1",
+      "Muc5b"
+    ],
+    "auxiliary_markers": [
+      "Scgb1a1",
+      "Slc26a4",
+      "Alox15",
+      "Reg3g",
+      "Epcam",
+      "Tspan8",
+      "Cxcl17",
+      "Wfdc2",
+      "Slpi",
+      "Xbp1",
+      "Postn",
+      "Clca2",
+      "Cdh26"
+    ],
+    "negative_markers": [
+      "Foxj1",
+      "Sftpc",
+      "Krt5",
+      "Ptprc"
+    ],
+    "annotation_notes": "直接对应动物实验PAS黏液染色阳性终点与黏液栓形成！健康SPF小鼠几乎检不出，OVA/HDM后显著飙升。 补充依据：对照Vieira Braga等(PMID:31209336 Nat Med 2019)与Alladina等(PMID:37146132 Data S4 Goblet/quiesGoblet)证实哮喘杯状细胞增生与T2下游基因同步激活。 跨物种参考：Schworer等(PMID:40986379 AJRCCM 2026, Fig.5 & Table S5)证实细支气管黏液栓由MUC5AC主导，其核心模块(MUC5AC/SPDEF/TFF3/CLCA2/FOXA3/AGR2/POSTN/ALOX15)伴FOXA2丢失。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:31209336 (Nat Med 2019, 跨物种参考); PMID:37146132 (Sci Immunol 2023, Data S4 Goblet); PMID:40986379 (AJRCCM 2026, Fig.5 & Table S5 MUC5AC_core 跨物种参考); PMID:30814501(PMC6393476); PMID:40399607(PMC12133579)",
+    "cm3_evidence": "CM3清洗归并最高PMID=4 | MGI Top: Muc5b(4), Muc5ac(3), Agr2(1), Reg3g(1), Lipf(1), Spdef(1)"
+  },
+  "Ciliated cell": {
+    "id": "MLB-44",
+    "compartment": "2. 气道与肺泡上皮 (Epithelium)",
+    "name_cn": "纤毛上皮细胞",
+    "cell_ontology_id": "CL_0000064",
+    "lung_expected": "中",
+    "balf_expected": "极低（少量脱落）",
+    "positive_markers": [
+      "Foxj1",
+      "Tppp3",
+      "Cdhr3",
+      "Tmem212",
+      "Cfap126",
+      "Dynlrb2",
+      "Sntn",
+      "Rsph1"
+    ],
+    "auxiliary_markers": [
+      "Epcam",
+      "Drc12",
+      "Tekt1",
+      "Dnali1",
+      "Dnah5",
+      "Tubb4b",
+      "Tuba1a"
+    ],
+    "negative_markers": [
+      "Sftpc",
+      "Ager",
+      "Krt5",
+      "Ptprc"
+    ],
+    "annotation_notes": "标志极保守；哮喘T2炎症下可出现Foxj1+Muc5ac+黏液纤毛过渡态。 补充依据：Vieira Braga等(PMID:31209336 Nat Med 2019)揭示哮喘中纤毛细胞可向黏液纤毛过渡态转化(见新增独立亚群Mucous-Ciliated)。 【基因符号说明】MGI 现行标准为 Drc12（旧符号 Ccdc153）；人纤毛标志 CAPS 在小鼠基因组无功能性直系同源（不可与 Capsl 混淆），已从鼠面板移除。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:31209336 (Nat Med 2019); PMID:37146132 (Sci Immunol 2023, Data S4 Ciliated/Early ciliated); PMID:30814501(PMC6393476); PMID:38317239(PMC10845530)",
+    "cm3_evidence": "CM3清洗归并最高PMID=17 | MGI Top: Foxj1(17), Cfap144(8), Ccdc153(5), Tmem212(5), Cdhr3(5), Tekt1(5)"
+  },
+  "Mucous-Ciliated Transitional Epithelial cell": {
+    "id": "MLB-45",
+    "compartment": "2. 气道与肺泡上皮 (Epithelium)",
+    "name_cn": "黏液-纤毛过渡态上皮细胞 (哮喘重塑特异)",
+    "cell_ontology_id": "CL_0002145",
+    "lung_expected": "低（健康极罕见；慢性OVA/HDM重塑期升高）",
+    "balf_expected": "极低（黏液栓/脱落上皮偶见）",
+    "positive_markers": [
+      "Muc5ac",
+      "Foxj1",
+      "Spdef",
+      "Clca1",
+      "Tuba1a",
+      "Dnah5",
+      "Rsph1",
+      "Bpifb1"
+    ],
+    "auxiliary_markers": [
+      "Agr2",
+      "Tspan8",
+      "Postn",
+      "Scgb1a1",
+      "Tubb4b"
+    ],
+    "negative_markers": [
+      "Ptprc",
+      "Pdpn",
+      "Sftpc",
+      "Pecam1",
+      "Col1a1"
+    ],
+    "annotation_notes": "亚群来源：哮喘标志性病理过渡态：同时共表达杯状/黏液基因(Muc5ac/Spdef/Clca1/Bpifb1)与纤毛核心基因(Foxj1/Dnah5/Rsph1/Tuba1a)，由IL-13/T2微环境驱动；注释时须经DoubletFinder/scDblFinder排除杯状+纤毛双细胞伪影。 【基因符号说明】人纤毛标志 CAPS 在小鼠基因组无功能性直系同源（不可与 Capsl 混淆），已从鼠面板移除。 【跨物种证据边界】本行所列核心文献均来自人肺/气道研究，仅支持跨物种同源候选，小鼠同组织/同模型表达与特异性须待实测复核。",
+    "evidence_level": "A级（跨物种人肺全文参考 + CM3交叉）",
+    "literature_evidence": "PMID:31209336 (Nat Med 2019, Mucous-ciliated cell state); PMID:37146132 (Sci Immunol 2023, Data S4 Mucous-ciliated); PMID:37291214(PMC10287567, HLCA气道上皮谱系)",
+    "cm3_evidence": "CM3鼠肺Goblet/Ciliated交叉支持: Muc5ac/Foxj1/Tuba1a"
+  },
+  "Deuterosomal (Pre-Ciliated) cell": {
+    "id": "MLB-46",
+    "compartment": "2. 气道与肺泡上皮 (Epithelium)",
+    "name_cn": "纤毛前体/去中心体细胞",
+    "cell_ontology_id": "CL_4033044",
+    "lung_expected": "极罕见（气道上皮再生期可见）",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Ccno",
+      "Cdc20b",
+      "Deup1",
+      "Foxn4",
+      "Mcidas",
+      "Plk4",
+      "Epcam"
+    ],
+    "auxiliary_markers": [
+      "Myb",
+      "Cdhr3",
+      "Hes6",
+      "Cep78",
+      "Btg3"
+    ],
+    "negative_markers": [
+      "Sftpc",
+      "Ager",
+      "Ptprc"
+    ],
+    "annotation_notes": "Club 向纤毛上皮分化的短暂中间态（Ccno+Cdc20b+Deup1+Foxn4+），处于纤毛分化早期，Foxj1 呈低表达启动态。跨物种参考：Alladina 等（PMID:37146132, 人气道 Data S4 Deuterosomal）与 Schworer 等（PMID:40986379, AJRCCM 2026, Fig.6A–B & Table S5 人哮喘细支气管 MUC5AC-high 微环境）在人组织中报告 CCNO/CDC20B/FOXN4/MCIDAS 纤毛前体特征。【本体核对】对应 CL:4033044 (deuterosomal cell)，与成熟多纤毛上皮 CL:0005012/CL:0000064 分别编码。 【跨物种证据边界】本行所列核心文献均来自人肺/气道研究，仅支持跨物种同源候选，小鼠同组织/同模型表达与特异性须待实测复核。",
+    "evidence_level": "A级（跨物种人肺全文参考 + CM3交叉）",
+    "literature_evidence": "PMID:37146132 (Sci Immunol 2023, Data S4 Deuterosomal); PMID:40986379 (AJRCCM 2026, Fig.6A–B & Table S5 HBEDeuterosome 跨物种参考); PMID:37291214(PMC10287567); PMID:33208946(PMC7704697)",
+    "cm3_evidence": "CM3清洗归并最高PMID=17 | MGI Top: Foxj1(17), Cfap144(8), Ccdc153(5), Tmem212(5), Cdhr3(5), Tekt1(5)"
+  },
+  "Airway Basal cell": {
+    "id": "MLB-47",
+    "compartment": "2. 气道与肺泡上皮 (Epithelium)",
+    "name_cn": "气道基底干细胞 (Basal)",
+    "cell_ontology_id": "CL_0002633",
+    "lung_expected": "极低（小鼠限于气管与主支气管）",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Krt5",
+      "Trp63",
+      "Ngfr",
+      "Krt15",
+      "Krt14",
+      "Aqp3",
+      "Itga6",
+      "Epcam"
+    ],
+    "auxiliary_markers": [
+      "Il33",
+      "Tslp",
+      "Krt13",
+      "Krt17",
+      "Mki67",
+      "Foxa2"
+    ],
+    "negative_markers": [
+      "Foxj1",
+      "Sftpc",
+      "Scgb1a1",
+      "Ptprc"
+    ],
+    "annotation_notes": "【解剖差异】小鼠Basal仅分布在气管/主支气管（人向下延伸至细支气管）；若取材仅取外周肺叶则极少检出属正常。 跨物种参考：Schworer等(PMID:40986379 AJRCCM 2026, Fig.4 & Fig.7 & Table S6)证实IL-13通过抑制基底细胞FOXA2促使细支气管KRT5+基底细胞向基底上/杯状细胞T2偏移。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:40986379 (AJRCCM 2026, Fig.4/7 & Table S6 KRT5+ GeoMx 跨物种参考); PMID:30814501(PMC6393476)",
+    "cm3_evidence": "CM3清洗归并最高PMID=5 | MGI Top: Krt5(5), Abi3bp(4), Dapl1(3), Defb1(3), Krt17(3), Aqp3(3)"
+  },
+  "Tuft / Brush cell": {
+    "id": "MLB-48",
+    "compartment": "2. 气道与肺泡上皮 (Epithelium)",
+    "name_cn": "簇状/刷状化学感受上皮 (Tuft)",
+    "cell_ontology_id": "CL_0002075",
+    "lung_expected": "罕见（<0.5%，过敏/真菌激发增生）",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Dclk1",
+      "Trpm5",
+      "Pou2f3",
+      "Avil",
+      "Il25",
+      "Gnat3",
+      "Alox5ap",
+      "Ltc4s"
+    ],
+    "auxiliary_markers": [
+      "Chat",
+      "Epcam",
+      "Krt18",
+      "Ptgs1"
+    ],
+    "negative_markers": [
+      "Foxj1",
+      "Ascl1",
+      "Foxi1",
+      "Ptprc"
+    ],
+    "annotation_notes": "过敏原感知并释放IL-25与半胱氨酰白三烯(Ltc4s)激活ILC2的关键罕见上皮。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:33208946(PMC7704697); PMID:30814501(PMC6393476)",
+    "cm3_evidence": "CM3清洗归并最高PMID=2 | MGI Top: Alox5ap(2), Sox9(2), Gng13(2), Etv6(1), Man1a(1), Erlin1(1)"
+  },
+  "Pulmonary Neuroendocrine cell (PNEC)": {
+    "id": "MLB-49",
+    "compartment": "2. 气道与肺泡上皮 (Epithelium)",
+    "name_cn": "肺神经内分泌细胞 (PNEC)",
+    "cell_ontology_id": "CL_1000223",
+    "lung_expected": "罕见（<0.3%，过敏原哮喘模型增生！）",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Ascl1",
+      "Calca",
+      "Scg5",
+      "Chga",
+      "Syp",
+      "Uchl1",
+      "Grp",
+      "Resp18"
+    ],
+    "auxiliary_markers": [
+      "Pcsk1",
+      "Epcam",
+      "Bex1",
+      "Gad1"
+    ],
+    "negative_markers": [
+      "Foxj1",
+      "Dclk1",
+      "Foxi1",
+      "Ptprc"
+    ],
+    "annotation_notes": "Travaglini等(PMID:33208946, Nature 2020)与Angelidis等(PMID:30814501, Nat Commun 2019)分别在人/鼠肺单细胞图谱中确立PNEC核心标志(Ascl1/Calca/Chga/Syp/Uchl1)；PNEC分泌神经肽Calca(CGRP)与GABA参与气道神经-免疫(ILC2)及黏液分泌调控，其在小鼠哮喘模型中的增生幅度须结合实测数据验证。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:33208946(PMC7704697); PMID:30814501(PMC6393476)",
+    "cm3_evidence": "CM3清洗归并最高PMID=3 | MGI Top: Ascl1(3), Chga(3), Calca(3), Pcsk1(3), Uchl1(3), Snap25(2)"
+  },
+  "Pulmonary Ionocyte": {
+    "id": "MLB-50",
+    "compartment": "2. 气道与肺泡上皮 (Epithelium)",
+    "name_cn": "肺离子细胞 (Ionocyte)",
+    "cell_ontology_id": "CL_0005006",
+    "lung_expected": "极罕见（<0.2%，大中气道为主）",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Foxi1",
+      "Cftr",
+      "Ascl3",
+      "Atp6v1b1",
+      "Atp6v0d2",
+      "Coch",
+      "Hepacam2",
+      "Tfcp2l1"
+    ],
+    "auxiliary_markers": [
+      "Epcam",
+      "Bsnd",
+      "Stap1",
+      "Atp6v1g3",
+      "Atp6v0b",
+      "Rarres2"
+    ],
+    "negative_markers": [
+      "Foxj1",
+      "Scgb1a1",
+      "Dclk1",
+      "Ascl1"
+    ],
+    "annotation_notes": "高表达 Cftr 与质子泵（Atp6v0b/Atp6v1g3）调节气道表面液（ASL）与黏液黏稠度。跨物种参考：Vieira Braga 等（PMID:31209336, 人肺）与 Alladina 等（PMID:37146132, 人气道 Data S4 marker genes-lung!A80718:B80718）报告人气道 Ionocyte 中 CFTR 的 AUROC=0.9254（ATP6V0B/ATP6V1G3/ASCL3 亦显著富集）。 【跨物种证据边界】本行所列核心文献均来自人肺/气道研究，仅支持跨物种同源候选，小鼠同组织/同模型表达与特异性须待实测复核。",
+    "evidence_level": "A级（跨物种人肺全文参考 + CM3交叉）",
+    "literature_evidence": "PMID:31209336 (Nat Med 2019); PMID:37146132 (Sci Immunol 2023, Data S4 Ionocyte); PMID:33208946(PMC7704697)",
+    "cm3_evidence": "CM3清洗归并最高PMID=3 | MGI Top: Cftr(3), Ascl3(2), Foxi1(2), Tfcp2l1(1)"
+  },
+  "Aerocyte Capillary EC (aCap)": {
+    "id": "MLB-51",
+    "compartment": "3. 肺血管与淋巴管内皮 (Endothelium)",
+    "name_cn": "气体交换毛细血管内皮 (aCap)",
+    "cell_ontology_id": "CL_4028003",
+    "lung_expected": "高",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Ca4",
+      "Ednrb",
+      "Emp2",
+      "Apln",
+      "Kdr",
+      "Pecam1",
+      "Cdh5",
+      "Cldn5"
+    ],
+    "auxiliary_markers": [
+      "Prx",
+      "Tbx2",
+      "Fibin",
+      "Hpgd"
+    ],
+    "negative_markers": [
+      "Gpihbp1",
+      "Plvap",
+      "Prox1",
+      "Ptprc",
+      "Epcam"
+    ],
+    "annotation_notes": "肺特有超薄气体交换毛细血管内皮(Car4+Ednrb+Apln+)。 【基因符号说明】MGI 现行标准为 Ca4（旧版 GTF 常见 Car4）；aCap 阳性列与其余内皮阴性排除列须与目标 GTF 版本严格一致。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:30814501(PMC6393476); PMID:37291214(PMC10287567)",
+    "cm3_evidence": "CM3清洗归并最高PMID=34 | MGI Top: Pecam1(34), Cdh5(20), Kdr(12), Plvap(10), Cldn5(9)"
+  },
+  "General Capillary EC (gCap)": {
+    "id": "MLB-52",
+    "compartment": "3. 肺血管与淋巴管内皮 (Endothelium)",
+    "name_cn": "通用毛细血管内皮 (gCap)",
+    "cell_ontology_id": "CL_4028002",
+    "lung_expected": "高（肺内皮最大群）",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Gpihbp1",
+      "Plvap",
+      "Kit",
+      "Aplnr",
+      "Pecam1",
+      "Cdh5",
+      "Cldn5",
+      "Cd93"
+    ],
+    "auxiliary_markers": [
+      "Lpl",
+      "Scn7a",
+      "Ptprb",
+      "Tek",
+      "Vcam1"
+    ],
+    "negative_markers": [
+      "Ca4",
+      "Ednrb",
+      "Gja5",
+      "Prox1",
+      "Ptprc"
+    ],
+    "annotation_notes": "【勿误判肥大细胞】gCap表达Kit，必须核查Pecam1/Cdh5/Cldn5(+)且Ptprc/Cpa3(-)！ 【基因符号说明】阴性排除列 Ca4 为 MGI 现行标准（旧版 GTF 常见 Car4），导入时请按目标 GTF 同步映射。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:30814501(PMC6393476); PMID:37291214(PMC10287567)",
+    "cm3_evidence": "CM3清洗归并最高PMID=34 | MGI Top: Pecam1(34), Cdh5(20), Kdr(12), Plvap(10), Cldn5(9)"
+  },
+  "Arterial Endothelial cell": {
+    "id": "MLB-53",
+    "compartment": "3. 肺血管与淋巴管内皮 (Endothelium)",
+    "name_cn": "肺动脉内皮细胞",
+    "cell_ontology_id": "CL_1001568",
+    "lung_expected": "低–中",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Gja5",
+      "Bmx",
+      "Sema3g",
+      "Dkk2",
+      "Sox17",
+      "Fbln5",
+      "Pecam1",
+      "Cdh5"
+    ],
+    "auxiliary_markers": [
+      "Efnb2",
+      "Cxcl12",
+      "Mgp",
+      "Cldn5"
+    ],
+    "negative_markers": [
+      "Nr2f2",
+      "Ackr1",
+      "Prox1",
+      "Ca4"
+    ],
+    "annotation_notes": "Gja5/Bmx/Sema3g/Dkk2为动脉内皮高度特异组合。 【基因符号说明】阴性排除列 Ca4 为 MGI 现行标准（旧版 GTF 常见 Car4），导入时请按目标 GTF 同步映射。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:30814501(PMC6393476); PMID:37291214(PMC10287567)",
+    "cm3_evidence": "CM3清洗归并最高PMID=34 | MGI Top: Pecam1(34), Cdh5(20), Kdr(12), Plvap(10), Cldn5(9)"
+  },
+  "Pulmonary Venous EC": {
+    "id": "MLB-54",
+    "compartment": "3. 肺血管与淋巴管内皮 (Endothelium)",
+    "name_cn": "肺静脉内皮细胞",
+    "cell_ontology_id": "CL_0002543",
+    "lung_expected": "低–中",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Nr2f2",
+      "Slc6a2",
+      "Vwf",
+      "Vegfc",
+      "Pecam1",
+      "Cdh5",
+      "Cldn5",
+      "Cpe"
+    ],
+    "auxiliary_markers": [
+      "Prss23",
+      "Bst1"
+    ],
+    "negative_markers": [
+      "Gja5",
+      "Ca4",
+      "Col15a1",
+      "Prox1"
+    ],
+    "annotation_notes": "肺循环静脉内皮高表达Slc6a2/Nr2f2/Vwf，区别于体循环支气管微静脉的Col15a1+。 Ackr1呈低表达，区别于体循环支气管微静脉的高Ackr1/Col15a1表型。 【基因符号说明】阴性排除列 Ca4 为 MGI 现行标准（旧版 GTF 常见 Car4），导入时请按目标 GTF 同步映射。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:37291214(PMC10287567); PMID:30814501(PMC6393476)",
+    "cm3_evidence": "CM3清洗归并最高PMID=34 | MGI Top: Pecam1(34), Cdh5(20), Kdr(12), Plvap(10), Cldn5(9)"
+  },
+  "Systemic Bronchial Venous EC": {
+    "id": "MLB-55",
+    "compartment": "3. 肺血管与淋巴管内皮 (Endothelium)",
+    "name_cn": "体循环支气管微静脉内皮 (白细胞浸润门户)",
+    "cell_ontology_id": "CL_0002543",
+    "lung_expected": "低（气道壁富集，哮喘炎症高活化）",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Col15a1",
+      "Ackr1",
+      "Selp",
+      "Sele",
+      "Vcam1",
+      "Plvap",
+      "Pecam1",
+      "Cdh5"
+    ],
+    "auxiliary_markers": [
+      "Icam1",
+      "Vwf",
+      "Nr2f2"
+    ],
+    "negative_markers": [
+      "Ca4",
+      "Gja5",
+      "Prox1",
+      "Ptprc"
+    ],
+    "annotation_notes": "哮喘外周血嗜酸/中性粒/Th2滚动黏附并跨内皮外渗进入气道壁的直接血管门户！ 【基因符号说明】阴性排除列 Ca4 为 MGI 现行标准（旧版 GTF 常见 Car4），导入时请按目标 GTF 同步映射。 人支气管微静脉标志 CCL14 在小鼠基因组无直系同源，已从鼠面板移除。 【跨物种证据边界】本行所列核心文献均来自人肺/气道研究，仅支持跨物种同源候选，小鼠同组织/同模型表达与特异性须待实测复核。",
+    "evidence_level": "A级（跨物种人肺全文参考 + CM3交叉）",
+    "literature_evidence": "PMID:37291214(PMC10287567); PMID:40399607(PMC12133579)",
+    "cm3_evidence": "CM3清洗归并最高PMID=34 | MGI Top: Pecam1(34), Cdh5(20), Kdr(12), Plvap(10), Cldn5(9)"
+  },
+  "Lymphatic Endothelial cell (LEC)": {
+    "id": "MLB-56",
+    "compartment": "3. 肺血管与淋巴管内皮 (Endothelium)",
+    "name_cn": "肺淋巴管内皮细胞",
+    "cell_ontology_id": "CL_0002138",
+    "lung_expected": "低",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Prox1",
+      "Mmrn1",
+      "Ccl21a",
+      "Lyve1",
+      "Pdpn",
+      "Flt4",
+      "Pecam1",
+      "Cldn5"
+    ],
+    "auxiliary_markers": [
+      "Reln",
+      "Ccl21b",
+      "Thy1"
+    ],
+    "negative_markers": [
+      "Epcam",
+      "Ager",
+      "Ca4",
+      "Ptprc"
+    ],
+    "annotation_notes": "与AT1共享Pdpn、与血管周IM共享Lyve1，以Prox1+Mmrn1+Ccl21a+Pecam1(+)锁定；引导CCR7+ mregDC迁往淋巴结。 【基因符号说明】阴性排除列 Ca4 为 MGI 现行标准（旧版 GTF 常见 Car4），导入时请按目标 GTF 同步映射。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:30814501(PMC6393476); PMID:37291214(PMC10287567)",
+    "cm3_evidence": "CM3清洗归并最高PMID=3 | MGI Top: Prox1(3), Mmrn1(2), Thy1(1), Pdpn(1), Pecam1(1), Ccl21a(1)"
+  },
+  "Proliferating Endothelial cell": {
+    "id": "MLB-57",
+    "compartment": "3. 肺血管与淋巴管内皮 (Endothelium)",
+    "name_cn": "增殖型肺内皮细胞",
+    "cell_ontology_id": "CL_0000115",
+    "lung_expected": "极低（血管重塑/修复期出现）",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Pecam1",
+      "Cdh5",
+      "Cldn5",
+      "Mki67",
+      "Top2a",
+      "Stmn1",
+      "Ube2c"
+    ],
+    "auxiliary_markers": [
+      "Gpihbp1",
+      "Plvap",
+      "Kdr"
+    ],
+    "negative_markers": [
+      "Epcam",
+      "Ptprc",
+      "Col1a1"
+    ],
+    "annotation_notes": "血管新生与气道壁微血管重塑指标。",
+    "evidence_level": "A级（全文文献 + CM3交叉）",
+    "literature_evidence": "PMID:30814501(PMC6393476)",
+    "cm3_evidence": "CM3清洗归并最高PMID=34 | MGI Top: Pecam1(34), Cdh5(20), Kdr(12), Plvap(10), Cldn5(9)"
+  },
+  "Alveolar Fibroblast (Col13a1+)": {
+    "id": "MLB-58",
+    "compartment": "4. 肺间质与基质细胞 (Stromal)",
+    "name_cn": "肺泡成纤维细胞 (Col13a1+)",
+    "cell_ontology_id": "CL_4028004",
+    "lung_expected": "高",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Col13a1",
+      "Pdgfra",
+      "Npnt",
+      "Ces1d",
+      "Tcf21",
+      "Limch1",
+      "Itga8",
+      "Col1a1"
+    ],
+    "auxiliary_markers": [
+      "Wnt2",
+      "Gsn",
+      "Dcn",
+      "Inmt"
+    ],
+    "negative_markers": [
+      "Col14a1",
+      "Pi16",
+      "Myh11",
+      "Pecam1",
+      "Epcam"
+    ],
+    "annotation_notes": "小鼠肺成纤维经典二分之一：Col13a1+Npnt+肺泡成纤维 vs Col14a1+Pi16+外膜成纤维。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:38317239(PMC10845530); PMID:30814501(PMC6393476)",
+    "cm3_evidence": "CM3清洗归并最高PMID=15 | MGI Top: Col1a1(15), Pdgfra(12), Dcn(7), Col1a2(5), Col3a1(5), Fn1(3)"
+  },
+  "Lipofibroblast (Plin2+)": {
+    "id": "MLB-59",
+    "compartment": "4. 肺间质与基质细胞 (Stromal)",
+    "name_cn": "脂质成纤维细胞 (Lipofibroblast)",
+    "cell_ontology_id": "CL_0000057",
+    "lung_expected": "中（与肺泡成纤维连续分布）",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Plin2",
+      "Tcf21",
+      "Fgf10",
+      "Wnt2",
+      "Pdgfra",
+      "Col13a1",
+      "Pparg"
+    ],
+    "auxiliary_markers": [
+      "Lpl",
+      "Fabp4",
+      "G0s2",
+      "Npnt"
+    ],
+    "negative_markers": [
+      "Col14a1",
+      "Pi16",
+      "Acta2",
+      "Ptprc"
+    ],
+    "annotation_notes": "紧邻AT2提供中性脂质支持表面活性物质合成，与Col13a1+肺泡成纤维高度重叠，可在成纤维亚聚类中按Plin2/Fgf10拆分。",
+    "evidence_level": "A级（全文文献 + CM3交叉）",
+    "literature_evidence": "PMID:30814501(PMC6393476)",
+    "cm3_evidence": "CM3清洗归并最高PMID=15 | MGI Top: Col1a1(15), Pdgfra(12), Dcn(7), Col1a2(5), Col3a1(5), Fn1(3)"
+  },
+  "Adventitial Fibroblast (Col14a1+ Pi16+)": {
+    "id": "MLB-60",
+    "compartment": "4. 肺间质与基质细胞 (Stromal)",
+    "name_cn": "支气管/血管外膜成纤维 (IL33+CCL11+生态位)",
+    "cell_ontology_id": "CL_4028006",
+    "lung_expected": "中（哮喘气道外膜免疫生态位核心！）",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Col14a1",
+      "Pi16",
+      "Dcn",
+      "Lum",
+      "Clec3b",
+      "Serpinf1",
+      "Il33",
+      "Ccl11"
+    ],
+    "auxiliary_markers": [
+      "Col1a1",
+      "Col3a1",
+      "Tslp",
+      "Postn",
+      "Pdgfra",
+      "Igfbp6"
+    ],
+    "negative_markers": [
+      "Col13a1",
+      "Myh11",
+      "Pdgfrb",
+      "Pecam1"
+    ],
+    "annotation_notes": "高表达Il33/Tslp/Ccl11(Eotaxin-1)，是维系气道壁ILC2与嗜酸性粒细胞浸润生态位及胶原沉积(Masson)的核心基质细胞！",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:38317239(PMC10845530); PMID:40399607(PMC12133579)",
+    "cm3_evidence": "CM3清洗归并最高PMID=15 | MGI Top: Col1a1(15), Pdgfra(12), Dcn(7), Col1a2(5), Col3a1(5), Fn1(3)"
+  },
+  "Peribronchial Fibroblast (Hhip+)": {
+    "id": "MLB-61",
+    "compartment": "4. 肺间质与基质细胞 (Stromal)",
+    "name_cn": "支气管周围成纤维细胞",
+    "cell_ontology_id": "CL_2000093",
+    "lung_expected": "低–中",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Hhip",
+      "Aspn",
+      "Fgf18",
+      "Wif1",
+      "Pdgfra",
+      "Col1a1",
+      "Col3a1",
+      "Cdh11"
+    ],
+    "auxiliary_markers": [
+      "Postn",
+      "Tgfbi",
+      "Lgr5"
+    ],
+    "negative_markers": [
+      "Col14a1",
+      "Pi16",
+      "Myh11",
+      "Pecam1"
+    ],
+    "annotation_notes": "紧贴气道上皮下方分布，与气道平滑肌共享Hhip/Aspn，以Pdgfra/Col1a1(+)且Myh11(-)区分。 【本体核对】对应官方 Cell Ontology CL:2000093 (bronchus fibroblast of lung，HLCA 支气管周成纤维对应项，上位类 CL:0002553)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:37291214(PMC10287567); PMID:30814501(PMC6393476)",
+    "cm3_evidence": "CM3清洗归并最高PMID=15 | MGI Top: Col1a1(15), Pdgfra(12), Dcn(7), Col1a2(5), Col3a1(5), Fn1(3)"
+  },
+  "Profibrotic Myofibroblast (Postn+ Cthrc1+)": {
+    "id": "MLB-62",
+    "compartment": "4. 肺间质与基质细胞 (Stromal)",
+    "name_cn": "促纤维化肌成纤维细胞",
+    "cell_ontology_id": "CL_0002241",
+    "lung_expected": "低–中（慢性/迁延期哮喘重塑期显著升高）",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Acta2",
+      "Tagln",
+      "Postn",
+      "Tgfbi",
+      "Cthrc1",
+      "Col1a1",
+      "Col3a1",
+      "Fn1"
+    ],
+    "auxiliary_markers": [
+      "Pdgfra",
+      "Fgf18",
+      "Wnt5a",
+      "Col12a1"
+    ],
+    "negative_markers": [
+      "Myh11",
+      "Notch3",
+      "Pdgfrb",
+      "Epcam",
+      "Pecam1"
+    ],
+    "annotation_notes": "直接驱动上皮下纤维化与Masson胶原沉积；高表达Col1a1/Postn/Cthrc1而低表达平滑肌终末收缩基因Myh11/Actg2。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:38317239(PMC10845530); PMID:30814501(PMC6393476)",
+    "cm3_evidence": "CM3清洗归并最高PMID=8 | MGI Top: Acta2(8), Mustn1(2), Tagln(2), Myh11(2), Aspn(2), Fibronectin(2)"
+  },
+  "Airway Smooth Muscle cell (ASM)": {
+    "id": "MLB-63",
+    "compartment": "4. 肺间质与基质细胞 (Stromal)",
+    "name_cn": "气道平滑肌细胞 (ASM)",
+    "cell_ontology_id": "CL_0019019",
+    "lung_expected": "低（哮喘模型增生肥厚）",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Myh11",
+      "Acta2",
+      "Tagln",
+      "Actg2",
+      "Myl9",
+      "Hhip",
+      "Aspn",
+      "Lgr6"
+    ],
+    "auxiliary_markers": [
+      "Tpm2",
+      "Mylk",
+      "Cnn1",
+      "Des",
+      "Postn"
+    ],
+    "negative_markers": [
+      "Notch3",
+      "Pdgfrb",
+      "Cspg4",
+      "Pecam1",
+      "Epcam"
+    ],
+    "annotation_notes": "乙酰甲胆碱激发气道高反应性(Penh)的直接力学执行细胞；以Hhip/Actg2/Aspn(+)且Notch3(-)区别于血管平滑肌。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:30814501(PMC6393476); PMID:37291214(PMC10287567)",
+    "cm3_evidence": "CM3清洗归并最高PMID=10 | MGI Top: Acta2(10), Tagln(6), Myh11(5), Myl9(4), Actg2(3), Mgp(3)"
+  },
+  "Vascular Smooth Muscle cell (VSM)": {
+    "id": "MLB-64",
+    "compartment": "4. 肺间质与基质细胞 (Stromal)",
+    "name_cn": "血管平滑肌细胞 (VSM)",
+    "cell_ontology_id": "CL_0000359",
+    "lung_expected": "低",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Myh11",
+      "Acta2",
+      "Tagln",
+      "Notch3",
+      "Mustn1",
+      "Myl9",
+      "Tpm2",
+      "Cnn1"
+    ],
+    "auxiliary_markers": [
+      "Rgs5",
+      "Gucy1a1",
+      "Pdgfrb",
+      "Coxfa4l2"
+    ],
+    "negative_markers": [
+      "Hhip",
+      "Actg2",
+      "Pecam1",
+      "Epcam"
+    ],
+    "annotation_notes": "与周细胞共享Notch3/Rgs5/Pdgfrb，但VSM强表达Myh11/Acta2/Tagln/Cnn1。 【基因符号说明】MGI 现行标准为 Coxfa4l2（旧版 GTF 常见 Ndufa4l2），导入时请按目标 GTF 映射。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:30814501(PMC6393476); PMID:37291214(PMC10287567)",
+    "cm3_evidence": "CM3清洗归并最高PMID=10 | MGI Top: Acta2(10), Tagln(6), Myh11(5), Myl9(4), Actg2(3), Mgp(3)"
+  },
+  "Pericyte": {
+    "id": "MLB-65",
+    "compartment": "4. 肺间质与基质细胞 (Stromal)",
+    "name_cn": "肺血管周细胞 (Pericyte)",
+    "cell_ontology_id": "CL_0000669",
+    "lung_expected": "低–中",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Pdgfrb",
+      "Cspg4",
+      "Rgs5",
+      "Higd1b",
+      "Notch3",
+      "Cox4i2",
+      "Gucy1a1",
+      "Mcam"
+    ],
+    "auxiliary_markers": [
+      "Postn",
+      "Col4a1",
+      "Col4a2",
+      "Coxfa4l2"
+    ],
+    "negative_markers": [
+      "Myh11",
+      "Pecam1",
+      "Epcam",
+      "Ptprc"
+    ],
+    "annotation_notes": "Pdgfrb+Cspg4+Higd1b+Cox4i2+且Myh11阴性/极低。 【基因符号说明】MGI 现行标准为 Coxfa4l2（旧版 GTF 常见 Ndufa4l2），导入时请按目标 GTF 映射。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:30814501(PMC6393476); PMID:37291214(PMC10287567)",
+    "cm3_evidence": "CM3清洗归并最高PMID=8 | MGI Top: Pdgfrb(8), Mcam(3), Cspg4(3), Ebf1(2), Gucy1a1(2), Higd1b(2)"
+  },
+  "Mesothelial cell": {
+    "id": "MLB-66",
+    "compartment": "4. 肺间质与基质细胞 (Stromal)",
+    "name_cn": "肺胸膜间皮细胞",
+    "cell_ontology_id": "CL_0000077",
+    "lung_expected": "极低（全肺叶表面取材检出）",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Msln",
+      "Upk3b",
+      "Wt1",
+      "Lrrn4",
+      "Gpm6a",
+      "Krt19",
+      "Krt8",
+      "C3"
+    ],
+    "auxiliary_markers": [
+      "Pdpn",
+      "Col1a1",
+      "Aldh1a2",
+      "Cxcl13"
+    ],
+    "negative_markers": [
+      "Epcam",
+      "Pecam1",
+      "Ptprc",
+      "Myh11"
+    ],
+    "annotation_notes": "共表达Krt8/19但Epcam严格阴性，特异高表达Msln/Upk3b/Wt1/Lrrn4。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:30814501(PMC6393476); PMID:37291214(PMC10287567)",
+    "cm3_evidence": "CM3清洗归并最高PMID=3 | MGI Top: Wt1(3), Msln(3), Gpm6a(2), Upk3b(2), Aldh1a2(1), Cxcl13(1)"
+  },
+  "Tracheal / Bronchial Chondrocyte": {
+    "id": "MLB-67",
+    "compartment": "4. 肺间质与基质细胞 (Stromal)",
+    "name_cn": "气管/支气管软骨细胞",
+    "cell_ontology_id": "CL_0000138",
+    "lung_expected": "极罕见（仅取材包含气管/主支气管软骨环时检出）",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Col2a1",
+      "Acan",
+      "Sox9",
+      "Chad",
+      "Comp",
+      "Col9a1",
+      "Col11a1"
+    ],
+    "auxiliary_markers": [
+      "Prg4",
+      "Cnmd",
+      "Hapln1"
+    ],
+    "negative_markers": [
+      "Epcam",
+      "Pecam1",
+      "Ptprc",
+      "Myh11"
+    ],
+    "annotation_notes": "解剖取材含主支气管时偶见，以Col2a1/Acan/Sox9高表达可瞬间识别，避免误判为异常成纤维。 【跨物种证据边界】本行所列核心文献均来自人肺/气道研究，仅支持跨物种同源候选，小鼠同组织/同模型表达与特异性须待实测复核。",
+    "evidence_level": "A级（跨物种人肺全文参考 + CM3交叉）",
+    "literature_evidence": "PMID:37291214(PMC10287567); PMID:33208946(PMC7704697)",
+    "cm3_evidence": "CM3清洗归并最高PMID=15 | MGI Top: Col1a1(15), Pdgfra(12), Dcn(7), Col1a2(5), Col3a1(5), Fn1(3)"
+  },
+  "Pulmonary Schwann / Glial cell": {
+    "id": "MLB-68",
+    "compartment": "5. 神经胶质与肺解离QC群 (Neural & QC)",
+    "name_cn": "肺内施万/神经胶质细胞",
+    "cell_ontology_id": "CL_0002573",
+    "lung_expected": "极罕见（<0.2%，气道神经伴行）",
+    "balf_expected": "无",
+    "positive_markers": [
+      "Sox10",
+      "Plp1",
+      "S100b",
+      "Mpz",
+      "Ngfr",
+      "Cdh19",
+      "Gfap"
+    ],
+    "auxiliary_markers": [
+      "Mbp",
+      "Scn7a",
+      "Cryab"
+    ],
+    "negative_markers": [
+      "Epcam",
+      "Pecam1",
+      "Ptprc",
+      "Col1a1"
+    ],
+    "annotation_notes": "气道感觉/自主神经伴行胶质细胞，注意神经-免疫轴(PNEC/ILC2)互作。 【跨物种证据边界】本行所列核心文献均来自人肺/气道研究，仅支持跨物种同源候选，小鼠同组织/同模型表达与特异性须待实测复核。",
+    "evidence_level": "A级（跨物种人肺全文参考 + CM3交叉）",
+    "literature_evidence": "PMID:33208946(PMC7704697); PMID:37291214(PMC10287567)",
+    "cm3_evidence": "CellMarker 3.0 该精细状态无独立高置信条目（参见上级大类支持）"
+  },
+  "Residual Platelet (Lung Vascular Blood)": {
+    "id": "MLB-69",
+    "compartment": "5. 神经胶质与肺解离QC群 (Neural & QC)",
+    "name_cn": "肺血管残留血小板",
+    "cell_ontology_id": "CL_0000233",
+    "lung_expected": "极低–低（未充分肺灌洗清除血液时检出）",
+    "balf_expected": "极低",
+    "positive_markers": [
+      "Pf4",
+      "Ppbp",
+      "Gp9",
+      "Itga2b",
+      "Tubb1",
+      "Nrgn",
+      "Gng11"
+    ],
+    "auxiliary_markers": [
+      "Selp",
+      "Treml1",
+      "Thbs1"
+    ],
+    "negative_markers": [
+      "Ptprc",
+      "Epcam",
+      "Pecam1",
+      "Hba-a1"
+    ],
+    "annotation_notes": "若小鼠处死后未充分经右心室PBS灌洗肺循环，肺悬液中可见残留血小板；常规于比例分母剔除。",
+    "evidence_level": "A级（全文文献 + CM3交叉）",
+    "literature_evidence": "PMID:30814501(PMC6393476)",
+    "cm3_evidence": "CellMarker 3.0 该精细状态无独立高置信条目（参见上级大类支持）"
+  },
+  "Residual Erythrocyte (Lung RBC)": {
+    "id": "MLB-70",
+    "compartment": "5. 神经胶质与肺解离QC群 (Neural & QC)",
+    "name_cn": "肺组织残留红细胞",
+    "cell_ontology_id": "CL_0000232",
+    "lung_expected": "低（灌洗/裂红不全时检出）",
+    "balf_expected": "极低",
+    "positive_markers": [
+      "Hba-a1",
+      "Hba-a2",
+      "Hbb-bs",
+      "Hbb-bt",
+      "Alas2",
+      "Ca2",
+      "Gypa"
+    ],
+    "auxiliary_markers": [
+      "Bpgm",
+      "Snca",
+      "Slc4a1"
+    ],
+    "negative_markers": [
+      "Ptprc",
+      "Epcam",
+      "Pecam1",
+      "Col1a1"
+    ],
+    "annotation_notes": "【小鼠QC正则必看】小鼠血红蛋白含连字符(Hba-a1/Hbb-bs)，QC脚本须用^Hb[ab]-计算percent.hb，独立红系簇在下游剔除。 【基因符号说明】MGI 现行标准为 Ca2（旧版 GTF 常见 Car2），导入时请按目标 GTF 映射。",
+    "evidence_level": "A级（全文文献 + CM3交叉）",
+    "literature_evidence": "PMID:30814501(PMC6393476)",
+    "cm3_evidence": "CM3清洗归并最高PMID=1 | MGI Top: Snca(1), Rhd(1), Slc4a1(1), Alas2(1), Fth1(1), Gpx1(1)"
+  }
+}

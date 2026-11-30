@@ -1,0 +1,2352 @@
+{
+  "Promyelocyte / Myelocyte (Early Neutrophil)": {
+    "id": "HWB-01",
+    "lineage_L1": "1. 粒细胞 (Granulocytes)",
+    "name_cn": "早幼/中幼粒细胞",
+    "cell_ontology_id": "CL_0000836",
+    "expected_abundance": "极低（重度急性发作/应激骨髓动员可见）",
+    "positive_markers": [
+      "MPO",
+      "AZU1",
+      "ELANE",
+      "PRTN3",
+      "CTSG",
+      "DEFA3",
+      "DEFA4",
+      "SRGN"
+    ],
+    "auxiliary_markers": [
+      "MKI67",
+      "TOP2A",
+      "MS4A3",
+      "CEBPE",
+      "PRSS57",
+      "CTSC",
+      "HEXA"
+    ],
+    "negative_markers": [
+      "MME",
+      "CXCR2",
+      "FCGR3B",
+      "CD14"
+    ],
+    "annotation_notes": "高表达初级嗜天青颗粒基因(MPO/AZU1/ELANE)；常见于严重感染或急性应激髓系左移，易误认为异常单核。 补充依据：对应Xie等(PMID:32719519)鼠骨髓G1早幼粒(Elane/Prtn3/Mpo/Ms4a3)人同源状态及Table 4嗜天青颗粒模块。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:32719519 (Nat Immunol 2020, MOESM3 Table 3 G1 & Table 4 Azurophil granules); PMID:32810438(PMC7405822); PMID:34001893(PMC8129206)",
+    "cm3_evidence": "CM3最高PMID=26 | Top: FCGR3B(26), CXCR2(17), CEACAM8(17), CSF3R(10), MPO(10), MME(9)"
+  },
+  "Immature / Band Neutrophil (LDG)": {
+    "id": "HWB-02",
+    "lineage_L1": "1. 粒细胞 (Granulocytes)",
+    "name_cn": "未成熟/杆状核中性粒细胞 (LDG)",
+    "cell_ontology_id": "CL_0000775",
+    "expected_abundance": "低–中（急性加重升高；Ficoll PBMC 亦可残留）",
+    "positive_markers": [
+      "CEACAM8",
+      "LTF",
+      "LCN2",
+      "CAMP",
+      "MMP8",
+      "MMP9",
+      "ARG1",
+      "PADI4"
+    ],
+    "auxiliary_markers": [
+      "CD177",
+      "OLFM4",
+      "S100A8",
+      "S100A9",
+      "ANXA3",
+      "CYBA",
+      "CYBB",
+      "NCF1",
+      "NCF4",
+      "CEACAM1"
+    ],
+    "negative_markers": [
+      "MME",
+      "HLA-DRA",
+      "CD14",
+      "CD34"
+    ],
+    "annotation_notes": "高表达次级/三级颗粒(LTF/LCN2/MMP8/ARG1)，与成熟中性粒以LTF/MMP8(+)且MME/CXCR2低表达区分。 补充依据：对应Xie等(PMID:32719519)G3次级颗粒(LTF/LCN2/CAMP/CYBB)向G4明胶酶颗粒(MMP8/MMP9/SLC11A1)过渡态。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:32719519 (Nat Immunol 2020, MOESM3 Table 3 G3–G4 & Table 4 Specific/Gelatinase granules); PMID:32810438(PMC7405822); PMID:34001893(PMC8129206)",
+    "cm3_evidence": "CM3最高PMID=26 | Top: FCGR3B(26), CXCR2(17), CEACAM8(17), CSF3R(10), MPO(10), MME(9)"
+  },
+  "Mature Resting Neutrophil": {
+    "id": "HWB-03",
+    "lineage_L1": "1. 粒细胞 (Granulocytes)",
+    "name_cn": "成熟静息中性粒细胞",
+    "cell_ontology_id": "CL_0000775",
+    "expected_abundance": "极高（裂红全血约40%–65%；PBMC缺失）",
+    "positive_markers": [
+      "FCGR3B",
+      "CSF3R",
+      "CXCR2",
+      "MME",
+      "PROK2",
+      "SELL",
+      "AQP9",
+      "S100A8",
+      "S100A12",
+      "ALOX5AP",
+      "PADI4"
+    ],
+    "auxiliary_markers": [
+      "S100A9",
+      "NAMPT",
+      "G0S2",
+      "CXCR1",
+      "CMTM2",
+      "ITGB2",
+      "NCF4",
+      "RGS2",
+      "RNF149",
+      "HMGB2"
+    ],
+    "negative_markers": [
+      "CD14",
+      "HLA-DRA",
+      "CLC",
+      "PRG2",
+      "LTF"
+    ],
+    "annotation_notes": "【裂红全血核心主群】UMI与基因数天然偏低(200–1200基因)，严禁按PBMC默认nFeature>500误删；FCGR3B特异于中性粒，区别于单核/NK的FCGR3A。 补充依据：精准对应Xie等(PMID:32719519 Table 7)人外周血hG5a成熟中性粒(S100A12/S100A8/ALOX5AP/MMP9/PADI4/MME)及Jayavelu等(PMID:40684957 mmc15)儿童哮喘Neut0(CXCR1/CXCR2/ITGB2/NCF4)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:32719519 (Nat Immunol 2020, MOESM3 Table 7 hG5a); PMID:40684957 (JACI 2025, mmc12 Cl0 & mmc15 Neut0); PMID:42033750 (JLB 2026, Sec 2.6.1); PMID:32810438(PMC7405822); PMID:34001893(PMC8129206); PMID:40524528(PMC13139791)",
+    "cm3_evidence": "CM3最高PMID=26 | Top: FCGR3B(26), CXCR2(17), CEACAM8(17), CSF3R(10), MPO(10), MME(9)"
+  },
+  "Inflammatory / Activated Neutrophil": {
+    "id": "HWB-04",
+    "lineage_L1": "1. 粒细胞 (Granulocytes)",
+    "name_cn": "炎症/脱颗粒激活型中性粒细胞",
+    "cell_ontology_id": "CL_0000775",
+    "expected_abundance": "中（哮喘急性发作/非T2或混合型升高）",
+    "positive_markers": [
+      "FCGR3B",
+      "CXCL8",
+      "IL1B",
+      "CCL3",
+      "CCL4",
+      "PTGS2",
+      "SOD2",
+      "ICAM1",
+      "TREM1",
+      "NAMPT",
+      "G0S2",
+      "AQP9",
+      "CCRL2"
+    ],
+    "auxiliary_markers": [
+      "NFKBIA",
+      "TNF",
+      "OSM",
+      "PLAUR",
+      "CD300E",
+      "SLC11A1",
+      "NABP1",
+      "ITGAX",
+      "HSPA1A",
+      "HSPA1B"
+    ],
+    "negative_markers": [
+      "CD14",
+      "HLA-DRA",
+      "LTF",
+      "CLC"
+    ],
+    "annotation_notes": "高表达炎症趋化与NF-κB靶基因(CXCL8/IL1B/PTGS2/ICAM1)；须确认FCGR3B/CSF3R(+)以排除炎症CD14+单核。 补充依据：儿童哮喘中对应Jayavelu等(PMID:40684957 mmc15)TNFα/NF-κB炎症型Neut1(G0S2/CXCL8/ITGAX/IL1B/NAMPT/CCRL2)与热休克应激型Neut6(HSPA1A/HSPA1B/DNAJB1)；highEOS儿童气道Neut1比例高于lowEOS。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:40684957 (JACI 2025, mmc12 Cl0 & mmc15 Neut1/Neut6 & mmc14 DEGs_by_EOS_status); PMID:32810438(PMC7405822); PMID:40524528(PMC13139791)",
+    "cm3_evidence": "CM3最高PMID=26 | Top: FCGR3B(26), CXCR2(17), CEACAM8(17), CSF3R(10), MPO(10), MME(9)"
+  },
+  "Eosinophil-like / Type-2 Primed Neutrophil (Neut4-like)": {
+    "id": "HWB-05",
+    "lineage_L1": "1. 粒细胞 (Granulocytes)",
+    "name_cn": "嗜酸样T2微环境重塑中性粒细胞 (Neut4)",
+    "cell_ontology_id": "CL_0000775",
+    "expected_abundance": "极低–低（高嗜酸T2型儿童哮喘富集；待24例全血验证）",
+    "positive_markers": [
+      "CSF3R",
+      "FCGR3B",
+      "CD69",
+      "IKZF1",
+      "IL3RA",
+      "SIGLEC10",
+      "CKLF",
+      "CD300LF"
+    ],
+    "auxiliary_markers": [
+      "S100A8",
+      "S100A9",
+      "CXCR2",
+      "TMSB4X",
+      "PLAUR"
+    ],
+    "negative_markers": [
+      "EPX",
+      "PRG2",
+      "CLC",
+      "CD3D",
+      "CD14"
+    ],
+    "annotation_notes": "【候选态与跨组织边界】亚群来源为 Jayavelu 等（PMID:40684957, JACI 2025, mmc15.xlsx Neut4；6 名哮喘患儿鼻灌洗细胞，10x Flex 平台）在 highEOS 组观察到的描述性细胞构成（367/441 细胞来自 highEOS），高表达嗜酸相关活化受体（CD69/IKZF1/IL3RA/SIGLEC10/CKLF/CD300LF）但保留中性粒核心身份。该状态源自儿童鼻灌洗，仍需在裂红全血中验证其可复现性，注释前先保留候选标签并严格排查真嗜酸（CLC+/EPX+）与低 RNA 双细胞。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:40684957 (JACI 2025, mmc15.xlsx Neut4；6例哮喘患儿鼻灌洗10x Flex，跨组织候选参考); PMID:42033750 (JLB 2026, Sec 3.6 低RNA双细胞校验); PMID:32810438(PMC7405822, 全血中性粒对照)",
+    "cm3_evidence": "CM3人血Neutrophil支持: FCGR3B/CSF3R/S100A8/S100A9"
+  },
+  "ISG+ Interferon-Responsive Neutrophil": {
+    "id": "HWB-06",
+    "lineage_L1": "1. 粒细胞 (Granulocytes)",
+    "name_cn": "干扰素激活型中性粒细胞 (ISG+)",
+    "cell_ontology_id": "CL_0000775",
+    "expected_abundance": "低–中（病毒诱发儿童哮喘发作显著升高）",
+    "positive_markers": [
+      "FCGR3B",
+      "IFIT1",
+      "IFIT2",
+      "IFIT3",
+      "ISG15",
+      "RSAD2",
+      "MX1",
+      "OAS1",
+      "OAS3",
+      "TRIM22",
+      "XAF1",
+      "TNFSF13B"
+    ],
+    "auxiliary_markers": [
+      "IFI6",
+      "IFI44L",
+      "STAT1",
+      "GBP1",
+      "CSF3R",
+      "HERC5",
+      "IFI44",
+      "ISG20",
+      "IFITM2",
+      "IFITM3"
+    ],
+    "negative_markers": [
+      "CD14",
+      "HLA-DRA",
+      "CD3D",
+      "MS4A1"
+    ],
+    "annotation_notes": "儿童哮喘常由鼻病毒等呼吸道病毒诱发，ISG+中性粒强烈上升；分析中医证候差异时须记录合并感染协变量。 补充依据：精准对应Xie等(PMID:32719519 Table 7)人外周血hG5b(ISG15/RSAD2/IFIT1–3/MX1/OAS1/OAS3/TRIM22/XAF1/HERC5)与Jayavelu等(PMID:40684957 mmc15)儿童哮喘Neut3(lowEOS哮喘富集，提示病毒/T1驱动)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:32719519 (Nat Immunol 2020, MOESM3 Table 7 hG5b); PMID:40684957 (JACI 2025, mmc15 Neut3); PMID:32810438(PMC7405822); PMID:34001893(PMC8129206)",
+    "cm3_evidence": "CM3最高PMID=26 | Top: FCGR3B(26), CXCR2(17), CEACAM8(17), CSF3R(10), MPO(10), MME(9)"
+  },
+  "Aged / Senescent Neutrophil (CXCR4hi)": {
+    "id": "HWB-07",
+    "lineage_L1": "1. 粒细胞 (Granulocytes)",
+    "name_cn": "衰老/归巢型中性粒细胞 (CXCR4hi)",
+    "cell_ontology_id": "CL_0000775",
+    "expected_abundance": "低（外周循环终末态）",
+    "positive_markers": [
+      "FCGR3B",
+      "CXCR4",
+      "ICAM1",
+      "VEGFA",
+      "CCL3",
+      "CCL4",
+      "CSF3R",
+      "TSC22D3",
+      "TNFAIP2",
+      "SIGLEC10",
+      "PI3",
+      "ADGRE2"
+    ],
+    "auxiliary_markers": [
+      "CD274",
+      "NFKBIA",
+      "BCL2A1",
+      "CCR1",
+      "TAGLN2",
+      "SEC14L1",
+      "SLC15A4"
+    ],
+    "negative_markers": [
+      "SELL",
+      "CXCR2",
+      "LTF",
+      "CD14"
+    ],
+    "annotation_notes": "特征为CXCR4上调而SELL(CD62L)/CXCR2下调；高炎症状态下可伴CD274(PD-L1)升高。 补充依据：精准对应Xie等(PMID:32719519 Table 7)人外周血hG5c衰老/活化中性粒(TSC22D3/CXCR4/CXCR2/TNFAIP2/SIGLEC10/PI3/CXCL8/ADGRE2/CCR1)及Table 4 Aging基因集。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:32719519 (Nat Immunol 2020, MOESM3 Table 7 hG5c & Table 4 Neutrophil Aging); PMID:34001893(PMC8129206); PMID:32810438(PMC7405822)",
+    "cm3_evidence": "CM3最高PMID=26 | Top: FCGR3B(26), CXCR2(17), CEACAM8(17), CSF3R(10), MPO(10), MME(9)"
+  },
+  "Resting / Classical Eosinophil": {
+    "id": "HWB-08",
+    "lineage_L1": "1. 粒细胞 (Granulocytes)",
+    "name_cn": "静息/经典嗜酸性粒细胞",
+    "cell_ontology_id": "CL_0000771",
+    "expected_abundance": "低–中（全血1%–10%，过敏哮喘升高；易因RNase降解丢失）",
+    "positive_markers": [
+      "CLC",
+      "PRG2",
+      "EPX",
+      "SIGLEC8",
+      "CCR3",
+      "IL5RA",
+      "RNASE2",
+      "RNASE3",
+      "ALOX15",
+      "ADGRE1",
+      "SYNE1",
+      "PLAUR",
+      "IKZF1"
+    ],
+    "auxiliary_markers": [
+      "SMPD3",
+      "CYSLTR2",
+      "GATA1",
+      "ANPEP",
+      "NR4A1",
+      "NR4A3",
+      "JAML",
+      "TMSB4X",
+      "FHL3",
+      "RAB44"
+    ],
+    "negative_markers": [
+      "FCGR3B",
+      "CSF3R",
+      "CPA3",
+      "HDC",
+      "MS4A2"
+    ],
+    "annotation_notes": "【最高优先级QC陷阱】富含RNase导致UMI极低，10x 3′/5′ 全转录组采用 Cell Ranger ≥7.0 默认计入内含子（BD Rhapsody 保持 Exclude Intronic Reads = FALSE；10x Flex 探针方案不适用此参数），并基于原始未过滤矩阵评估低 UMI 细胞判定与留存；与嗜碱共享CLC，靠EPX/PRG2/SIGLEC8(+)且CPA3/HDC/MS4A2(-)区分；人ADGRE1高表达于嗜酸（与鼠巨噬相反）。 补充依据：2026嗜酸官方指南(PMID:42033750 Sec 2.6.1)明确人嗜酸须用多标志物组合(CLC/CCR3/ALOX15/ADGRE1/SYNE1)克服高dropout；儿童哮喘静息/细胞骨架型对应Jayavelu等(PMID:40684957 mmc15)Eos0(PLAUR/IKZF1/ANPEP/NR4A1/NR4A3，highEOS占51.2%)与Eos1(JAML/TMSB4X，占28.1%)。 注：Moon等(PMID:36790376 Fig.E5A)证实外周血嗜酸CCR3表达显著高于肺组织嗜酸，故CCR3在全血裂红注释中具有较高区分度。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:40684957 (JACI 2025, mmc12 Cl2 & mmc15 Eos0/Eos1); PMID:42033750 (JLB 2026, Sec 2.6.1 & Sec 3.1–3.6); PMID:37326974 (JEM 2023); PMID:36790376 (AJRCCM 2023, Fig.E5A 外周血嗜酸CCR3高表达); PMID:40524528(PMC13139791); PMID:32810438(PMC7405822)",
+    "cm3_evidence": "CM3最高PMID=5 | Top: CLC(5), CCR3(5), IL3RA(3), IL5RA(2), FUT4(2), CD9(2)"
+  },
+  "Activated / Inflammatory Eosinophil": {
+    "id": "HWB-09",
+    "lineage_L1": "1. 粒细胞 (Granulocytes)",
+    "name_cn": "活化/炎症嗜酸性粒细胞",
+    "cell_ontology_id": "CL_0000771",
+    "expected_abundance": "低（T2高型发作期儿童升高）",
+    "positive_markers": [
+      "CLC",
+      "SIGLEC8",
+      "PRG2",
+      "CD69",
+      "ALOX15",
+      "CCL4",
+      "FFAR3",
+      "IL3RA",
+      "SIGLEC10",
+      "IL5RA",
+      "IL33R",
+      "CD300LF"
+    ],
+    "auxiliary_markers": [
+      "PTGS2",
+      "ICAM1",
+      "CCL4L2",
+      "CCR3",
+      "SYNE1",
+      "RAB44",
+      "PRR5L",
+      "VSTM1",
+      "FHL3"
+    ],
+    "negative_markers": [
+      "FCGR3B",
+      "CPA3",
+      "TPSAB1",
+      "MS4A2"
+    ],
+    "annotation_notes": "相对静息态上调活化与脂质代谢/趋化基因(CD69/ALOX15/CCL4/FFAR3/IL3RA)。补充依据：精准对应Jayavelu等(PMID:40684957 mmc15 & 正文p17)儿童哮喘Eos2活化/脱颗粒亚群(CD69/SIGLEC10/IL5RA最高，显著上调529个脱颗粒与炎症基因，在highEOS患儿显著富集)；另参考2026指南(PMID:42033750)监控环境RNA与低UMI双细胞陷阱。 【基因符号说明】HGNC 2026 现行标准为 IL33R（旧符号 IL1RL1/ST2，ENSG00000115602）；旧版参考 GTF 仍常见 IL1RL1，导入下机矩阵时请按目标 GTF 稳定基因 ID 映射。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:40684957 (JACI 2025, mmc12 Cl2 & mmc15 Eos2 & 正文Results); PMID:42033750 (JLB 2026, Sec 2.6.1 & 3.5–3.6); PMID:40524528(PMC13139791)",
+    "cm3_evidence": "CM3最高PMID=5 | Top: CLC(5), CCR3(5), IL3RA(3), IL5RA(2), FUT4(2), CD9(2)"
+  },
+  "Neutrophil-like / Mixed-Granulocyte Eosinophil (Eos3-like)": {
+    "id": "HWB-10",
+    "lineage_L1": "1. 粒细胞 (Granulocytes)",
+    "name_cn": "中性粒样混合粒细胞型嗜酸性粒细胞 (Eos3)",
+    "cell_ontology_id": "CL_0000771",
+    "expected_abundance": "极低–低（低嗜酸/混合粒细胞型儿童哮喘富集；待24例全血验证）",
+    "positive_markers": [
+      "IL1R2",
+      "AQP9",
+      "TREM1",
+      "CSF3R",
+      "SOD2",
+      "CXCL8",
+      "CLC",
+      "SYNE1"
+    ],
+    "auxiliary_markers": [
+      "CCR3",
+      "IL3RA",
+      "TMSB4X",
+      "CD300LF",
+      "SIGLEC10"
+    ],
+    "negative_markers": [
+      "CD3D",
+      "MS4A1",
+      "CD14",
+      "FCGR3B"
+    ],
+    "annotation_notes": "【候选态与跨组织边界】亚群来源为 Jayavelu 等（PMID:40684957, JACI 2025, mmc15.xlsx Eos3；6 名哮喘患儿鼻灌洗细胞，10x Flex 平台），描述性细胞构成显示 171/257 细胞来自 lowEOS（其中 136 例集中于单个供者 Donor 3，不具供者层面显著性定论），共表达中性粒特征基因（IL1R2/AQP9/TREM1/CSF3R/SOD2/CXCL8）。该状态源自儿童鼻灌洗，仍需在裂红全血中验证其可复现性，注释前先保留候选标签并结合 PMID:42033750 Sec 3.6 排查嗜酸-中性粒低 RNA 双细胞。注：该群 FCGR3B 呈阴性或极低表达，区别于典型中性粒细胞。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:40684957 (JACI 2025, mmc15.xlsx Eos3；6例哮喘患儿鼻灌洗10x Flex，跨组织候选参考); PMID:42033750 (JLB 2026, Sec 3.6 双细胞校验); PMID:32810438(PMC7405822, 全血粒细胞对照)",
+    "cm3_evidence": "CM3人血Eosinophil与Neutrophil交叉支持: CLC/CCR3/AQP9/CSF3R"
+  },
+  "Basophil": {
+    "id": "HWB-11",
+    "lineage_L1": "1. 粒细胞 (Granulocytes)",
+    "name_cn": "嗜碱性粒细胞",
+    "cell_ontology_id": "CL_0000767",
+    "expected_abundance": "极低（0.2%–1.5%，全血与PBMC均可检出）",
+    "positive_markers": [
+      "CPA3",
+      "HDC",
+      "MS4A2",
+      "FCER1A",
+      "GATA2",
+      "ENPP3",
+      "CLC",
+      "IL3RA",
+      "KLK10",
+      "CD200R1",
+      "CLEC12A"
+    ],
+    "auxiliary_markers": [
+      "CD63",
+      "HPGDS",
+      "IL4",
+      "IL13",
+      "CCR3",
+      "GATA1",
+      "PTGER3",
+      "NTRK1",
+      "GCSAML",
+      "AKAP12",
+      "ATP10D",
+      "SLC45A3"
+    ],
+    "negative_markers": [
+      "TPSAB1",
+      "TPSB2",
+      "KIT",
+      "EPX",
+      "LILRA4"
+    ],
+    "annotation_notes": "外周血几乎无成熟组织肥大细胞(TPSAB1/TPSB2/KIT高)，凡全血CPA3+MS4A2+FCER1A+GATA2+但TPSAB1/KIT阴性者应定为嗜碱；以LILRA4/CLEC4C(-)区别pDC。 补充依据：Jayavelu等(PMID:40684957 mmc12 Cl6)验证儿童哮喘嗜碱核心谱(HDC/GATA2/PTGER3/NTRK1/GCSAML/IL4/ENPP3)，且指出highEOS与lowEOS嗜碱呈T2(STAT4/SOCS1/2/OXPHOS) vs T1极化分歧；2026指南(PMID:42033750 Sec 2.6.1)推荐人嗜碱组合KLK10/CD200R1/CLEC12A。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:40684957 (JACI 2025, mmc12 Cl6 & mmc14 Baso DEGs); PMID:42033750 (JLB 2026, Sec 2.6.1); PMID:34062119(PMC8238499); PMID:40399607(PMC12133579)",
+    "cm3_evidence": "CM3最高PMID=13 | Top: ENPP3(13), CD63(13), CLC(7), IL3RA(7), CCR3(5), GATA2(4)"
+  },
+  "Homeostatic Classical Monocyte (CD14+)": {
+    "id": "HWB-12",
+    "lineage_L1": "2. 单核与树突状细胞 (Mono & DCs)",
+    "name_cn": "稳态经典单核细胞 (CD14+)",
+    "cell_ontology_id": "CL_0000860",
+    "expected_abundance": "中（全血3%–8%）",
+    "positive_markers": [
+      "CD14",
+      "LYZ",
+      "VCAN",
+      "FCN1",
+      "S100A8",
+      "S100A9",
+      "CSF1R",
+      "CCR2"
+    ],
+    "auxiliary_markers": [
+      "SELL",
+      "CTSS",
+      "MNDA",
+      "HLA-DRA",
+      "CD36",
+      "VSIR",
+      "FGL2",
+      "DUSP1",
+      "TNFAIP3"
+    ],
+    "negative_markers": [
+      "FCGR3A",
+      "FCGR3B",
+      "CD1C",
+      "LILRA4"
+    ],
+    "annotation_notes": "与中性粒共享S100A8/A9，须以CD14/VCAN/FCN1/LYZ/HLA-DRA(+)且FCGR3B(-)严格区分。 补充依据：儿童哮喘外周血PBMC研究(PMID:34455626; PMID:39400913)证实哮喘患儿单核/PBMC中MAPK负调控基因DUSP1显著下调(p=0.006)，农场粉尘保护作用可恢复DUSP1并下调单核/DC频率(p<0.001)；Alladina等(PMID:37146132 Data S4)显示外周CCR2+单核归巢气道形成致病性MC4(CCR2/VSIR/FGL2/CCL2)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:39400913 (Allergy 2024, CyTOF正文 & Table S3); PMID:34455626 (PAI 2022, DUSP1/MAPK); PMID:37146132 (Sci Immunol 2023, Data S4 MC4); PMID:34062119(PMC8238499); PMID:40368964(PMC12078649); PMID:32810438(PMC7405822)",
+    "cm3_evidence": "CM3最高PMID=213 | Top: CD14(213), LYZ(60), S100A8(46), FCGR3A(42), S100A9(36), FCGR3B(30)"
+  },
+  "Inflammatory / Alarmin CD14+ Monocyte": {
+    "id": "HWB-13",
+    "lineage_L1": "2. 单核与树突状细胞 (Mono & DCs)",
+    "name_cn": "炎症警报素型经典单核 (S100A12+RETN+)",
+    "cell_ontology_id": "CL_0000860",
+    "expected_abundance": "低–中（儿童哮喘发作期显著扩增）",
+    "positive_markers": [
+      "CD14",
+      "S100A12",
+      "RETN",
+      "IL1B",
+      "CXCL8",
+      "CCL3",
+      "NLRP3",
+      "VCAN"
+    ],
+    "auxiliary_markers": [
+      "CCL4",
+      "TNF",
+      "PTGS2",
+      "NFKBIA",
+      "S100A8",
+      "S100A9",
+      "NAMPT",
+      "PLAUR",
+      "AREG",
+      "IL1RN",
+      "CCL2",
+      "SPP1"
+    ],
+    "negative_markers": [
+      "FCGR3A",
+      "FCGR3B",
+      "CD1C"
+    ],
+    "annotation_notes": "儿童哮喘PBMC OA研究(PMID:41550933, 39672815)证实该群高表达S100A12/RETN/IL1B/CXCL8/CCL3并驱动固有免疫炎症通讯。 补充依据：对照Alladina等(PMID:37146132 Data S4)哮喘过敏原激发气道单核衍生态MC3(AREG/NAMPT/PLAUR/IL1RN)与MC2(SPP1/CTSB/LGALS3/FABP5)，可用于追踪外周血炎症单核向气道促重塑单核-巨噬的迁移轨迹。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:37146132 (Sci Immunol 2023, Data S4 MC2/MC3/MC4 & Data S10 Velocity); PMID:41550933(PMC12807962); PMID:39672815(PMC11671581)",
+    "cm3_evidence": "CM3最高PMID=213 | Top: CD14(213), LYZ(60), S100A8(46), FCGR3A(42), S100A9(36), FCGR3B(30)"
+  },
+  "ISG+ Interferon-Activated Monocyte": {
+    "id": "HWB-14",
+    "lineage_L1": "2. 单核与树突状细胞 (Mono & DCs)",
+    "name_cn": "干扰素激活型单核细胞 (ISG+)",
+    "cell_ontology_id": "CL_0000860",
+    "expected_abundance": "低（病毒感染/外感诱发发作升高）",
+    "positive_markers": [
+      "CD14",
+      "ISG15",
+      "IFIT1",
+      "IFIT3",
+      "MX1",
+      "IFI6",
+      "SIGLEC1",
+      "IFI44L"
+    ],
+    "auxiliary_markers": [
+      "LY6E",
+      "EPSTI1",
+      "STAT1",
+      "CXCL10",
+      "FCN1",
+      "GBP1",
+      "GBP4",
+      "GBP5",
+      "COXFA4L3",
+      "WARS1",
+      "LAP3"
+    ],
+    "negative_markers": [
+      "FCGR3B",
+      "CD3D",
+      "MS4A1"
+    ],
+    "annotation_notes": "SIGLEC1(CD169)+ISG15+IFIT1+是外周I型干扰素暴露的最敏感单核标志，常与ISG+中性粒伴随出现。 补充依据：与Alladina等(PMID:37146132 Data S4)干扰素应答单核亚群MC1(CXCL10/GBP1/STAT1/C15orf48/GBP4/GBP5)高度一致。 【基因符号说明】HGNC 现行标准为 COXFA4L3（旧符号 C15orf48，ENSG00000166920）与 WARS1（旧符号 WARS，ENSG00000140105）；旧版 GTF 导入时请按 Ensembl ID 同步映射。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:37146132 (Sci Immunol 2023, Data S4 MC1 CXCL10); PMID:32810438(PMC7405822); PMID:34062119(PMC8238499)",
+    "cm3_evidence": "CM3最高PMID=213 | Top: CD14(213), LYZ(60), S100A8(46), FCGR3A(42), S100A9(36), FCGR3B(30)"
+  },
+  "HLA-DRlo / MDSC-like Monocyte": {
+    "id": "HWB-15",
+    "lineage_L1": "2. 单核与树突状细胞 (Mono & DCs)",
+    "name_cn": "低MHC-II/髓源抑制样单核细胞",
+    "cell_ontology_id": "CL_0000860",
+    "expected_abundance": "极低–低（重症/慢性过敏炎症升高）",
+    "positive_markers": [
+      "CD14",
+      "S100A8",
+      "S100A9",
+      "S100A12",
+      "VCAN",
+      "RETN",
+      "MCEMP1",
+      "PLBD1"
+    ],
+    "auxiliary_markers": [
+      "CD163",
+      "HMGB2",
+      "CLU",
+      "ALOX5AP"
+    ],
+    "negative_markers": [
+      "HLA-DRA",
+      "HLA-DPB1",
+      "HLA-DPA1",
+      "FCGR3A"
+    ],
+    "annotation_notes": "特征为CD14+S100A8/9/12高而HLA-DRA/HLA-DPA1/DPB1显著下调；儿童HDM哮喘OA研究(PMID:40368964)提示单核MHC-II下调与免疫代谢紊乱相关。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:32810438(PMC7405822); PMID:40368964(PMC12078649)",
+    "cm3_evidence": "CM3最高PMID=213 | Top: CD14(213), LYZ(60), S100A8(46), FCGR3A(42), S100A9(36), FCGR3B(30)"
+  },
+  "Intermediate Monocyte (CD14+CD16+)": {
+    "id": "HWB-16",
+    "lineage_L1": "2. 单核与树突状细胞 (Mono & DCs)",
+    "name_cn": "中间型单核细胞 (CD14+CD16+)",
+    "cell_ontology_id": "CL_0002393",
+    "expected_abundance": "低（0.5%–2%）",
+    "positive_markers": [
+      "CD14",
+      "FCGR3A",
+      "HLA-DRA",
+      "HLA-DPB1",
+      "HLA-DPA1",
+      "CD74",
+      "LYZ",
+      "FCN1"
+    ],
+    "auxiliary_markers": [
+      "CCR5",
+      "CST3",
+      "IFITM3",
+      "HLA-DQB1",
+      "TNF"
+    ],
+    "negative_markers": [
+      "FCGR3B",
+      "CD1C",
+      "CLEC9A"
+    ],
+    "annotation_notes": "CD14与FCGR3A双阳且MHC-II(HLA-DRA/DPB1/DPA1/CD74)表达在单核谱系中最高。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499); PMID:40368964(PMC12078649)",
+    "cm3_evidence": "CM3最高PMID=213 | Top: CD14(213), LYZ(60), S100A8(46), FCGR3A(42), S100A9(36), FCGR3B(30)"
+  },
+  "Non-classical Monocyte (CD16+)": {
+    "id": "HWB-17",
+    "lineage_L1": "2. 单核与树突状细胞 (Mono & DCs)",
+    "name_cn": "非经典巡逻单核细胞 (CD16+)",
+    "cell_ontology_id": "CL_0000875",
+    "expected_abundance": "低（0.5%–2%）",
+    "positive_markers": [
+      "FCGR3A",
+      "MS4A7",
+      "CDKN1C",
+      "LST1",
+      "LILRB2",
+      "CX3CR1",
+      "RHOC",
+      "IFITM3"
+    ],
+    "auxiliary_markers": [
+      "TCF7L2",
+      "HES4",
+      "CSF1R",
+      "MTSS1",
+      "LYN"
+    ],
+    "negative_markers": [
+      "CD14",
+      "VCAN",
+      "S100A12",
+      "FCGR3B",
+      "NKG7"
+    ],
+    "annotation_notes": "【纠偏警示】CellMarker 3.0高频错标FCGR3B；人非经典单核实为FCGR3A(CD16a)+CDKN1C+MS4A7+且FCGR3B阴性。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499); PMID:32810438(PMC7405822)",
+    "cm3_evidence": "CM3最高PMID=12 | Top: FCGR3B(12), CD14(5), FCGR3A(3), CDKN1C(2), CSF1R(2), FCN1(2)"
+  },
+  "C1q+ Non-classical Monocyte": {
+    "id": "HWB-18",
+    "lineage_L1": "2. 单核与树突状细胞 (Mono & DCs)",
+    "name_cn": "C1q+ 补体高表达非经典单核",
+    "cell_ontology_id": "CL_0000875",
+    "expected_abundance": "极低（非经典单核功能亚群）",
+    "positive_markers": [
+      "FCGR3A",
+      "C1QA",
+      "C1QB",
+      "C1QC",
+      "MS4A7",
+      "CDKN1C",
+      "HES4",
+      "CX3CR1"
+    ],
+    "auxiliary_markers": [
+      "APOE",
+      "CD68",
+      "CSF1R",
+      "LILRB2"
+    ],
+    "negative_markers": [
+      "CD14",
+      "S100A12",
+      "FCGR3B",
+      "CD1C"
+    ],
+    "annotation_notes": "外周血中C1QA/B/C主要见于此亚群及部分DC；解释C1q促炎/消退方向时须严格区分内外源与细胞来源，避免单向泛化。 注：对照Moon等(PMID:36790376)在肺BAL CX3CR1+巨噬中证实C1q介导嗜酸清除，提示C1q在不同组织与疾病阶段的功能具细胞来源与阶段依赖性。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:36790376 (AJRCCM 2023, Fig.5 C1q细胞来源对照); PMID:34062119(PMC8238499); PMID:32810438(PMC7405822)",
+    "cm3_evidence": "CM3最高PMID=26 | Top: CD68(26), CD163(19), CD14(17), FCGR3B(12), MARCO(9), CSF1R(8)"
+  },
+  "cDC1 (CLEC9A+ XCR1+)": {
+    "id": "HWB-19",
+    "lineage_L1": "2. 单核与树突状细胞 (Mono & DCs)",
+    "name_cn": "经典树突状细胞1型 (cDC1)",
+    "cell_ontology_id": "CL_0000990",
+    "expected_abundance": "极低（0.05%–0.2%，须髓系二次聚类识别）",
+    "positive_markers": [
+      "CLEC9A",
+      "XCR1",
+      "CADM1",
+      "IRF8",
+      "BATF3",
+      "WDFY4",
+      "IDO1",
+      "CPNE3"
+    ],
+    "auxiliary_markers": [
+      "THBD",
+      "CLNK",
+      "DNASE1L3",
+      "FLT3",
+      "HLA-DPA1",
+      "SNX3",
+      "NAAA",
+      "ID2",
+      "SHTN1"
+    ],
+    "negative_markers": [
+      "CD1C",
+      "CD14",
+      "LILRA4",
+      "FCER1A"
+    ],
+    "annotation_notes": "跨物种最保守DC群；外周占比极低，全局聚类常被吞并，建议提取HLA-DRA+CST3+髓系细胞后二级聚类分离。 补充依据：Alladina等(PMID:37146132 Data S4)以AUROC≥0.89证实DC1核心标志CLEC9A(0.95)/WDFY4(0.95)/SNX3(0.94)/IRF8(0.91)/NAAA(0.91)/CADM1(0.89)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:37146132 (Sci Immunol 2023, Data S4 DC1 CLEC9A); PMID:34062119(PMC8238499); PMID:33208946(PMC7704697)",
+    "cm3_evidence": "CM3最高PMID=28 | Top: CD1C(28), FCER1A(24), CLEC10A(16), IL3RA(13), CST3(10), HLA-DPA1(10)"
+  },
+  "cDC2 (Classical CD1C+ FCER1A+)": {
+    "id": "HWB-20",
+    "lineage_L1": "2. 单核与树突状细胞 (Mono & DCs)",
+    "name_cn": "经典树突状细胞2型 (cDC2)",
+    "cell_ontology_id": "CL_0000990",
+    "expected_abundance": "低（0.3%–1.5%）",
+    "positive_markers": [
+      "CD1C",
+      "FCER1A",
+      "CLEC10A",
+      "CD1E",
+      "HLA-DPA1",
+      "HLA-DPB1",
+      "HLA-DQA1",
+      "CST3"
+    ],
+    "auxiliary_markers": [
+      "IRF4",
+      "SIRPA",
+      "CD74",
+      "PKIB",
+      "ENHO",
+      "MRC1",
+      "FLT3",
+      "CIITA",
+      "TLR10",
+      "CKLF",
+      "PPP1R14A"
+    ],
+    "negative_markers": [
+      "CLEC9A",
+      "LILRA4",
+      "CD14",
+      "CPA3",
+      "MS4A2"
+    ],
+    "annotation_notes": "驱动Th2/Th17极化核心APC；与嗜碱共享FCER1A，须用CD1C/CLEC10A/HLA-DPB1(+)且CPA3/HDC(-)区分。 补充依据：Alladina等(PMID:37146132 Data S4 & S5)证实CD1C+ DC2(CD1C/CD1E/CIITA/TLR10/CKLF)是过敏性哮喘激发后显著扩增的T2呈递中枢；儿童外周血中受农场粉尘负向调控(PMID:39400913)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:37146132 (Sci Immunol 2023, Data S4 DC2 & Data S5 MNP); PMID:39400913 (Allergy 2024); PMID:34062119(PMC8238499); PMID:40524528(PMC13139791)",
+    "cm3_evidence": "CM3最高PMID=28 | Top: CD1C(28), FCER1A(24), CLEC10A(16), IL3RA(13), CST3(10), HLA-DPA1(10)"
+  },
+  "DC3 (Inflammatory CD14+ CD163+ cDC2)": {
+    "id": "HWB-21",
+    "lineage_L1": "2. 单核与树突状细胞 (Mono & DCs)",
+    "name_cn": "炎症单核样DC (DC3)",
+    "cell_ontology_id": "CL_0000990",
+    "expected_abundance": "极低–低（炎症/过敏状态扩增）",
+    "positive_markers": [
+      "CD1C",
+      "CD14",
+      "CD163",
+      "S100A8",
+      "S100A9",
+      "VCAN",
+      "HLA-DRA",
+      "FCER1A"
+    ],
+    "auxiliary_markers": [
+      "CLEC10A",
+      "IL1B",
+      "CD36",
+      "VSIG4",
+      "CST3"
+    ],
+    "negative_markers": [
+      "CLEC9A",
+      "LILRA4",
+      "FCGR3A",
+      "FCGR3B"
+    ],
+    "annotation_notes": "同时表达CD1C/HLA-DRA与CD14/CD163/S100A8/VCAN，易被误判为单核–cDC2双细胞；可结合双细胞评分与CD163+CD1C+共定位确认。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499); PMID:32810438(PMC7405822)",
+    "cm3_evidence": "CM3最高PMID=28 | Top: CD1C(28), FCER1A(24), CLEC10A(16), IL3RA(13), CST3(10), HLA-DPA1(10)"
+  },
+  "pDC (Plasmacytoid DC)": {
+    "id": "HWB-22",
+    "lineage_L1": "2. 单核与树突状细胞 (Mono & DCs)",
+    "name_cn": "浆细胞样树突状细胞 (pDC)",
+    "cell_ontology_id": "CL_0000784",
+    "expected_abundance": "低（0.2%–0.8%）",
+    "positive_markers": [
+      "LILRA4",
+      "CLEC4C",
+      "IL3RA",
+      "TCF4",
+      "IRF7",
+      "IRF8",
+      "ITM2C",
+      "PLD4"
+    ],
+    "auxiliary_markers": [
+      "GZMB",
+      "SERPINF1",
+      "NRP1",
+      "UGCG",
+      "JCHAIN",
+      "MZB1",
+      "PTPRS",
+      "GAS6",
+      "BCL11A",
+      "PPP1R14B"
+    ],
+    "negative_markers": [
+      "CD1C",
+      "CD14",
+      "MS4A1",
+      "SDC1",
+      "CPA3"
+    ],
+    "annotation_notes": "【常见误注】pDC会表达JCHAIN/MZB1/GZMB，极易误标为浆细胞或NK！必须确认LILRA4/CLEC4C/TCF4(+)且CD79A/SDC1/NKG7(-)。 补充依据：在儿童哮喘气道(PMID:40684957 mmc12 Cl8: GZMB/PTPRS/JCHAIN/PLD4/LILRA4/TCF4)与成人哮喘激发模型(PMID:37146132 Data S4 pDC: GZMB/JCHAIN/TCF4/UGCG/ITM2C/BCL11A)双队列均获AUROC≥0.93验证。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:40684957 (JACI 2025, mmc12 Cl8 pDC); PMID:37146132 (Sci Immunol 2023, Data S4 pDC TCF4); PMID:34062119(PMC8238499); PMID:32810438(PMC7405822)",
+    "cm3_evidence": "CM3最高PMID=42 | Top: IL3RA(42), CLEC4C(40), LILRA4(37), TCF4(20), ITM2C(17), IRF8(17)"
+  },
+  "ASDC / pre-DC (AXL+ SIGLEC6+)": {
+    "id": "HWB-23",
+    "lineage_L1": "2. 单核与树突状细胞 (Mono & DCs)",
+    "name_cn": "AXL+SIGLEC6+ 过渡态DC (ASDC)",
+    "cell_ontology_id": "CL_0000451",
+    "expected_abundance": "极低（<0.1%）",
+    "positive_markers": [
+      "AXL",
+      "SIGLEC6",
+      "PPP1R14A",
+      "DAB2",
+      "LILRA4",
+      "CD1C",
+      "HLA-DRA"
+    ],
+    "auxiliary_markers": [
+      "TCF4",
+      "CD5",
+      "KLF4",
+      "IL3RA",
+      "SEPTIN6",
+      "CDH1",
+      "ARL4C",
+      "LTB"
+    ],
+    "negative_markers": [
+      "CD14",
+      "CLEC9A",
+      "MS4A1",
+      "CPA3"
+    ],
+    "annotation_notes": "兼具pDC与cDC2特征，易被误删为双细胞；AXL+SIGLEC6+PPP1R14A+三联征可稳健鉴定。 补充依据：Alladina等(PMID:37146132 Data S4)给出AS DC (AXL)高特异性AUROC基因：PPP1R14A(0.92)/SEPTIN6[旧名SEPT6](0.90)/CDH1(0.83)/AXL(0.83)/CD2(0.82)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:37146132 (Sci Immunol 2023, Data S4 AS DC AXL); PMID:34062119(PMC8238499)",
+    "cm3_evidence": "CM3最高PMID=28 | Top: CD1C(28), FCER1A(24), CLEC10A(16), IL3RA(13), CST3(10), HLA-DPA1(10)"
+  },
+  "Naive CD4+ T cell": {
+    "id": "HWB-24",
+    "lineage_L1": "3. CD4+ T 细胞 (CD4+ T)",
+    "name_cn": "初始 CD4+ T 细胞",
+    "cell_ontology_id": "CL_0000895",
+    "expected_abundance": "高（儿童占比显著高于成人）",
+    "positive_markers": [
+      "CD3D",
+      "CD3E",
+      "CD4",
+      "CCR7",
+      "SELL",
+      "LEF1",
+      "TCF7",
+      "FHIT"
+    ],
+    "auxiliary_markers": [
+      "IL7R",
+      "MAL",
+      "NOSIP",
+      "ACTN1",
+      "LDHB"
+    ],
+    "negative_markers": [
+      "CD8A",
+      "CD8B",
+      "FOXP3",
+      "NKG7",
+      "S100A4"
+    ],
+    "annotation_notes": "Vance 等（PMID:42025535，57 名 0–16 岁健康儿童 PBMC）证实儿童外周 CD4+ T 细胞亚群转录特征具有明显年龄相关性；CD4 易 dropout，须结合 CD3D/E(+) 且 CD8A/B/TRDC(-) 判定，禁用蛋白别名 CD45RA；下游分组比较前须补齐患儿年龄并评估/校正年龄混杂。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:42025535(PMC13105851); PMID:34062119(PMC8238499)",
+    "cm3_evidence": "CM3最高PMID=138 | Top: CD4(138), IL7R(36), CCR7(35), CD3D(25), SELL(22), TCF7(22)"
+  },
+  "Recent Thymic Emigrant CD4+ T (RTE)": {
+    "id": "HWB-25",
+    "lineage_L1": "3. CD4+ T 细胞 (CD4+ T)",
+    "name_cn": "近期胸腺迁出 CD4+ T 细胞 (儿童富集)",
+    "cell_ontology_id": "CL_0000895",
+    "expected_abundance": "中（儿童外周血特有高丰度初始亚群，随年龄下降）",
+    "positive_markers": [
+      "CD3D",
+      "CD4",
+      "PECAM1",
+      "SOX4",
+      "TOX",
+      "CCR7",
+      "LEF1",
+      "TCF7"
+    ],
+    "auxiliary_markers": [
+      "PTK7",
+      "ADSL",
+      "SELL",
+      "IL7R",
+      "IKZF2"
+    ],
+    "negative_markers": [
+      "S100A4",
+      "ANXA1",
+      "CD8A",
+      "FOXP3"
+    ],
+    "annotation_notes": "PECAM1(CD31)+SOX4+TOX+CCR7+ 用于界定儿童外周近期胸腺迁出初始 CD4+ T 候选亚群；Vance 等（PMID:42025535，57 名 0–16 岁儿童 PBMC）报告了 CD4+ T 亚群的年龄相关转录特征（原文未单列 RTE 频率轨迹，此处不作方向性频率推断）。分析儿童临床分组前应记录年龄并评估发育年龄混杂。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:42025535(PMC13105851); PMID:34062119(PMC8238499)",
+    "cm3_evidence": "CM3最高PMID=35 | Top: CCR7(35), TCF7(22), SELL(22), LEF1(16), CD4(16), IL7R(11)"
+  },
+  "Central Memory CD4+ T (TCM)": {
+    "id": "HWB-26",
+    "lineage_L1": "3. CD4+ T 细胞 (CD4+ T)",
+    "name_cn": "中枢记忆 CD4+ T 细胞 (TCM)",
+    "cell_ontology_id": "CL_0000904",
+    "expected_abundance": "中",
+    "positive_markers": [
+      "CD3D",
+      "CD3E",
+      "CD4",
+      "IL7R",
+      "CCR7",
+      "SELL",
+      "LTB",
+      "S100A4"
+    ],
+    "auxiliary_markers": [
+      "AQP3",
+      "CD40LG",
+      "ANXA1",
+      "GPR183",
+      "ITGB1"
+    ],
+    "negative_markers": [
+      "LEF1",
+      "FHIT",
+      "CD8A",
+      "FOXP3",
+      "GZMB"
+    ],
+    "annotation_notes": "与初始T共享CCR7/SELL，区别为TCM高表达S100A4/ANXA1/AQP3/ITGB1且低表达LEF1/FHIT。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499); PMID:42025535(PMC13105851)",
+    "cm3_evidence": "CM3最高PMID=138 | Top: CD4(138), IL7R(36), CD3D(25), CCR7(20), CD3E(16), LTB(13)"
+  },
+  "Effector Memory CD4+ T (TEM)": {
+    "id": "HWB-27",
+    "lineage_L1": "3. CD4+ T 细胞 (CD4+ T)",
+    "name_cn": "效应记忆 CD4+ T 细胞 (TEM)",
+    "cell_ontology_id": "CL_0000905",
+    "expected_abundance": "低–中",
+    "positive_markers": [
+      "CD3D",
+      "CD3E",
+      "CD4",
+      "IL7R",
+      "S100A4",
+      "ANXA1",
+      "IL32",
+      "CCL5"
+    ],
+    "auxiliary_markers": [
+      "ITGB1",
+      "KLRB1",
+      "CD40LG",
+      "VIM",
+      "FOS",
+      "JUN"
+    ],
+    "negative_markers": [
+      "CCR7",
+      "SELL",
+      "LEF1",
+      "CD8A",
+      "FOXP3"
+    ],
+    "annotation_notes": "CCR7-/SELL-且IL32/S100A4/ANXA1高表达，是进一步拆分Th1/Th2/Th17效应极化的母群。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499); PMID:41550933(PMC12807962)",
+    "cm3_evidence": "CM3最高PMID=138 | Top: CD4(138), IL7R(36), CD3D(25), CCR7(19), CD3E(16), LTB(13)"
+  },
+  "Th1 CD4+ T cell": {
+    "id": "HWB-28",
+    "lineage_L1": "3. CD4+ T 细胞 (CD4+ T)",
+    "name_cn": "Th1 辅助性 T 细胞",
+    "cell_ontology_id": "CL_0000545",
+    "expected_abundance": "低–中",
+    "positive_markers": [
+      "CD3D",
+      "CD4",
+      "TBX21",
+      "CXCR3",
+      "IFNG",
+      "STAT1",
+      "IL12RB2",
+      "CCL5"
+    ],
+    "auxiliary_markers": [
+      "TNF",
+      "GZMK",
+      "NKG7",
+      "CST7",
+      "CCL4"
+    ],
+    "negative_markers": [
+      "GATA3",
+      "PTGDR2",
+      "FOXP3",
+      "CD8A"
+    ],
+    "annotation_notes": "TBX21+CXCR3+IFNG+偏向经典Th1，区别于穿孔素/颗粒酶B极高的CD4+ CTL。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499); PMID:42025535(PMC13105851)",
+    "cm3_evidence": "CM3最高PMID=138 | Top: CD4(138), IL7R(36), CD3D(25), CCR7(19), CD3E(16), LTB(13)"
+  },
+  "Classical Th2 CD4+ T cell": {
+    "id": "HWB-29",
+    "lineage_L1": "3. CD4+ T 细胞 (CD4+ T)",
+    "name_cn": "经典 Th2 细胞",
+    "cell_ontology_id": "CL_0000546",
+    "expected_abundance": "低（外周记忆CD4+中需亚聚类识别）",
+    "positive_markers": [
+      "CD3D",
+      "CD4",
+      "GATA3",
+      "CCR4",
+      "IL4R",
+      "STAT6",
+      "MAF",
+      "IL7R"
+    ],
+    "auxiliary_markers": [
+      "GPR183",
+      "S100A4",
+      "CD40LG",
+      "TNFRSF4",
+      "PKIA",
+      "RAB8B",
+      "NR4A3",
+      "NDFIP2",
+      "LIMA1",
+      "PRKCA"
+    ],
+    "negative_markers": [
+      "TBX21",
+      "RORC",
+      "FOXP3",
+      "PTGDR2",
+      "CD8A"
+    ],
+    "annotation_notes": "静息记忆Th2高表达GATA3/CCR4/IL4R但尚未强表达终末致病标志PTGDR2/HPGDS/IL17RB。 补充依据：对照Alladina等(PMID:37146132 Data S7 Seumois Th2 signature: ICOS/GATA3/PKIA/RAB8B/NR4A3/NDFIP2/IL17RB/HPGDS)区分经典Th2与高致病peTh2。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:37146132 (Sci Immunol 2023, Data S7 Seumois/Cano-Gamez Th2 signatures); PMID:31209336 (Nat Med 2019); PMID:42025535(PMC13105851); PMID:40566935(PMC12444942)",
+    "cm3_evidence": "CM3最高PMID=8 | Top: GATA3(8), CCR4(4), CD4(3), CCR6(2), CCR3(2), IL4(2)"
+  },
+  "Pathogenic Th2 (peTh2 / Th2A)": {
+    "id": "HWB-30",
+    "lineage_L1": "3. CD4+ T 细胞 (CD4+ T)",
+    "name_cn": "致病性 Th2 细胞 (peTh2/Th2A)",
+    "cell_ontology_id": "CL_0000546",
+    "expected_abundance": "极低–低（过敏性哮喘核心致病群，须模块打分定位）",
+    "positive_markers": [
+      "CD3D",
+      "CD4",
+      "GATA3",
+      "PTGDR2",
+      "HPGDS",
+      "IL17RB",
+      "KLRB1",
+      "CCR4",
+      "IL9",
+      "TNFRSF18",
+      "TNFRSF4",
+      "CHDH"
+    ],
+    "auxiliary_markers": [
+      "IL4",
+      "IL5",
+      "IL13",
+      "IL33R",
+      "PPARG",
+      "IL9R",
+      "AREG",
+      "PKIA",
+      "NDFIP2",
+      "LIMA1",
+      "TIGIT",
+      "SRGN",
+      "TNFSF10"
+    ],
+    "negative_markers": [
+      "TBX21",
+      "RORC",
+      "FOXP3",
+      "CD8A",
+      "CCR7"
+    ],
+    "annotation_notes": "【哮喘核心】未体外刺激血液IL4/5/13易dropout，推荐GATA3+PTGDR2+HPGDS+IL17RB+KLRB1+PPARG模块打分；以CD3D/CD4(+)严格区别于ILC2。 补充依据：Alladina等(PMID:37146132 Data S4 & S14 S3K)证实过敏原激发后仅哮喘患者产生IL9+致病性Th2(占气道Th2的20–38%)，高表达IL17RB(AUROC 0.87)/GATA3(0.83)/IL13(0.79)/TNFRSF18(0.78)/TNFRSF4(0.77)/HPGDS；Vieira Braga等(PMID:31209336)证实peTh2主导哮喘气道互作网络。 【基因符号说明】HGNC 2026 现行标准为 IL33R（旧符号 IL1RL1/ST2，ENSG00000115602），旧版参考 GTF 常见 IL1RL1，请按目标 GTF/Ensembl ID 映射。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:37146132 (Sci Immunol 2023, Data S4 CD4 Th2 & Data S7 & Data S14 S3K IL9+ Th2); PMID:31209336 (Nat Med 2019); PMID:40566935(PMC12444942); PMID:42025535(PMC13105851)",
+    "cm3_evidence": "CM3最高PMID=8 | Top: GATA3(8), CCR4(4), CD4(3), CCR6(2), CCR3(2), IL4(2)"
+  },
+  "Th17 CD4+ T cell": {
+    "id": "HWB-31",
+    "lineage_L1": "3. CD4+ T 细胞 (CD4+ T)",
+    "name_cn": "Th17 辅助性 T 细胞",
+    "cell_ontology_id": "CL_0000899",
+    "expected_abundance": "低",
+    "positive_markers": [
+      "CD3D",
+      "CD4",
+      "CCR6",
+      "RORC",
+      "RORA",
+      "KLRB1",
+      "IL23R",
+      "IL17A"
+    ],
+    "auxiliary_markers": [
+      "IL17F",
+      "IL22",
+      "CCL20",
+      "DPP4",
+      "CCR4",
+      "IL4I1",
+      "NCR3",
+      "CTSH",
+      "IL1R1",
+      "PRR5"
+    ],
+    "negative_markers": [
+      "GATA3",
+      "FOXP3",
+      "CD8A",
+      "TRAV1-2",
+      "SLC4A10"
+    ],
+    "annotation_notes": "与MAIT共享KLRB1/RORC/CCR6，必须验证TRAV1-2/SLC4A10(-)且CD4(+)排除MAIT。 补充依据：Alladina等(PMID:37146132 Data S4 & S7)验证CD4 Th17(RORA)标志组合：KLRB1(0.83)/IL7R(0.78)/RORA(0.70)/IL4I1(0.67)/CCR6(0.67)/NCR3(0.66)/CTSH。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:37146132 (Sci Immunol 2023, Data S4 CD4 Th17 RORA & Data S7 Th17 signature); PMID:34062119(PMC8238499); PMID:42025535(PMC13105851)",
+    "cm3_evidence": "CM3最高PMID=14 | Top: CCR6(14), RORC(10), IL17A(8), CD4(6), CCR4(3), CXCR3(2)"
+  },
+  "Th17.1 (Th1/Th17 Hybrid)": {
+    "id": "HWB-32",
+    "lineage_L1": "3. CD4+ T 细胞 (CD4+ T)",
+    "name_cn": "Th17.1 混合极化 T 细胞",
+    "cell_ontology_id": "CL_0000899",
+    "expected_abundance": "极低–低（重症/激素不敏感哮喘关注群）",
+    "positive_markers": [
+      "CD3D",
+      "CD4",
+      "CCR6",
+      "CXCR3",
+      "RORC",
+      "TBX21",
+      "KLRB1",
+      "IFNG"
+    ],
+    "auxiliary_markers": [
+      "CSF2",
+      "GZMK",
+      "IL23R",
+      "ABCB1"
+    ],
+    "negative_markers": [
+      "GATA3",
+      "FOXP3",
+      "CD8A",
+      "TRAV1-2"
+    ],
+    "annotation_notes": "共表达Th17(CCR6/RORC/KLRB1)与Th1(CXCR3/TBX21/IFNG)及多药耐药基因ABCB1，与激素抵抗表型相关。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:42025535(PMC13105851); PMID:34062119(PMC8238499)",
+    "cm3_evidence": "CM3最高PMID=14 | Top: CCR6(14), RORC(10), IL17A(8), CD4(6), CCR4(3), CXCR3(2)"
+  },
+  "Naive Regulatory T cell (Naive Treg)": {
+    "id": "HWB-33",
+    "lineage_L1": "3. CD4+ T 细胞 (CD4+ T)",
+    "name_cn": "初始调节性 T 细胞 (Naive Treg)",
+    "cell_ontology_id": "CL_0000815",
+    "expected_abundance": "低（儿童外周Treg中初始态比例高于成人）",
+    "positive_markers": [
+      "CD3D",
+      "CD4",
+      "FOXP3",
+      "IL2RA",
+      "IKZF2",
+      "RTKN2",
+      "CCR7",
+      "SELL"
+    ],
+    "auxiliary_markers": [
+      "LEF1",
+      "TCF7",
+      "TIGIT",
+      "CTLA4"
+    ],
+    "negative_markers": [
+      "IL7R",
+      "CD8A",
+      "HLA-DRA",
+      "GZMB"
+    ],
+    "annotation_notes": "保留CCR7/SELL/LEF1且高表达FOXP3/IL2RA/RTKN2/IKZF2，而IL7R(CD127)低表达。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499); PMID:42025535(PMC13105851)",
+    "cm3_evidence": "CM3最高PMID=97 | Top: FOXP3(97), IL2RA(76), CTLA4(25), CD4(24), TIGIT(14), IKZF2(13)"
+  },
+  "Effector / Activated Treg (eTreg)": {
+    "id": "HWB-34",
+    "lineage_L1": "3. CD4+ T 细胞 (CD4+ T)",
+    "name_cn": "效应/活化调节性 T 细胞 (eTreg)",
+    "cell_ontology_id": "CL_0000815",
+    "expected_abundance": "低",
+    "positive_markers": [
+      "CD3D",
+      "CD4",
+      "FOXP3",
+      "IL2RA",
+      "CTLA4",
+      "TIGIT",
+      "TNFRSF18",
+      "TNFRSF4"
+    ],
+    "auxiliary_markers": [
+      "CCR8",
+      "CCR4",
+      "HLA-DRA",
+      "IL10",
+      "RTKN2",
+      "ICOS",
+      "TNFRSF1B",
+      "MAF",
+      "VMP1"
+    ],
+    "negative_markers": [
+      "IL7R",
+      "CCR7",
+      "LEF1",
+      "CD8A"
+    ],
+    "annotation_notes": "免疫抑制活性最强亚群，高表达CTLA4/TNFRSF18(GITR)/TNFRSF4(OX40)/CCR8/HLA-DRA；注意核查儿童哮喘缓解期恢复情况。 补充依据：Beerweiler等(PMID:39400913 Allergy 2024)在儿童哮喘外周血CyTOF证实农场粉尘诱导CD4+调节亚群并抑制CD4+CD25-效应T细胞增殖；Alladina等(PMID:37146132 Data S4)验证气道Treg特征(TNFRSF4/IL2RA/TNFRSF18/CTLA4/FOXP3/MAF)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:39400913 (Allergy 2024, CyTOF正文 & Supplement); PMID:37146132 (Sci Immunol 2023, Data S4 CD4 Treg FOXP3); PMID:34062119(PMC8238499); PMID:40566935(PMC12444942)",
+    "cm3_evidence": "CM3最高PMID=97 | Top: FOXP3(97), IL2RA(76), CTLA4(25), CD4(24), TIGIT(14), IKZF2(13)"
+  },
+  "Circulating Tfh / cTfh2": {
+    "id": "HWB-35",
+    "lineage_L1": "3. CD4+ T 细胞 (CD4+ T)",
+    "name_cn": "循环滤泡辅助性 T 细胞 (cTfh)",
+    "cell_ontology_id": "CL_0002038",
+    "expected_abundance": "极低–低",
+    "positive_markers": [
+      "CD3D",
+      "CD4",
+      "CXCR5",
+      "PDCD1",
+      "ICOS",
+      "MAF",
+      "CD40LG",
+      "TOX2"
+    ],
+    "auxiliary_markers": [
+      "BCL6",
+      "IL21",
+      "GATA3",
+      "CCR4",
+      "IL4"
+    ],
+    "negative_markers": [
+      "FOXP3",
+      "CD8A",
+      "GZMB"
+    ],
+    "annotation_notes": "驱动B细胞IgE类别转换的关键辅助亚群；外周cTfh中BCL6/IL21常偏低，依赖CXCR5+PDCD1+ICOS+MAF+CD40LG+判定。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:42025535(PMC13105851); PMID:34062119(PMC8238499)",
+    "cm3_evidence": "CM3最高PMID=12 | Top: CXCR5(12), PDCD1(7), ICOS(5), CXCL13(3), CD4(3), CXCR3(2)"
+  },
+  "Cytotoxic CD4+ T cell (CD4+ CTL)": {
+    "id": "HWB-36",
+    "lineage_L1": "3. CD4+ T 细胞 (CD4+ T)",
+    "name_cn": "细胞毒性 CD4+ T 细胞",
+    "cell_ontology_id": "CL_0000934",
+    "expected_abundance": "极低–低（重症/慢性过敏炎症升高）",
+    "positive_markers": [
+      "CD3D",
+      "CD4",
+      "GZMB",
+      "GZMH",
+      "PRF1",
+      "GNLY",
+      "NKG7",
+      "FGFBP2",
+      "HOPX",
+      "HLA-DRB1",
+      "HLA-DPA1",
+      "CST7"
+    ],
+    "auxiliary_markers": [
+      "CX3CR1",
+      "KLRG1",
+      "ADGRG1",
+      "CCL5",
+      "TBX21",
+      "LGALS1",
+      "CLU",
+      "ZEB2",
+      "SYNE1",
+      "CCL3",
+      "CCL4",
+      "TNF",
+      "TNFSF14"
+    ],
+    "negative_markers": [
+      "CD8A",
+      "CD8B",
+      "CCR7",
+      "FOXP3"
+    ],
+    "annotation_notes": "极易因高表达 GZMB/PRF1/NKG7 被误并入 CD8+ TEMRA 或 NK，必须核查 CD3D/CD4(+) 且 CD8A/CD8B(-)。【跨组织与跨年龄段参考边界】Herrera-De La Mata 等（PMID:37865091, Med 2023, mmc3 Table 2C & mmc4 Table 3A）直接研究对象为成人哮喘 BAL 气道 CD4+ T 细胞（重度哮喘气道富集 CD103/ITGAE+ 细胞毒 CD4+ TRM）；外周全血循环 CD4+ CTL 呈组织驻留标志 ITGAE 阴性，其全血本体定群以 PMID:34062119 等外周血数据为准。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499, 人外周血直接参考); PMID:37865091 (Med 2023, mmc3 Table 2C & mmc4 Table 3A；成人哮喘BAL气道TRM跨组织对照)",
+    "cm3_evidence": "CM3最高PMID=138 | Top: CD4(138), IL7R(36), CD3D(25), CCR7(19), CD3E(16), CD8A(13)"
+  },
+  "Naive CD8+ T cell": {
+    "id": "HWB-37",
+    "lineage_L1": "4. CD8+与非常规T细胞",
+    "name_cn": "初始 CD8+ T 细胞",
+    "cell_ontology_id": "CL_0000900",
+    "expected_abundance": "中–高（儿童占比高）",
+    "positive_markers": [
+      "CD3D",
+      "CD3E",
+      "CD8A",
+      "CD8B",
+      "CCR7",
+      "SELL",
+      "LEF1",
+      "TCF7"
+    ],
+    "auxiliary_markers": [
+      "LINC02446",
+      "S100B",
+      "NOSIP",
+      "IL7R",
+      "CD27"
+    ],
+    "negative_markers": [
+      "CD4",
+      "GZMB",
+      "PRF1",
+      "NKG7",
+      "CCL5"
+    ],
+    "annotation_notes": "CD8A与CD8B双阳性是αβ CD8+ T特征，可有效排除偶发表达CD8A的NK/γδ T细胞。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499); PMID:42025535(PMC13105851)",
+    "cm3_evidence": "CM3最高PMID=160 | Top: CD8A(160), CD8B(32), CD3D(23), GZMB(20), GZMK(18), CD3E(16)"
+  },
+  "Central Memory CD8+ T (TCM)": {
+    "id": "HWB-38",
+    "lineage_L1": "4. CD8+与非常规T细胞",
+    "name_cn": "中枢记忆 CD8+ T 细胞",
+    "cell_ontology_id": "CL_0000907",
+    "expected_abundance": "低–中",
+    "positive_markers": [
+      "CD3D",
+      "CD8A",
+      "CD8B",
+      "CCR7",
+      "SELL",
+      "IL7R",
+      "CD27",
+      "GZMK"
+    ],
+    "auxiliary_markers": [
+      "TCF7",
+      "LTB",
+      "CXCR3",
+      "S100A4"
+    ],
+    "negative_markers": [
+      "LEF1",
+      "GZMB",
+      "FGFBP2",
+      "FCGR3A",
+      "CD4"
+    ],
+    "annotation_notes": "兼有CCR7/SELL/CD27归巢标志与早期效应分子GZMK，但缺乏终末杀伤分子GZMB/FGFBP2。",
+    "evidence_level": "A级（全文文献 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499)",
+    "cm3_evidence": "CM3最高PMID=160 | Top: CD8A(160), CD8B(32), CD3D(23), GZMB(20), CCR7(20), GZMK(18)"
+  },
+  "Effector Memory CD8+ T (GZMK+ TEM)": {
+    "id": "HWB-39",
+    "lineage_L1": "4. CD8+与非常规T细胞",
+    "name_cn": "效应记忆 CD8+ T 细胞 (GZMK+)",
+    "cell_ontology_id": "CL_0000913",
+    "expected_abundance": "中",
+    "positive_markers": [
+      "CD3D",
+      "CD8A",
+      "CD8B",
+      "GZMK",
+      "CCL5",
+      "NKG7",
+      "CST7",
+      "EOMES"
+    ],
+    "auxiliary_markers": [
+      "CD27",
+      "CXCR3",
+      "CMC1",
+      "DUSP2",
+      "LYAR",
+      "IL7R",
+      "APOBEC3G",
+      "HLA-DPB1",
+      "HLA-DRB1",
+      "CLIC3"
+    ],
+    "negative_markers": [
+      "CCR7",
+      "SELL",
+      "FGFBP2",
+      "FCGR3A",
+      "CD4"
+    ],
+    "annotation_notes": "GZMK高而GZMB/FGFBP2/FCGR3A低，是与CD8+ TEMRA区分的核心边界。 补充依据：Alladina等(PMID:37146132 Data S4)高AUROC验证GZMK+ CD8+ T(GZMK 0.91/CST7 0.75/NKG7 0.75/GZMH 0.73/APOBEC3G 0.72/HLA-DPB1 0.71)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:37146132 (Sci Immunol 2023, Data S4 CD8 T GZMK & CD8 T CLIC3); PMID:34062119(PMC8238499); PMID:40566935(PMC12444942)",
+    "cm3_evidence": "CM3最高PMID=160 | Top: CD8A(160), CD8B(32), CD3D(23), GZMB(20), GZMK(18), CD3E(16)"
+  },
+  "Terminally Differentiated CD8+ T (TEMRA)": {
+    "id": "HWB-40",
+    "lineage_L1": "4. CD8+与非常规T细胞",
+    "name_cn": "终末效应细胞毒 CD8+ T (TEMRA)",
+    "cell_ontology_id": "CL_0001062",
+    "expected_abundance": "低–中",
+    "positive_markers": [
+      "CD3D",
+      "CD8A",
+      "CD8B",
+      "GZMB",
+      "GZMH",
+      "PRF1",
+      "GNLY",
+      "FGFBP2"
+    ],
+    "auxiliary_markers": [
+      "CX3CR1",
+      "KLRD1",
+      "FCGR3A",
+      "NKG7",
+      "ZEB2",
+      "ADGRG1"
+    ],
+    "negative_markers": [
+      "CCR7",
+      "SELL",
+      "CD27",
+      "GZMK",
+      "KLRF1"
+    ],
+    "annotation_notes": "与CD56dim NK转录高度相似，严格以CD3D/CD3E/CD8A/CD8B(+)且KLRF1/NCAM1(-)切分。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499); PMID:39672815(PMC11671581)",
+    "cm3_evidence": "CM3最高PMID=160 | Top: CD8A(160), CD8B(32), CD3D(23), GZMB(20), GZMK(18), CD3E(16)"
+  },
+  "ISG+ Interferon-Activated T cell": {
+    "id": "HWB-41",
+    "lineage_L1": "4. CD8+与非常规T细胞",
+    "name_cn": "干扰素激活型 T 细胞 (ISG+)",
+    "cell_ontology_id": "CL_0000084",
+    "expected_abundance": "极低–低（病毒诱发发作期升高）",
+    "positive_markers": [
+      "CD3D",
+      "CD3E",
+      "ISG15",
+      "IFIT1",
+      "IFIT3",
+      "MX1",
+      "IFI44L",
+      "OAS1"
+    ],
+    "auxiliary_markers": [
+      "IFI6",
+      "LY6E",
+      "STAT1",
+      "CD4",
+      "CD8A",
+      "XAF1",
+      "EIF2AK2",
+      "HERC5",
+      "SAMD9L",
+      "OAS3"
+    ],
+    "negative_markers": [
+      "CD14",
+      "FCGR3B",
+      "MS4A1"
+    ],
+    "annotation_notes": "强干扰素特征易将CD4+/CD8+聚为一簇；必要时可按CD4 vs CD8A/B二次细分。 补充依据：与Alladina等(PMID:37146132 Data S4 CD4 ThIFNR & Data S7 Seumois IFN signature: MX1/XAF1/ISG15/IFI44L/EIF2AK2/LY6E/IFI6/IFIT1/ISG20/HERC5)完全印证。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:37146132 (Sci Immunol 2023, Data S4 CD4 ThIFNR ISG15 & Data S7 IFN signature); PMID:32810438(PMC7405822); PMID:34062119(PMC8238499)",
+    "cm3_evidence": "CM3最高PMID=82 | Top: CD3D(82), CD3E(69), CD8A(41), IL7R(32), CD3G(30), CD4(29)"
+  },
+  "Vδ2Vγ9 Gamma-Delta T cell": {
+    "id": "HWB-42",
+    "lineage_L1": "4. CD8+与非常规T细胞",
+    "name_cn": "Vδ2Vγ9 γδ T 细胞 (儿童外周主群)",
+    "cell_ontology_id": "CL_0000798",
+    "expected_abundance": "低（儿童外周血占比高于成人）",
+    "positive_markers": [
+      "CD3D",
+      "CD3E",
+      "TRDC",
+      "TRDV2",
+      "TRGV9",
+      "TRGC1",
+      "KLRB1",
+      "GZMA"
+    ],
+    "auxiliary_markers": [
+      "NKG7",
+      "GNLY",
+      "KLRD1",
+      "CCL5",
+      "RORC"
+    ],
+    "negative_markers": [
+      "CD4",
+      "CD8B",
+      "TRAV1-2",
+      "SLC4A10"
+    ],
+    "annotation_notes": "须确认CD3D/E(+)排除低表达TRDC的NK细胞；Vδ2Vγ9为外周血最主要γδ T亚群。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499); PMID:42025535(PMC13105851)",
+    "cm3_evidence": "CM3最高PMID=17 | Top: TRDC(17), TRGV9(13), TRGC1(12), TRDV2(8), CD3D(8), CD3E(7)"
+  },
+  "Non-Vδ2 (Vδ1/Vδ3) Gamma-Delta T cell": {
+    "id": "HWB-43",
+    "lineage_L1": "4. CD8+与非常规T细胞",
+    "name_cn": "非 Vδ2 细胞毒型 γδ T 细胞",
+    "cell_ontology_id": "CL_0000798",
+    "expected_abundance": "极低",
+    "positive_markers": [
+      "CD3D",
+      "CD3E",
+      "TRDC",
+      "TRDV1",
+      "TRGC2",
+      "GZMB",
+      "PRF1",
+      "GNLY"
+    ],
+    "auxiliary_markers": [
+      "KLRC2",
+      "FGFBP2",
+      "CX3CR1",
+      "NKG7"
+    ],
+    "negative_markers": [
+      "TRDV2",
+      "TRGV9",
+      "CD4",
+      "CD8B"
+    ],
+    "annotation_notes": "具强杀伤表型，常与CD8+ TEMRA邻近，须靠TRDC/TRDV1(+)且CD8B(-)识别。",
+    "evidence_level": "A级（全文文献 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499)",
+    "cm3_evidence": "CM3最高PMID=17 | Top: TRDC(17), TRGV9(13), TRGC1(12), TRDV2(8), CD3D(8), CD3E(7)"
+  },
+  "MAIT cell": {
+    "id": "HWB-44",
+    "lineage_L1": "4. CD8+与非常规T细胞",
+    "name_cn": "黏膜相关恒定 T 细胞 (MAIT)",
+    "cell_ontology_id": "CL_0000940",
+    "expected_abundance": "低（0.5%–3% T细胞）",
+    "positive_markers": [
+      "CD3D",
+      "KLRB1",
+      "SLC4A10",
+      "TRAV1-2",
+      "RORC",
+      "NCR3",
+      "ZBTB16",
+      "DPP4"
+    ],
+    "auxiliary_markers": [
+      "IL7R",
+      "GZMK",
+      "GZMA",
+      "CXCR6",
+      "CCR6",
+      "CD8A"
+    ],
+    "negative_markers": [
+      "TRDC",
+      "CCR7",
+      "FOXP3",
+      "KLRF1"
+    ],
+    "annotation_notes": "SLC4A10+TRAV1-2+KLRB1+黄金三联征，清晰分离于Th17和CD8+ TEM。",
+    "evidence_level": "A级（全文文献 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499)",
+    "cm3_evidence": "CM3最高PMID=9 | Top: KLRB1(9), SLC4A10(9), TRAV1-2(5), NCR3(3), CXCR6(2), GZMK(2)"
+  },
+  "Double-Negative T cell (DNT)": {
+    "id": "HWB-45",
+    "lineage_L1": "4. CD8+与非常规T细胞",
+    "name_cn": "双阴性 T 细胞 (CD4-CD8- αβT)",
+    "cell_ontology_id": "CL_0000791",
+    "expected_abundance": "极低（<1% T细胞）",
+    "positive_markers": [
+      "CD3D",
+      "CD3E",
+      "TRAC",
+      "TRBC2",
+      "IL7R",
+      "IKZF2"
+    ],
+    "auxiliary_markers": [
+      "CCR7",
+      "S100A4",
+      "KLRB1",
+      "GZMK"
+    ],
+    "negative_markers": [
+      "CD4",
+      "CD8A",
+      "CD8B",
+      "TRDC",
+      "TRAV1-2",
+      "LYZ"
+    ],
+    "annotation_notes": "注意区分真正DNT与CD4 mRNA dropout造成的假双阴性，可结合细胞表面ADT或参考映射Azimuth确认。 髓系标志LYZ阴性/极低表达，用以排除单核污染。",
+    "evidence_level": "A级（全文文献 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499)",
+    "cm3_evidence": "CM3最高PMID=82 | Top: CD3D(82), CD3E(69), CD8A(41), IL7R(32), CD3G(30), CD4(29)"
+  },
+  "Proliferating T / NK cell": {
+    "id": "HWB-46",
+    "lineage_L1": "4. CD8+与非常规T细胞",
+    "name_cn": "增殖期 T / NK 细胞",
+    "cell_ontology_id": "CL_0000542",
+    "expected_abundance": "极低（<1%，急性发作期升高）",
+    "positive_markers": [
+      "MKI67",
+      "TOP2A",
+      "STMN1",
+      "TYMS",
+      "UBE2C",
+      "TUBA1B",
+      "PCNA",
+      "CD3D"
+    ],
+    "auxiliary_markers": [
+      "NKG7",
+      "CD8A",
+      "CD4",
+      "GZMA",
+      "HLA-DRA"
+    ],
+    "negative_markers": [
+      "MS4A1",
+      "CD14",
+      "FCGR3B",
+      "MZB1"
+    ],
+    "annotation_notes": "细胞周期程序会把增殖T与增殖NK聚于一簇；若需拆分谱系可提取后单独回归周期或按CD3D/CD4/CD8A/KLRF1细分。 【本体编码边界】混合增殖态（T/NK）采用覆盖两者的淋巴细胞上位类 CL:0000542 (lymphocyte)；下游按 CD3D/NCAM1 拆群后分别对应 T 细胞 (CL:0000084) 与 NK 细胞 (CL:0000623)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499); PMID:32810438(PMC7405822)",
+    "cm3_evidence": "CM3最高PMID=82 | Top: CD3D(82), CD3E(69), CD8A(41), IL7R(32), CD3G(30), CD4(29)"
+  },
+  "CD56dim CD16+ Cytotoxic NK": {
+    "id": "HWB-47",
+    "lineage_L1": "5. NK与固有淋巴细胞 (NK & ILC)",
+    "name_cn": "经典细胞毒型 NK 细胞 (CD56dim)",
+    "cell_ontology_id": "CL_0000939",
+    "expected_abundance": "中（占外周NK约80%–90%）",
+    "positive_markers": [
+      "NKG7",
+      "GNLY",
+      "KLRF1",
+      "FCGR3A",
+      "PRF1",
+      "GZMB",
+      "SPON2",
+      "FGFBP2"
+    ],
+    "auxiliary_markers": [
+      "KLRD1",
+      "TYROBP",
+      "FCER1G",
+      "CX3CR1",
+      "KIR2DL3",
+      "CTSW",
+      "XCL1",
+      "XCL2",
+      "KLRB1",
+      "ID2"
+    ],
+    "negative_markers": [
+      "CD3D",
+      "CD3E",
+      "CD3G",
+      "CD8B",
+      "FCGR3B"
+    ],
+    "annotation_notes": "NCAM1(CD56)转录稀疏，严禁单靠NCAM1！以KLRF1+NKG7+GNLY+FCGR3A+TYROBP+且CD3D/E(-)最稳健。 补充依据：Beerweiler等(PMID:39400913 Allergy 2024)在儿童哮喘外周血证实农场粉尘显著下调NK细胞频率(p<0.05)并重塑其活化表型；对照Alladina等(PMID:37146132 Data S4 NK cells)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:39400913 (Allergy 2024, CyTOF正文); PMID:37146132 (Sci Immunol 2023, Data S4 NK cells); PMID:34062119(PMC8238499); PMID:40368964(PMC12078649)",
+    "cm3_evidence": "CM3最高PMID=148 | Top: NCAM1(148), NKG7(90), GNLY(73), FCGR3A(40), KLRF1(39), FCGR3B(38)"
+  },
+  "Adaptive / Memory-like NK (KLRC2+)": {
+    "id": "HWB-48",
+    "lineage_L1": "5. NK与固有淋巴细胞 (NK & ILC)",
+    "name_cn": "适应性/记忆样 NK 细胞 (NKG2C+)",
+    "cell_ontology_id": "CL_0000939",
+    "expected_abundance": "极低–低（CMV/反复病毒暴露患儿可见）",
+    "positive_markers": [
+      "NKG7",
+      "KLRC2",
+      "FCGR3A",
+      "KLRF1",
+      "B3GAT1",
+      "LILRB1",
+      "PRF1"
+    ],
+    "auxiliary_markers": [
+      "CCL5",
+      "GZMH",
+      "IL32",
+      "ZBTB38"
+    ],
+    "negative_markers": [
+      "FCER1G",
+      "KLRC1",
+      "CD3D",
+      "CD8B"
+    ],
+    "annotation_notes": "特征为KLRC2(NKG2C)高表达伴FCER1G与KLRC1(NKG2A)缺失；可低表达CD3E但CD3D/TRAC严格阴性。",
+    "evidence_level": "A级（全文文献 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499)",
+    "cm3_evidence": "CM3最高PMID=148 | Top: NCAM1(148), NKG7(90), GNLY(73), FCGR3A(40), KLRF1(39), FCGR3B(38)"
+  },
+  "CD56bright CD16- Regulatory NK": {
+    "id": "HWB-49",
+    "lineage_L1": "5. NK与固有淋巴细胞 (NK & ILC)",
+    "name_cn": "免疫调节型 NK 细胞 (CD56bright)",
+    "cell_ontology_id": "CL_0000938",
+    "expected_abundance": "低（占外周NK约5%–15%）",
+    "positive_markers": [
+      "NCAM1",
+      "XCL1",
+      "XCL2",
+      "GZMK",
+      "KLRC1",
+      "SELL",
+      "IL7R",
+      "GNLY"
+    ],
+    "auxiliary_markers": [
+      "KLRF1",
+      "SPINK2",
+      "COTL1",
+      "TCF7",
+      "CD44"
+    ],
+    "negative_markers": [
+      "CD3D",
+      "CD3E",
+      "FCGR3A",
+      "FGFBP2",
+      "GATA3"
+    ],
+    "annotation_notes": "高表达XCL1/XCL2/GZMK/KLRC1/SELL而缺乏FCGR3A/FGFBP2；以KLRF1/GZMK(+)与ILC2区分。",
+    "evidence_level": "A级（全文文献 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499)",
+    "cm3_evidence": "CM3最高PMID=148 | Top: NCAM1(148), NKG7(90), GNLY(73), FCGR3A(40), KLRF1(39), FCGR3B(38)"
+  },
+  "Inflammatory / Cytokine-Producing NK": {
+    "id": "HWB-50",
+    "lineage_L1": "5. NK与固有淋巴细胞 (NK & ILC)",
+    "name_cn": "炎症/趋化激活型 NK 细胞",
+    "cell_ontology_id": "CL_0000623",
+    "expected_abundance": "低（哮喘发作或病毒激发升高）",
+    "positive_markers": [
+      "NKG7",
+      "KLRF1",
+      "CCL3",
+      "CCL4",
+      "XCL1",
+      "IFNG",
+      "CD69",
+      "NFKBIA"
+    ],
+    "auxiliary_markers": [
+      "TNF",
+      "FOS",
+      "JUN",
+      "FCGR3A",
+      "GNLY"
+    ],
+    "negative_markers": [
+      "CD3D",
+      "CD3E",
+      "CD14",
+      "FCGR3B"
+    ],
+    "annotation_notes": "高表达CCL3/CCL4/IFNG/CD69，提示急性炎症微环境激活态NK。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:39672815(PMC11671581); PMID:40368964(PMC12078649)",
+    "cm3_evidence": "CM3最高PMID=148 | Top: NCAM1(148), NKG7(90), GNLY(73), FCGR3A(40), KLRF1(39), FCGR3B(38)"
+  },
+  "Circulating ILC2": {
+    "id": "HWB-51",
+    "lineage_L1": "5. NK与固有淋巴细胞 (NK & ILC)",
+    "name_cn": "循环 2 型固有淋巴细胞 (ILC2)",
+    "cell_ontology_id": "CL_0001069",
+    "expected_abundance": "极低（<0.1%，哮喘发作期升高，须多例合并亚聚类）",
+    "positive_markers": [
+      "GATA3",
+      "PTGDR2",
+      "IL7R",
+      "KIT",
+      "RORA",
+      "HPGDS",
+      "KLRB1",
+      "IL33R"
+    ],
+    "auxiliary_markers": [
+      "IL17RB",
+      "AREG",
+      "IL5",
+      "IL13",
+      "MAF",
+      "CCR4"
+    ],
+    "negative_markers": [
+      "CD3D",
+      "CD3E",
+      "CD4",
+      "CD8A",
+      "KLRF1",
+      "MS4A1"
+    ],
+    "annotation_notes": "【哮喘T2关键稀缺群】与peTh2唯一硬性边界：Lineage(CD3D/CD3E/CD4/TRAC)严格阴性且KIT+IL7R+GATA3+PTGDR2+。 【基因符号说明】HGNC 2026 现行标准为 IL33R（旧符号 IL1RL1/ST2，ENSG00000115602），旧版参考 GTF 常见 IL1RL1，请按目标 GTF/Ensembl ID 映射。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:40566935(PMC12444942); PMID:40753172(PMC12318100)",
+    "cm3_evidence": "CellMarker 3.0 该精细状态无独立高置信条目（参见上级大类支持）"
+  },
+  "Circulating ILCp / ILC3-like": {
+    "id": "HWB-52",
+    "lineage_L1": "5. NK与固有淋巴细胞 (NK & ILC)",
+    "name_cn": "循环固有淋巴祖细胞/ILC3样细胞",
+    "cell_ontology_id": "CL_0001071",
+    "expected_abundance": "极低（<0.05%）",
+    "positive_markers": [
+      "IL7R",
+      "KIT",
+      "RORC",
+      "ID2",
+      "KLRB1",
+      "AHR",
+      "LST1",
+      "TNFSF13B"
+    ],
+    "auxiliary_markers": [
+      "IL23R",
+      "CCR6",
+      "TCF7",
+      "TOX"
+    ],
+    "negative_markers": [
+      "CD3D",
+      "CD3E",
+      "GATA3",
+      "PTGDR2",
+      "KLRF1"
+    ],
+    "annotation_notes": "KIT+IL7R+ID2+RORC+但GATA3/PTGDR2阴性且CD3D/E阴性，为外周ILC前体/ILC3样细胞。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499); PMID:40566935(PMC12444942)",
+    "cm3_evidence": "CM3最高PMID=2 | Top: IL7R(2), LRRC26(1), PTCRA(1), LILRA4(1), SCT(1), APLNR(1)"
+  },
+  "Transitional B cell": {
+    "id": "HWB-53",
+    "lineage_L1": "6. B细胞与浆细胞 (B & Plasma)",
+    "name_cn": "过渡型 B 细胞 (儿童外周富集)",
+    "cell_ontology_id": "CL_0000818",
+    "expected_abundance": "低–中（儿童比例显著高于成人）",
+    "positive_markers": [
+      "MS4A1",
+      "CD79A",
+      "TCL1A",
+      "MME",
+      "CD38",
+      "CD24",
+      "IGHD",
+      "IGHM"
+    ],
+    "auxiliary_markers": [
+      "VPREB3",
+      "SOX4",
+      "PCDH9",
+      "IL4R",
+      "CD19"
+    ],
+    "negative_markers": [
+      "CD27",
+      "AIM2",
+      "MZB1",
+      "SDC1"
+    ],
+    "annotation_notes": "【儿童外周发育参考】骨髓新迁出过渡态 B 细胞，同时高表达 TCL1A/MME(CD10)/CD38/CD24/VPREB3/IGHD，切勿因 CD38+ 误判为浆细胞；注：PMID:42025535 为 57 名 0–16 岁儿童 PBMC 免疫参考（原文未单列过渡型 B 频率变化轨迹，此处不作方向性频率推断），下游比较时应记录年龄并评估发育年龄混杂。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:42025535(PMC13105851); PMID:34062119(PMC8238499)",
+    "cm3_evidence": "CM3最高PMID=199 | Top: CD19(199), MS4A1(158), CD79A(114), CD79B(38), IGHM(28), PAX5(25)"
+  },
+  "Naive B cell": {
+    "id": "HWB-54",
+    "lineage_L1": "6. B细胞与浆细胞 (B & Plasma)",
+    "name_cn": "成熟初始 B 细胞",
+    "cell_ontology_id": "CL_0000788",
+    "expected_abundance": "中–高",
+    "positive_markers": [
+      "MS4A1",
+      "CD79A",
+      "CD79B",
+      "CD19",
+      "IGHD",
+      "IGHM",
+      "TCL1A",
+      "IL4R"
+    ],
+    "auxiliary_markers": [
+      "FCER2",
+      "YBX3",
+      "SELL",
+      "CXCR4",
+      "BANK1",
+      "PAX5",
+      "CD37",
+      "TNFRSF13C",
+      "CD22",
+      "IRF8"
+    ],
+    "negative_markers": [
+      "CD27",
+      "AIM2",
+      "MME",
+      "MZB1",
+      "SDC1"
+    ],
+    "annotation_notes": "与过渡型B以MME/VPREB3/CD38低表达区分；IL4R/FCER2(CD23)表达水平反映体内IL-4/IL-13信号暴露。 补充依据：Jayavelu等(PMID:40684957 mmc12 Cl5)与Alladina等(PMID:37146132 Data S4 & S5: 哮喘基线B细胞OR=4.48, p=0.002)双队列验证MS4A1/BANK1/CD79A/CD37/TNFRSF13C；Beerweiler等(PMID:39400913)证实儿童外周血B细胞受农场粉尘保护性上调(p<0.05)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:40684957 (JACI 2025, mmc12 Cl5 B); PMID:37146132 (Sci Immunol 2023, Data S4 & S5 global B_cells); PMID:39400913 (Allergy 2024); PMID:34062119(PMC8238499); PMID:42025535(PMC13105851)",
+    "cm3_evidence": "CM3最高PMID=199 | Top: CD19(199), MS4A1(158), CD79A(114), CD79B(38), IGHM(28), PAX5(25)"
+  },
+  "Unswitched Memory B (IgM+)": {
+    "id": "HWB-55",
+    "lineage_L1": "6. B细胞与浆细胞 (B & Plasma)",
+    "name_cn": "未转换记忆 B 细胞 (IgM+)",
+    "cell_ontology_id": "CL_0000970",
+    "expected_abundance": "低",
+    "positive_markers": [
+      "MS4A1",
+      "CD79A",
+      "CD27",
+      "IGHM",
+      "AIM2",
+      "TNFRSF13B",
+      "CD1C",
+      "BANK1"
+    ],
+    "auxiliary_markers": [
+      "GPR183",
+      "CD82",
+      "LINC01781"
+    ],
+    "negative_markers": [
+      "TCL1A",
+      "IGHG1",
+      "IGHA1",
+      "MZB1"
+    ],
+    "annotation_notes": "CD27+AIM2+但仍保留IGHM而尚未转换为IgG/IgA，部分表达CD1C（勿与cDC2混淆，确认MS4A1/CD79A+）。 IGHD呈低表达（区别于IGHD高表达的初始B细胞）。",
+    "evidence_level": "A级（全文文献 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499)",
+    "cm3_evidence": "CM3最高PMID=199 | Top: CD19(199), MS4A1(158), CD79A(114), CD27(42), CD79B(38), IGHM(28)"
+  },
+  "Class-Switched Memory B (IgG+/IgA+)": {
+    "id": "HWB-56",
+    "lineage_L1": "6. B细胞与浆细胞 (B & Plasma)",
+    "name_cn": "类别转换记忆 B 细胞 (IgG+/IgA+)",
+    "cell_ontology_id": "CL_0000972",
+    "expected_abundance": "低–中",
+    "positive_markers": [
+      "MS4A1",
+      "CD79A",
+      "CD27",
+      "IGHG1",
+      "IGHA1",
+      "AIM2",
+      "TNFRSF13B",
+      "COCH"
+    ],
+    "auxiliary_markers": [
+      "SSPN",
+      "IGHG2",
+      "IGHA2",
+      "GPR183",
+      "CD82"
+    ],
+    "negative_markers": [
+      "IGHD",
+      "IGHM",
+      "TCL1A",
+      "MZB1",
+      "SDC1"
+    ],
+    "annotation_notes": "高表达CD27/AIM2/COCH及转换后重链(IGHG/IGHA)，完全失去IGHD/TCL1A。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499); PMID:42025535(PMC13105851)",
+    "cm3_evidence": "CM3最高PMID=199 | Top: CD19(199), MS4A1(158), CD79A(114), CD27(42), CD79B(38), IGHM(28)"
+  },
+  "Type-2 Polarized Memory B (CD23+ IL4R+)": {
+    "id": "HWB-57",
+    "lineage_L1": "6. B细胞与浆细胞 (B & Plasma)",
+    "name_cn": "2型极化/IgE前体记忆 B 细胞",
+    "cell_ontology_id": "CL_0000787",
+    "expected_abundance": "极低（过敏性哮喘/高IgE患儿重点探索群）",
+    "positive_markers": [
+      "MS4A1",
+      "CD79A",
+      "CD27",
+      "FCER2",
+      "IL4R",
+      "IGHG4",
+      "IGHE",
+      "HOPX"
+    ],
+    "auxiliary_markers": [
+      "IGHG1",
+      "IL13RA1",
+      "STAT6",
+      "CD40",
+      "CR2",
+      "CD74",
+      "HLA-DQA1"
+    ],
+    "negative_markers": [
+      "TCL1A",
+      "IGHD",
+      "ITGAX",
+      "TBX21"
+    ],
+    "annotation_notes": "近年过敏研究热点：CD27+记忆B中共表达FCER2(CD23)/IL4R/IGHE/IGHG4，是过敏原再暴露后快速产IgE的记忆储库。 补充依据：Alladina等(PMID:37146132 Data S11 CellPhoneDB)证实哮喘B细胞高表达FCER2(CD23)-CR2互作轴，与儿童外周血IgE前体CD23+IL4R+记忆B细胞呼应。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:37146132 (Sci Immunol 2023, Data S11 FCER2_CR2 B_cells); PMID:42025535(PMC13105851); PMID:40566935(PMC12444942)",
+    "cm3_evidence": "CM3最高PMID=199 | Top: CD19(199), MS4A1(158), CD79A(114), CD27(42), CD79B(38), IGHM(28)"
+  },
+  "Atypical / Age-Associated B cell (ABC)": {
+    "id": "HWB-58",
+    "lineage_L1": "6. B细胞与浆细胞 (B & Plasma)",
+    "name_cn": "非典型记忆 B 细胞 (ITGAX+TBX21+)",
+    "cell_ontology_id": "CL_0000787",
+    "expected_abundance": "极低（慢性反复感染/炎症升高）",
+    "positive_markers": [
+      "MS4A1",
+      "CD79A",
+      "ITGAX",
+      "TBX21",
+      "FCRL5",
+      "FCRL3",
+      "ZEB2",
+      "PALS2"
+    ],
+    "auxiliary_markers": [
+      "SOX5",
+      "ENC1",
+      "FGR",
+      "CD19"
+    ],
+    "negative_markers": [
+      "CD27",
+      "CR2",
+      "TCL1A",
+      "IGHD",
+      "CD14"
+    ],
+    "annotation_notes": "CD27-/CD21(CR2)-但高表达ITGAX(CD11c)/TBX21/FCRL5；须确认CD14/LYZ(-)排除B–单核双细胞。 【基因符号说明】现行 HGNC 符号为 PALS2（旧符号 MPP6，ENSG00000105926，膜相关鸟苷酸激酶），严禁与别名同为 MPP6 的 MPHOSPH6（ENSG00000135698）混淆；导入时按 Ensembl ID 核对。",
+    "evidence_level": "A级（全文文献 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499)",
+    "cm3_evidence": "CM3最高PMID=199 | Top: CD19(199), MS4A1(158), CD79A(114), CD79B(38), IGHM(28), PAX5(25)"
+  },
+  "Plasmablast & Mature Plasma cell": {
+    "id": "HWB-59",
+    "lineage_L1": "6. B细胞与浆细胞 (B & Plasma)",
+    "name_cn": "浆母细胞与成熟浆细胞",
+    "cell_ontology_id": "CL_0000786",
+    "expected_abundance": "极低–低（0.1%–1%，急性感染/发作升高）",
+    "positive_markers": [
+      "MZB1",
+      "JCHAIN",
+      "XBP1",
+      "CD38",
+      "SDC1",
+      "TNFRSF17",
+      "PRDM1",
+      "IRF4"
+    ],
+    "auxiliary_markers": [
+      "MKI67",
+      "TOP2A",
+      "IGHA1",
+      "IGHG1",
+      "IGKC",
+      "DERL3",
+      "SSR4"
+    ],
+    "negative_markers": [
+      "MS4A1",
+      "PAX5",
+      "LILRA4",
+      "CLEC4C"
+    ],
+    "annotation_notes": "MKI67+CD19+为增殖型浆母细胞，SDC1+TNFRSF17+MKI67-为成熟浆细胞；严格以LILRA4/CLEC4C(-)排除pDC。 【本体编码边界】合并行，主编码 CL:0000786 (plasma cell)，自动注释或细分导出时浆母细胞另对应 CL:0000980 (plasmablast)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499); PMID:39672815(PMC11671581)",
+    "cm3_evidence": "CM3最高PMID=41 | Top: MZB1(41), JCHAIN(30), CD38(29), SDC1(26), CD27(18), TNFRSF17(14)"
+  },
+  "Resting Platelet / Megakaryocyte": {
+    "id": "HWB-60",
+    "lineage_L1": "7. 血小板/红系/祖细胞 (QC与前体)",
+    "name_cn": "静息血小板/巨核碎片",
+    "cell_ontology_id": "CL_0000233",
+    "expected_abundance": "中（全血高发；极易黏附单核/中性粒）",
+    "positive_markers": [
+      "PPBP",
+      "PF4",
+      "TUBB1",
+      "GP9",
+      "ITGA2B",
+      "NRGN",
+      "GNG11",
+      "CAVIN2"
+    ],
+    "auxiliary_markers": [
+      "PRKAR2B",
+      "MYL9",
+      "RGS18"
+    ],
+    "negative_markers": [
+      "PTPRC",
+      "CD3D",
+      "MS4A1",
+      "HBA1"
+    ],
+    "annotation_notes": "【全血QC必检】免疫细胞比例统计时须从分母剔除；若单核/T簇出现PPBP/PF4，先用SoupX评估黏附污染而非新建亚群。 【本体编码边界】合并行，主编码 CL:0000233 (platelet)，完整巨核细胞对应 CL:0000556 (megakaryocyte)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499); PMID:32810438(PMC7405822)",
+    "cm3_evidence": "CM3最高PMID=26 | Top: PPBP(26), ITGA2B(15), PF4(14), NRGN(9), TUBB1(8), GP9(8)"
+  },
+  "Activated Platelet": {
+    "id": "HWB-61",
+    "lineage_L1": "7. 血小板/红系/祖细胞 (QC与前体)",
+    "name_cn": "活化血小板",
+    "cell_ontology_id": "CL_0000233",
+    "expected_abundance": "低（急性炎症或采血体外活化均可升高）",
+    "positive_markers": [
+      "PPBP",
+      "PF4",
+      "SELP",
+      "TREML1",
+      "ITGB3",
+      "CLU",
+      "TUBB1",
+      "GP9"
+    ],
+    "auxiliary_markers": [
+      "THBS1",
+      "TGFB1",
+      "CCL5",
+      "VEGFA"
+    ],
+    "negative_markers": [
+      "PTPRC",
+      "CD3D",
+      "CD14",
+      "HBA1"
+    ],
+    "annotation_notes": "SELP(P-selectin)升高既可见于哮喘体内血小板活化，也易受采血抗凝/裂红延迟影响，解读须核对送检时间。",
+    "evidence_level": "A级（全文文献 + CM3交叉）",
+    "literature_evidence": "PMID:32810438(PMC7405822)",
+    "cm3_evidence": "CM3最高PMID=26 | Top: PPBP(26), ITGA2B(15), PF4(14), NRGN(9), TUBB1(8), GP9(8)"
+  },
+  "Residual RBC / Reticulocyte & Erythroblast": {
+    "id": "HWB-62",
+    "lineage_L1": "7. 血小板/红系/祖细胞 (QC与前体)",
+    "name_cn": "残留红细胞/网织红与幼红细胞",
+    "cell_ontology_id": "CL_0000232",
+    "expected_abundance": "低–中（裂红不全时显著增多）",
+    "positive_markers": [
+      "HBA1",
+      "HBA2",
+      "HBB",
+      "HBD",
+      "ALAS2",
+      "AHSP",
+      "GYPA",
+      "SLC4A1"
+    ],
+    "auxiliary_markers": [
+      "TFRC",
+      "KLF1",
+      "GATA1",
+      "CA1",
+      "CA2",
+      "MKI67"
+    ],
+    "negative_markers": [
+      "PTPRC",
+      "CD3D",
+      "CD14",
+      "FCGR3B"
+    ],
+    "annotation_notes": "【裂红QC核心】裂红逸出大量血红蛋白游离RNA；质控必算percent.hb(^HB[^(P)])并做SoupX去污，独立红系簇于免疫分析剔除。 【本体编码边界】合并行，主编码 CL:0000232 (erythrocyte)，网织红细胞与幼红细胞分别对应 CL:0000558 (reticulocyte) 与 CL:0000765 (erythroblast)。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499); PMID:32810438(PMC7405822)",
+    "cm3_evidence": "CM3最高PMID=8 | Top: HBB(8), HBA2(5), HBD(5), CA1(4), AHSP(4), HBM(4)"
+  },
+  "Circulating HSPC (Multipotent)": {
+    "id": "HWB-63",
+    "lineage_L1": "7. 血小板/红系/祖细胞 (QC与前体)",
+    "name_cn": "循环多能造血干/祖细胞 (HSPC)",
+    "cell_ontology_id": "CL_0000037",
+    "expected_abundance": "极低（0.05%–0.3%，儿童略高于成人）",
+    "positive_markers": [
+      "CD34",
+      "SPINK2",
+      "AVP",
+      "CRHBP",
+      "SOX4",
+      "PRSS57",
+      "CYTL1",
+      "SMIM24"
+    ],
+    "auxiliary_markers": [
+      "PROM1",
+      "MYB",
+      "CDK6",
+      "KIT",
+      "HLA-DRA"
+    ],
+    "negative_markers": [
+      "CD3D",
+      "MS4A1",
+      "CD14",
+      "FCGR3B",
+      "CLC"
+    ],
+    "annotation_notes": "2025/2026儿童哮喘OA研究(PMID:41550933)报道循环HSPC免疫基因提前激活与发育轨迹偏移。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:41550933(PMC12807962); PMID:34062119(PMC8238499)",
+    "cm3_evidence": "CM3最高PMID=17 | Top: CD34(17), KIT(8), PROM1(3), GATA2(3), MS4A2(3), THY1(3)"
+  },
+  "Circulating Eo/Ba/Mast Progenitor (EMP)": {
+    "id": "HWB-64",
+    "lineage_L1": "7. 血小板/红系/祖细胞 (QC与前体)",
+    "name_cn": "循环嗜酸/嗜碱/肥大共同祖细胞",
+    "cell_ontology_id": "CL_0000837",
+    "expected_abundance": "极低（<0.05%，过敏性哮喘升高）",
+    "positive_markers": [
+      "CD34",
+      "KIT",
+      "GATA2",
+      "MS4A2",
+      "CPA3",
+      "CLC",
+      "PRG2",
+      "IL5RA"
+    ],
+    "auxiliary_markers": [
+      "HDC",
+      "FCER1A",
+      "GATA1",
+      "IL3RA",
+      "SPINK2"
+    ],
+    "negative_markers": [
+      "CD3D",
+      "MS4A1",
+      "CD14",
+      "FCGR3B"
+    ],
+    "annotation_notes": "共表达祖细胞(CD34/KIT/SPINK2)与T2粒细胞(GATA2/MS4A2/CPA3/CLC/IL5RA)，是哮喘骨髓向外周及气道输送嗜酸/肥大细胞的前体。",
+    "evidence_level": "A+级（多篇全文/附表 + CM3交叉）",
+    "literature_evidence": "PMID:34062119(PMC8238499); PMID:41550933(PMC12807962)",
+    "cm3_evidence": "CM3最高PMID=17 | Top: CD34(17), ENPP3(13), CD63(13), KIT(8), CLC(7), IL3RA(7)"
+  }
+}

@@ -1,0 +1,19 @@
+Package: AsthmaCellAtlas
+Title: Marker-Guided Annotation of Pediatric Whole Blood and Mouse Lung
+Version: 0.1.2
+Authors@R: c(
+    person(given = "Tingyang", family = "Li", role = c("aut", "cre"), email = "litingyang1998@foxmail.com"))
+Description: Ranks cell-type candidates for single-cell RNA sequencing
+    clusters from pediatric lysed whole blood and mouse lung. The package
+    bundles tissue-specific marker catalogs with literature evidence and
+    reports marker detection, exclusion signals, and cases requiring review.
+License: MIT + file LICENSE
+URL: https://github.com/QYFFF-S/AsthmaCellAtlas
+BugReports: https://github.com/QYFFF-S/AsthmaCellAtlas/issues
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: jsonlite, Matrix, methods
+Suggests: SeuratObject (>= 5.0.0), SingleCellExperiment,
+        SummarizedExperiment
+NeedsCompilation: no
+Packaged: 2026-11-30 02:10:35 UTC; lee
